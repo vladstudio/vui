@@ -1,0 +1,319 @@
+.vui-table-container {
+  container-type: inline-size;
+  width: 100%;
+  min-width: 0;
+}
+
+.vui-table-scroll {
+  overflow-x: auto;
+}
+
+.vui-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Column widths come from the column specs, not content, so sibling tables
+   (e.g. one per group) share identical geometry and line up under one header. */
+.vui-table.vui-table-fixed {
+  table-layout: fixed;
+}
+
+.vui-table-cell {
+  text-align: left;
+  vertical-align: top;
+}
+
+.vui-table-cell.vui-table-align-center {
+  text-align: center;
+}
+
+.vui-table-cell.vui-table-align-end {
+  text-align: end;
+}
+
+.vui-table.vui-table-valign-middle .vui-table-cell {
+  vertical-align: middle;
+}
+
+.vui-table.vui-table-valign-bottom .vui-table-cell {
+  vertical-align: bottom;
+}
+
+/* Row and column separators are opt-in via the `rowLines` / `columnLines` props. Row lines are inset shadows:
+   collapsed borders give a row half of each neighbour's border, so `virtualized` rows would change height.
+   A group head's line only separates it from the rows below, so a group whose head is its last row
+   (a collapsed group) ends without one. */
+.vui-table.vui-table-row-lines .vui-table-cell {
+  box-shadow: inset 0 -1px var(--c-border-muted);
+}
+.vui-table.vui-table-row-lines tbody tr:last-child .vui-table-cell {
+  box-shadow: none !important;
+}
+.vui-table.vui-table-col-lines .vui-table-cell {
+  border-right: 1px solid var(--c-border-muted);
+}
+.vui-table.vui-table-col-lines td.vui-table-cell:last-child,
+.vui-table.vui-table-col-lines th.vui-table-cell:last-child {
+  border-right: none !important;
+}
+
+/* `groups`: a header row per group and a footer row. The header's tint (muted by default) lies over an opaque base,
+   so rows scrolling under a sticky header don't show through. */
+.vui-table-group-head > th {
+  font-weight: normal;
+  text-align: left;
+  vertical-align: middle;
+  background:
+    linear-gradient(var(--vui-table-group-tint), var(--vui-table-group-tint)), var(--c-bg);
+}
+.vui-table-group-head.vui-table-row-muted {
+  --vui-table-group-tint: var(--c-bg-secondary);
+}
+.vui-table-group-head.vui-table-row-accent {
+  --vui-table-group-tint: var(--c-bg-accent);
+}
+.vui-table-group-head.vui-table-row-info {
+  --vui-table-group-tint: var(--c-bg-info);
+}
+.vui-table-group-head.vui-table-row-success {
+  --vui-table-group-tint: var(--c-bg-success);
+}
+.vui-table-group-head.vui-table-row-warning {
+  --vui-table-group-tint: var(--c-bg-warning);
+}
+.vui-table-group-head.vui-table-row-danger {
+  --vui-table-group-tint: var(--c-bg-danger);
+}
+.vui-table-group-foot > td {
+  padding: 0;
+}
+
+/* Sticky group headers sit under the sticky table header, whose height Table measures into `--vui-table-head-h`. */
+.vui-table.vui-table-head-sticky .vui-table-group-head > th {
+  position: sticky;
+  top: var(--vui-table-head-h, 0px);
+  z-index: 1;
+}
+
+/* Column `hideWhenNarrow`: hidden while the table's container (an inline-size container) is narrower than 768px. */
+@container (max-width: 767px) {
+  .vui-table-cell.is-narrow-hidden {
+    display: none;
+  }
+}
+
+/* `isHeadSticky`: header cells, not the row, stick, since a sticky row is unreliable across browsers. */
+.vui-table.vui-table-head-sticky .head-cell {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--c-bg);
+  box-shadow: inset 0 -1px var(--c-border-muted);
+}
+
+.vui-table-checkbox-cell {
+  /* With border-box (the global reset), table-layout: fixed treats the
+     declared width as including cell padding. Content-box lets the padding
+     be added to the checkbox width instead of making the checkbox overflow. */
+  box-sizing: content-box;
+  width: var(--size-sm);
+  white-space: nowrap;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.head-cell {
+  position: relative;
+  font-size: var(--size-sm);
+  font-weight: normal;
+  color: var(--c-text-muted);
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.vui-table-resize-handle {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 0.5rem;
+  height: 100%;
+  cursor: col-resize;
+  touch-action: none;
+  user-select: none;
+}
+.vui-table-resize-handle::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 1px;
+  width: 2px;
+  height: 40%;
+  transform: translateY(-50%);
+  border-radius: 1px;
+  background: var(--c-border-muted);
+}
+th.vui-table-cell:hover > .vui-table-resize-handle::before,
+.vui-table-resize-handle:hover::before,
+.vui-table-resize-handle:active::before {
+  background: var(--c-border-accent);
+}
+
+.sortable-header {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+}
+.sortable-header:hover {
+  color: var(--c-text);
+}
+
+.vui-table-active-row .vui-table-row:hover {
+  background: var(--c-bg-secondary);
+  cursor: pointer;
+}
+
+/* `rowAction`: hover lays a translucent shade over the row, so a tinted row (muted, accent: a selected one) keeps its
+   tint under the pointer. */
+.vui-table-row.is-clickable:hover {
+  background-image: linear-gradient(var(--c-bg-secondary), var(--c-bg-secondary));
+  cursor: pointer;
+}
+
+/* Two independent axes (see Table.tsx) that must compose visually:
+     is-active   — single clicked/inspected row        → accent row FILL
+     is-selected — multi-row checkbox bulk-select set  → left accent STRIPE
+   They use different channels (background vs. box-shadow) so a row can be
+   both: the stripe sits on top of the active fill and the two remain
+   distinguishable. Each axis has one owner; they never get OR-ed into one
+   derivation. */
+/* A tint (`rowKind`) is the lightest signal: hover, active and selected paint over it. */
+.vui-table-row.vui-table-row-muted {
+  background: var(--c-bg-secondary);
+}
+.vui-table-row.vui-table-row-accent {
+  background: var(--c-bg-accent);
+}
+.vui-table-row.vui-table-row-info {
+  background: var(--c-bg-info);
+}
+.vui-table-row.vui-table-row-success {
+  background: var(--c-bg-success);
+}
+.vui-table-row.vui-table-row-warning {
+  background: var(--c-bg-warning);
+}
+.vui-table-row.vui-table-row-danger {
+  background: var(--c-bg-danger);
+}
+
+.vui-table-row.is-active,
+.vui-table-row.is-active:hover {
+  background: var(--c-bg-accent) !important;
+}
+
+.vui-table-row.is-selected,
+.vui-table-row.is-selected:hover {
+  background-color: var(--c-bg-accent) !important;
+}
+
+.vui-table-active-cell .vui-table-cell:hover {
+  background: var(--c-bg-secondary);
+  cursor: pointer;
+}
+
+/* Action and checkbox cells should not have cell-active hover or active styles. */
+.vui-table-active-cell .sheet-action-cell,
+.vui-table-active-cell .sheet-action-cell:hover,
+.vui-table-active-cell .vui-table-checkbox-cell,
+.vui-table-active-cell .vui-table-checkbox-cell:hover {
+  background: transparent !important;
+  cursor: default;
+  white-space: nowrap;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.vui-table-active-cell .sheet-toggle-cell {
+  vertical-align: middle;
+}
+
+.vui-table-cell.sheet-toggle-cell .switch[data-readonly] {
+  cursor: pointer;
+  opacity: 1;
+}
+
+.vui-table-active-cell .sheet-action-cell,
+.vui-table-active-cell .sheet-action-cell:hover {
+  width: 1px;
+}
+
+.vui-table-cell.is-active,
+.vui-table-cell.is-active:hover {
+  background: var(--c-bg-accent) !important;
+}
+
+/* `isResponsive`: a narrow container stacks each row's cells, each under its column's label. */
+@container (max-width: 480px) {
+  .vui-table.vui-table-responsive,
+  .vui-table.vui-table-responsive tbody,
+  .vui-table.vui-table-responsive tr,
+  .vui-table.vui-table-responsive td {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .vui-table.vui-table-responsive thead {
+    display: none;
+  }
+
+  .vui-table.vui-table-responsive.vui-table-row-lines tr {
+    padding-bottom: 0.5rem !important;
+    margin-bottom: 0.5rem !important;
+    border-bottom: 1px solid var(--c-border-muted);
+  }
+  .vui-table.vui-table-responsive.vui-table-row-lines tr:last-child {
+    border-bottom: none !important;
+  }
+
+  .vui-table.vui-table-responsive .vui-table-cell {
+    width: unset !important;
+    border: none;
+    position: relative;
+    padding: 0.25rem;
+  }
+  .vui-table.vui-table-responsive .vui-table-cell[data-label]:not([data-label=""]) {
+    padding-top: 2em !important;
+  }
+  .vui-table.vui-table-responsive .vui-table-cell[data-label]:not([data-label=""]):before {
+    content: attr(data-label);
+    position: absolute;
+    left: 0.5rem;
+    top: 0.5rem;
+    color: var(--c-text-muted);
+    font-size: var(--size-sm);
+  }
+}
+
+/* `virtualized`: two empty rows stand in for the rows outside the window. Rows come and go while
+   scrolling, so none may anchor the scroll position. */
+.vui-table-window {
+  overflow-anchor: none;
+}
+.vui-table-window::before,
+.vui-table-window::after {
+  content: "";
+  display: table-row;
+}
+.vui-table-window::before {
+  height: var(--table-window-top);
+}
+.vui-table-window::after {
+  height: var(--table-window-bottom);
+}

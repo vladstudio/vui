@@ -1,0 +1,6 @@
+.vui-code {
+  font-size: var(--size-xs);
+  line-height: var(--line-height-xs);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

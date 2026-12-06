@@ -1,0 +1,171 @@
+/* Each item is a marker column beside a body. The marker cell is as tall as the title's line (`--vui-timeline-line`)
+   and centers the marker in it, so marker and first line share a center by construction. */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  --vui-timeline-column: var(--vui-timeline-dot);
+  --vui-timeline-item-gap: var(--gap-lg);
+  --vui-timeline-content-gap: var(--gap-sm);
+}
+
+/* xs keeps sm's gaps: an interactive head bleeds its padding past the text, and a narrower column gap would let it
+   touch the marker. */
+.timeline.size-xs {
+  --vui-timeline-line: var(--line-height-xs);
+  --vui-timeline-dot: 6px;
+}
+
+.timeline.size-sm {
+  --vui-timeline-line: var(--line-height-sm);
+  --vui-timeline-dot: 8px;
+}
+
+.timeline.size-md {
+  --vui-timeline-line: var(--line-height-md);
+  --vui-timeline-dot: 12px;
+  --vui-timeline-content-gap: var(--gap-md);
+}
+
+/* An icon's circle is as tall as the line, so every column is that wide once any item has one. */
+.timeline.has-icons {
+  --vui-timeline-column: var(--vui-timeline-line);
+}
+
+.vui-timeline-item {
+  position: relative;
+  display: flex;
+  gap: var(--gap-lg);
+  padding-bottom: var(--vui-timeline-item-gap);
+}
+
+.vui-timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+/* The spine runs from this marker's center to the next one's; markers paint over its ends. */
+.vui-timeline-item:not(:last-child)::before {
+  content: "";
+  position: absolute;
+  top: calc(var(--vui-timeline-line) / 2);
+  bottom: calc(var(--vui-timeline-line) / -2);
+  left: calc(var(--vui-timeline-column) / 2 - 0.5px);
+  width: 1px;
+  background-color: var(--c-border-muted);
+}
+
+.vui-timeline-marker {
+  position: relative;
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: var(--vui-timeline-column);
+  height: var(--vui-timeline-line);
+}
+
+.vui-timeline-dot {
+  box-sizing: border-box;
+  width: var(--vui-timeline-dot);
+  height: var(--vui-timeline-dot);
+  border: 2px solid var(--vui-timeline-color);
+  border-radius: 50%;
+  background-color: var(--c-bg);
+}
+
+.vui-timeline-dot.has-icon {
+  display: grid;
+  place-items: center;
+  width: var(--vui-timeline-line);
+  height: var(--vui-timeline-line);
+  border-width: 1px;
+  border-color: var(--vui-timeline-border);
+}
+
+/* An icon's box is a line tall, which can exceed the circle inside its border; at the glyph's size, the grid centers it. */
+.vui-timeline-dot .icon {
+  width: auto;
+  height: auto;
+}
+
+.vui-timeline-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  gap: var(--vui-timeline-content-gap);
+}
+
+.vui-timeline-head {
+  display: flex;
+  flex-direction: column;
+}
+
+/* A ghost button whose padding bleeds past the text, so the text keeps its place beside the marker. Its 1px border
+   is part of the inset. */
+.vui-timeline-head.is-interactive {
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 0;
+  margin: calc(var(--pad-sm) * -1);
+  padding: calc(var(--pad-sm) - 1px);
+  font-size: inherit;
+  line-height: inherit;
+  text-align: start;
+  white-space: normal;
+}
+
+.vui-timeline-title {
+  line-height: var(--vui-timeline-line);
+}
+
+/* An inline badge is as tall as the compact line; on the baseline it would stretch the line past the marker's cell. */
+.vui-timeline-title .badge {
+  vertical-align: top;
+}
+
+.vui-timeline-meta {
+  color: var(--c-text-muted);
+  font-size: var(--size-xs);
+  line-height: var(--line-height-xs);
+}
+
+.vui-timeline-content {
+  min-width: 0;
+}
+
+.vui-timeline-muted {
+  --vui-timeline-color: var(--c-text-badge);
+  --vui-timeline-border: var(--c-border-badge-muted);
+}
+
+.vui-timeline-info {
+  --vui-timeline-color: var(--c-text-badge-info);
+  --vui-timeline-border: var(--c-border-badge-info);
+}
+
+.vui-timeline-success {
+  --vui-timeline-color: var(--c-text-badge-success);
+  --vui-timeline-border: var(--c-border-badge-success);
+}
+
+.vui-timeline-accent {
+  --vui-timeline-color: var(--c-text-badge-accent);
+  --vui-timeline-border: var(--c-border-badge-accent);
+}
+
+.vui-timeline-warning {
+  --vui-timeline-color: var(--c-text-badge-warning);
+  --vui-timeline-border: var(--c-border-badge-warning);
+}
+
+.vui-timeline-danger {
+  --vui-timeline-color: var(--c-text-danger);
+  --vui-timeline-border: var(--c-border-danger);
+}
+
+.vui-timeline-ai {
+  --vui-timeline-color: var(--c-text-badge-ai);
+  --vui-timeline-border: var(--c-border-badge-ai);
+}

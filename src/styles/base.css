@@ -1,0 +1,887 @@
+/* Base element styles and utility classes (size/pad/gap/vui-w/vui-hidden/...).
+   Element rules apply only inside VUI elements, as in reset.css.
+   Small-width (@media (max-width: 768px)) overrides live at the bottom of this file
+   so they win over the base classes by source order at equal specificity. */
+
+/* Base styles */
+/* VUI's text, on each outermost VUI element, for pages VUI shares; page.css gives the body the same. */
+:where(.vui:not(.vui *)) {
+  font-family: var(--font-sans);
+  font-size: var(--size-base);
+  line-height: var(--line-height-base);
+  font-weight: 400;
+  letter-spacing: 0.006em;
+  color: var(--c-text-default);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+:where(.vui, .vui *):is(h1, h2) {
+  font-family: var(--font-sans);
+  font-weight: 700 !important;
+  letter-spacing: -0.005em;
+}
+
+:where(.vui, .vui *):is(a),
+:where(.vui, .vui *):is(a):hover,
+:where(.vui, .vui *):is(a):visited {
+  color: var(--c-text-default);
+}
+
+:where(.vui, .vui *):is(hr:not(.line-vertical)),
+.line-horizontal {
+  align-self: stretch;
+  margin: 0;
+  border: none;
+  height: 1px;
+  flex-shrink: 0;
+  background-color: var(--c-border-muted);
+  opacity: 0.55;
+}
+
+.line-vertical {
+  align-self: stretch;
+  margin: 0;
+  border: none;
+  width: 1px;
+  height: auto;
+  flex-shrink: 0;
+  background-color: var(--c-border-muted);
+  opacity: 0.55;
+}
+
+.line-horizontal.kind-accent,
+.line-vertical.kind-accent {
+  background-color: var(--c-border-accent);
+  opacity: 1;
+}
+
+/* Icon boxes only inside VUI elements, so a host page's own styles, such as Tailwind's `hidden`, still lay out
+   the VUI icons it renders outside them. page.css boxes every icon for apps whose whole page is VUI. */
+:where(.vui) .icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+:where(.vui) .icon-xs {
+  width: var(--line-height-xs);
+  height: var(--line-height-xs);
+}
+
+:where(.vui) .icon-sm {
+  width: var(--line-height-sm);
+  height: var(--line-height-sm);
+}
+
+:where(.vui) .icon-md {
+  width: var(--line-height-md);
+  height: var(--line-height-md);
+}
+
+:where(.vui) .icon-lg {
+  width: var(--line-height-lg);
+  height: var(--line-height-lg);
+}
+
+:where(.vui) .icon-xl {
+  width: var(--line-height-xl);
+  height: var(--line-height-xl);
+}
+
+:where(.vui) .icon.is-inline {
+  height: 1em;
+  vertical-align: middle;
+}
+
+:where(.vui, .vui *):is([data-disabled], [disabled]) {
+  pointer-events: none !important;
+  opacity: 0.35 !important;
+  filter: grayscale(50%);
+}
+
+/* Prevent opacity stacking on nested disabled elements */
+:where(.vui, .vui *):is([data-disabled], [disabled]) :is([data-disabled], [disabled]) {
+  opacity: 1 !important;
+}
+
+/* Components */
+.kind-muted {
+  color: var(--c-text-muted);
+}
+
+.kind-accent {
+  color: var(--c-text-accent);
+}
+
+.kind-info {
+  color: var(--c-text-info);
+}
+
+.kind-success {
+  color: var(--c-text-success);
+}
+
+.kind-danger {
+  color: var(--c-text-danger);
+}
+
+.kind-warning {
+  color: var(--c-text-warning);
+}
+
+.kind-primary {
+  color: var(--c-text-primary);
+}
+
+.kind-ai {
+  color: var(--c-text-ai);
+}
+
+.is-mono,
+:where(.vui, .vui *):is(pre, code) {
+  font-family: var(--font-mono) !important;
+}
+
+.is-dense {
+  line-height: 1em !important;
+}
+
+.is-bold,
+:where(.vui, .vui *):is(b, strong) {
+  font-weight: 540;
+}
+
+.link {
+  color: var(--c-text-default);
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+  text-decoration-skip-ink: auto;
+  text-decoration-color: var(--c-border-muted);
+}
+
+.link:hover {
+  color: var(--c-text-accent);
+  text-decoration-color: var(--c-border-accent);
+}
+
+:where(.vui, .vui *):is(mark) {
+  background-color: var(--c-bg-accent);
+}
+
+/* group */
+
+.vui-group {
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+}
+
+/* Zero specificity, so `pad` still applies over the browser's fieldset border and padding. */
+:where(.vui.fieldset) {
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+
+/* Zero specificity, so a `Group` rendered as a quote drops the browser's blockquote indent. */
+:where(blockquote.vui) {
+  margin: 0;
+}
+
+/* The outline is painted outside the box and never changes layout dimensions. */
+.vui.is-rippling {
+  outline: 2px solid transparent;
+  outline-offset: 0;
+  animation: vui-group-ripple 2.4s ease-out infinite;
+}
+
+@keyframes vui-group-ripple {
+  0%,
+  10% {
+    outline-color: transparent;
+    outline-offset: 0;
+  }
+
+  25% {
+    outline-color: #ff6d1644;
+  }
+
+  70%,
+  100% {
+    outline-color: transparent;
+    outline-offset: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vui.is-rippling {
+    animation-duration: 5s;
+  }
+}
+
+/* Hover-boundary: descendants with .show-on-boundary-hover are hidden by default, revealed while any
+   .is-hover-boundary ancestor is hovered or holds keyboard focus, or while they hold an open popup's trigger;
+   .hide-on-boundary-hover is the reverse. */
+.show-on-boundary-hover,
+.is-hover-boundary:is(:hover, :has(:focus-visible), :has(.show-on-boundary-hover [data-popup-open]))
+  .hide-on-boundary-hover {
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+  transition: visibility 0s 100ms;
+}
+
+.is-hover-boundary:is(:hover, :has(:focus-visible)) .show-on-boundary-hover,
+.show-on-boundary-hover:has([data-popup-open]) {
+  opacity: 1;
+  pointer-events: auto;
+  visibility: visible;
+  transition: visibility 0s;
+}
+
+/* A touch screen can't hover, so its boundaries always look hovered. */
+@media (hover: none) {
+  .show-on-boundary-hover {
+    opacity: 1;
+    pointer-events: auto;
+    visibility: visible;
+  }
+
+  .is-hover-boundary .hide-on-boundary-hover {
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+  }
+}
+
+/* utilities */
+.vui-grid {
+  display: grid !important;
+}
+
+.vui-flex-col {
+  flex-direction: column;
+}
+
+.vui-flex-row-reverse {
+  flex-direction: row-reverse;
+}
+
+.vui-flex-col-reverse {
+  flex-direction: column-reverse;
+}
+
+.vui-flex-1 {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+}
+
+.vui-flex-auto {
+  flex: auto;
+}
+
+.vui-flex-initial {
+  flex: initial;
+}
+
+.vui-flex-none {
+  flex: none;
+}
+
+.no-shrink {
+  flex-shrink: 0;
+}
+
+.vui-mx-auto {
+  margin-inline: auto;
+}
+
+.vui-flex-wrap {
+  flex-wrap: wrap;
+}
+
+.is-relative {
+  position: relative;
+}
+
+.is-absolute {
+  position: absolute;
+}
+
+.is-sticky {
+  position: sticky;
+  top: var(--vui-sticky-top, 0);
+}
+
+/* VisuallyHidden: read by screen readers, not drawn. */
+.vui-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.vui-hidden {
+  display: none;
+}
+
+.is-absolute-max {
+  position: absolute !important;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+}
+
+/* Text sizes */
+.size-xs {
+  font-size: var(--size-xs);
+  line-height: var(--line-height-xs);
+}
+
+.size-sm {
+  font-size: var(--size-sm);
+  line-height: var(--line-height-sm);
+}
+
+.size-md {
+  font-size: var(--size-md);
+  line-height: var(--line-height-md);
+}
+
+.size-lg {
+  font-size: var(--size-lg);
+  line-height: var(--line-height-lg);
+}
+
+.size-xl {
+  font-size: var(--size-xl);
+  line-height: var(--line-height-xl);
+}
+
+.size-2xl {
+  font-size: var(--size-2xl);
+  line-height: var(--line-height-2xl);
+}
+
+.size-sm .is-mono,
+.size-sm pre,
+.size-sm code {
+  font-size: var(--size-sm-mono);
+}
+
+.size-xs .is-mono,
+.size-xs pre,
+.size-xs code {
+  font-size: var(--size-xs-mono);
+}
+
+/* Widths & Heights (values supplied via CSS custom properties from Base.tsx) */
+.vui-w {
+  width: var(--vui-w);
+  flex-shrink: 0;
+}
+
+.vui-min-w {
+  min-width: var(--vui-min-w);
+}
+
+.vui-max-w {
+  max-width: var(--vui-max-w);
+}
+
+.vui-h {
+  height: var(--vui-h);
+}
+
+.vui-min-h {
+  min-height: var(--vui-min-h);
+}
+
+.vui-max-h {
+  max-height: var(--vui-max-h);
+}
+
+/* Z-index */
+.vui-z-10 {
+  z-index: var(--z-10);
+}
+
+.vui-z-20 {
+  z-index: var(--z-20);
+}
+
+.vui-z-30 {
+  z-index: var(--z-30);
+}
+
+.vui-z-40 {
+  z-index: var(--z-40);
+}
+
+.vui-z-50 {
+  z-index: var(--z-50);
+}
+
+/* Gap (values supplied via CSS custom properties from Base.tsx) */
+.vui-gap-none {
+  gap: 0;
+}
+
+.vui-gap {
+  gap: var(--vui-gap-r) var(--vui-gap-c);
+}
+
+/* Overlap: negative margin between adjacent Group children (CSS `gap` cannot be negative). */
+.vui-overlap-xs {
+  --vui-overlap: var(--gap-xs);
+}
+
+.vui-overlap-sm {
+  --vui-overlap: var(--gap-sm);
+}
+
+.vui-overlap-md {
+  --vui-overlap: var(--gap-md);
+}
+
+.vui-overlap-lg {
+  --vui-overlap: var(--gap-lg);
+}
+
+.vui-overlap-xl {
+  --vui-overlap: var(--gap-xl);
+}
+
+.vui-overlap-2xl {
+  --vui-overlap: var(--gap-2xl);
+}
+
+.vui-group[class*="vui-overlap-"] > * + * {
+  margin-inline-start: calc(var(--vui-overlap) * -1);
+}
+
+.vui-group.vui-flex-row-reverse[class*="vui-overlap-"] > * + * {
+  margin-inline-start: 0;
+  margin-inline-end: calc(var(--vui-overlap) * -1);
+}
+
+.vui-group.vui-flex-col[class*="vui-overlap-"] > * + * {
+  margin-inline-start: 0;
+  margin-block-start: calc(var(--vui-overlap) * -1);
+}
+
+.vui-group.vui-flex-col-reverse[class*="vui-overlap-"] > * + * {
+  margin-inline-start: 0;
+  margin-block-start: 0;
+  margin-block-end: calc(var(--vui-overlap) * -1);
+}
+
+/* Padding (values supplied via CSS custom properties from Base.tsx; --pad-v/--pad-v-next feed Button icon padding) */
+.vui-pad-none {
+  --pad-v: 0;
+  --pad-v-next: 0;
+  padding: 0;
+}
+
+.vui-pad {
+  --pad-v: var(--vui-pad-v);
+  --pad-v-next: var(--vui-pad-v-next);
+  padding: var(--vui-pad-v) var(--vui-pad-h);
+}
+
+/* Justify content. Places the items only: text alignment is `Text isCentered`'s. */
+.vui-justify-start {
+  justify-content: flex-start;
+}
+
+.vui-justify-end {
+  justify-content: flex-end;
+}
+
+.vui-justify-center {
+  justify-content: center;
+}
+
+.vui-justify-between {
+  justify-content: space-between;
+}
+
+.vui-justify-around {
+  justify-content: space-around;
+}
+
+.vui-justify-evenly {
+  justify-content: space-evenly;
+}
+
+/* Align items */
+.vui-align-start {
+  align-items: flex-start;
+}
+
+.vui-align-end {
+  align-items: flex-end;
+}
+
+.vui-align-center {
+  align-items: center;
+}
+
+.vui-align-baseline {
+  align-items: baseline;
+}
+
+.vui-align-stretch {
+  align-items: stretch;
+}
+
+/* Modifiers */
+.is-pill {
+  border-radius: 999px;
+  corner-shape: round;
+}
+
+.is-centered {
+  text-align: center;
+  place-content: center;
+}
+
+.is-clickable {
+  cursor: pointer;
+}
+
+.animation-slide-up-down {
+  transform: translateY(0);
+  transition:
+    opacity 80ms ease-in-out,
+    transform 80ms ease-in-out;
+
+  &[data-starting-style],
+  &[data-ending-style] {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+/* Background color */
+.bg-accent {
+  background-color: var(--c-bg-accent);
+  box-shadow: inset 0 0 0 1px var(--c-bg-accent);
+  border-radius: var(--vui-radius-xs);
+}
+
+.bg-muted {
+  background-color: var(--c-bg-muted);
+  box-shadow: inset 0 0 0 1px var(--c-bg-muted);
+  border-radius: var(--vui-radius-xs);
+}
+
+.bg-info {
+  background-color: var(--c-bg-info);
+  box-shadow: inset 0 0 0 1px var(--c-bg-info);
+  border-radius: var(--vui-radius-xs);
+}
+
+.bg-success {
+  background-color: var(--c-bg-success);
+  box-shadow: inset 0 0 0 1px var(--c-bg-success);
+  border-radius: var(--vui-radius-xs);
+}
+
+.bg-danger {
+  background-color: var(--c-bg-danger);
+  box-shadow: inset 0 0 0 1px var(--c-bg-danger);
+  border-radius: var(--vui-radius-xs);
+}
+
+.bg-warning {
+  background-color: var(--c-bg-warning);
+  box-shadow: inset 0 0 0 1px var(--c-bg-warning);
+  border-radius: var(--vui-radius-xs);
+}
+
+/* Text utils */
+.wrap-pre {
+  white-space: pre;
+}
+
+.wrap-code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.wrap-text {
+  white-space: pre-line;
+}
+
+.wrap-none {
+  white-space: nowrap;
+}
+
+.wrap-overflow {
+  overflow-wrap: anywhere;
+}
+
+.truncate-end {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.truncate-start {
+  overflow: hidden;
+  white-space: nowrap;
+  direction: rtl;
+  text-align: left;
+  text-overflow: ellipsis;
+}
+
+.truncate-middle {
+  display: flex;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.truncate-middle > .truncate-end {
+  flex: 0 999999 auto;
+  min-width: 0;
+}
+
+.truncate-middle > .truncate-start {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.is-balanced {
+  text-wrap: balance;
+}
+
+/* Line clamping — clamp text to N lines with an ellipsis */
+.clamp-1,
+.clamp-2,
+.clamp-3,
+.clamp-4 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.clamp-1 {
+  -webkit-line-clamp: 1;
+}
+
+.clamp-2 {
+  -webkit-line-clamp: 2;
+}
+
+.clamp-3 {
+  -webkit-line-clamp: 3;
+}
+
+.clamp-4 {
+  -webkit-line-clamp: 4;
+}
+
+/* Color item: the component's box is the size slot; the circle fills 60% of it. */
+.color-item {
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 50%;
+  aspect-ratio: 1;
+  width: 66.667%;
+  height: 66.667%;
+}
+
+/* List styles. A list of groups (`Group as="li"`) is a layout: a flex item shows no marker, so it gets no
+   marker room either. */
+:where(.vui, .vui *):is(ul, ol):where(:not(:has(> li.vui-group))) {
+  list-style-position: outside;
+  padding-left: 1rem;
+  margin-left: 0.5rem;
+}
+
+:where(.vui, .vui *):is(ul) {
+  list-style-type: disc;
+}
+
+:where(.vui, .vui *):is(ol) {
+  list-style-type: decimal;
+}
+
+:where(.vui, .vui *):is(ul) li::marker {
+  color: var(--c-icon-accent);
+}
+
+:where(.vui, .vui *):is(ul, ol) li {
+  padding-left: 0;
+}
+
+@keyframes vui-text-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(0.08em);
+  }
+}
+
+@keyframes vui-stream-word-in {
+  from {
+    opacity: 0;
+  }
+}
+
+.vui-stream-word {
+  display: inline;
+  animation: vui-stream-word-in 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vui-stream-word {
+    animation: none;
+  }
+}
+
+/* Small width: viewport <= 768px (VUI's single breakpoint).
+   Kept at the bottom of base.css so -sm classes tie-break over base classes by source order. */
+@media (max-width: 768px) {
+  .size-xs-sm {
+    font-size: var(--size-xs);
+    line-height: var(--line-height-xs);
+  }
+
+  .size-sm-sm {
+    font-size: var(--size-sm);
+    line-height: var(--line-height-sm);
+  }
+
+  .size-md-sm {
+    font-size: var(--size-md);
+    line-height: var(--line-height-md);
+  }
+
+  .size-lg-sm {
+    font-size: var(--size-lg);
+    line-height: var(--line-height-lg);
+  }
+
+  .size-xl-sm {
+    font-size: var(--size-xl);
+    line-height: var(--line-height-xl);
+  }
+
+  .size-2xl-sm {
+    font-size: var(--size-2xl);
+    line-height: var(--line-height-2xl);
+  }
+
+  .vui-w-sm {
+    width: var(--vui-w-sm);
+    flex-shrink: 0;
+  }
+
+  .vui-w-auto-sm {
+    width: auto;
+    flex-shrink: 1;
+  }
+
+  .vui-min-w-sm {
+    min-width: var(--vui-min-w-sm);
+  }
+
+  .vui-max-w-sm {
+    max-width: var(--vui-max-w-sm);
+  }
+
+  .vui-gap-none-sm {
+    gap: 0;
+  }
+
+  .vui-gap-sm {
+    gap: var(--vui-gap-r-sm) var(--vui-gap-c-sm);
+  }
+
+  .vui-pad-none-sm {
+    --pad-v: 0;
+    --pad-v-next: 0;
+    padding: 0;
+  }
+
+  .vui-pad-sm {
+    --pad-v: var(--vui-pad-v-sm);
+    --pad-v-next: var(--vui-pad-v-next-sm);
+    padding: var(--vui-pad-v-sm) var(--vui-pad-h-sm);
+  }
+
+  /* isVertical={{ sm: ... }}: row is the flex default, so only vui-flex-col has a base twin. */
+  .vui-flex-col-sm {
+    flex-direction: column;
+  }
+
+  /* In a column stack on mobile, flex-basis: 0% from .vui-flex-1 splits height equally and clips unequal children. */
+  .vui-flex-col-sm > .vui-flex-1 {
+    flex: 1 1 auto;
+  }
+
+  .vui-flex-row-sm {
+    flex-direction: row;
+  }
+
+  .vui-flex-col-reverse-sm {
+    flex-direction: column-reverse;
+  }
+
+  .vui-flex-row-reverse-sm {
+    flex-direction: row-reverse;
+  }
+
+  .vui-group.vui-flex-row-sm[class*="vui-overlap-"] > * + * {
+    margin-block-start: 0;
+    margin-block-end: 0;
+    margin-inline-end: 0;
+    margin-inline-start: calc(var(--vui-overlap) * -1);
+  }
+
+  .vui-group.vui-flex-row-reverse-sm[class*="vui-overlap-"] > * + * {
+    margin-block-start: 0;
+    margin-block-end: 0;
+    margin-inline-start: 0;
+    margin-inline-end: calc(var(--vui-overlap) * -1);
+  }
+
+  .vui-group.vui-flex-col-sm[class*="vui-overlap-"] > * + * {
+    margin-inline-start: 0;
+    margin-inline-end: 0;
+    margin-block-end: 0;
+    margin-block-start: calc(var(--vui-overlap) * -1);
+  }
+
+  .vui-group.vui-flex-col-reverse-sm[class*="vui-overlap-"] > * + * {
+    margin-inline-start: 0;
+    margin-inline-end: 0;
+    margin-block-start: 0;
+    margin-block-end: calc(var(--vui-overlap) * -1);
+  }
+
+  .vui-hidden-sm {
+    display: none;
+  }
+}
+
+/* Large-only hiding: show={{ md: false }} with a visible small width. */
+@media (min-width: 769px) {
+  .vui-hidden-md {
+    display: none;
+  }
+}

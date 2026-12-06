@@ -1,0 +1,280 @@
+.vui-markdown {
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* Headings */
+.vui-markdown h1,
+.vui-markdown h2,
+.vui-markdown h3,
+.vui-markdown h4,
+.vui-markdown h5,
+.vui-markdown h6 {
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  font-weight: 520;
+  line-height: 1.3;
+}
+
+.vui-markdown h1:first-child,
+.vui-markdown h2:first-child,
+.vui-markdown h3:first-child,
+.vui-markdown h4:first-child,
+.vui-markdown h5:first-child,
+.vui-markdown h6:first-child {
+  margin-top: 0;
+}
+
+.vui-markdown h1 {
+  font-size: 1.75em;
+}
+
+.vui-markdown h2 {
+  font-size: 1.5em;
+}
+
+.vui-markdown h3 {
+  font-size: 1.25em;
+}
+
+.vui-markdown h4 {
+  font-size: 1.1em;
+}
+
+.vui-markdown h5 {
+  font-size: 1em;
+}
+
+.vui-markdown h6 {
+  font-size: 1em;
+  color: var(--c-text-muted);
+}
+
+/* Single font-size mode */
+.vui-markdown--single-font-size h1,
+.vui-markdown--single-font-size h2,
+.vui-markdown--single-font-size h3,
+.vui-markdown--single-font-size h4,
+.vui-markdown--single-font-size h5,
+.vui-markdown--single-font-size h6 {
+  font-family: "Lato" !important;
+  font-size: 1em !important;
+}
+
+.vui-markdown--single-font-size h1::before,
+.vui-markdown--single-font-size h2::before,
+.vui-markdown--single-font-size h3::before,
+.vui-markdown--single-font-size h4::before,
+.vui-markdown--single-font-size h5::before,
+.vui-markdown--single-font-size h6::before {
+  color: var(--c-text-muted);
+}
+
+.vui-markdown--single-font-size h1::before {
+  content: "# ";
+}
+
+.vui-markdown--single-font-size h2::before {
+  content: "## ";
+}
+
+.vui-markdown--single-font-size h3::before {
+  content: "### ";
+}
+
+.vui-markdown--single-font-size h4::before {
+  content: "#### ";
+}
+
+.vui-markdown--single-font-size h5::before {
+  content: "##### ";
+}
+
+.vui-markdown--single-font-size h6::before {
+  content: "###### ";
+}
+
+/* Paragraphs */
+.vui-markdown p {
+  margin: 0.75em 0;
+}
+
+.vui-markdown p:first-child {
+  margin-top: 0;
+}
+
+.vui-markdown p:last-child {
+  margin-bottom: 0;
+}
+
+/* Links */
+.vui-markdown a {
+  color: var(--c-text-default);
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+  text-decoration-skip-ink: auto;
+  text-decoration-color: var(--c-border-accent);
+}
+
+.vui-markdown a:hover {
+  color: var(--c-text-accent);
+  text-decoration-color: var(--c-border-accent);
+}
+
+/* Lists */
+.vui-markdown ul,
+.vui-markdown ol {
+  margin: 0.75em 0;
+  padding-left: 1.5em;
+}
+
+.vui-markdown ul {
+  list-style-type: disc;
+}
+
+.vui-markdown ol {
+  list-style-type: decimal;
+}
+
+.vui-markdown li {
+  margin: 0.25em 0;
+}
+
+.vui-markdown li > ul,
+.vui-markdown li > ol {
+  margin: 0.25em 0;
+}
+
+/* Task lists (GFM) */
+.vui-markdown li:has(> input[type="checkbox"]) {
+  list-style: none;
+  display: flex;
+  align-items: baseline;
+  gap: 0.5em;
+}
+
+.vui-markdown ul:has(> li > input[type="checkbox"]:first-child) {
+  padding-left: 0;
+}
+
+.vui-markdown li > input[type="checkbox"] {
+  margin: 0;
+}
+
+/* Blockquotes */
+.vui-markdown blockquote:not(.vui) {
+  margin: 0.75em 0;
+  padding: 0.5em 1em;
+  border-left: 3px solid var(--c-border-info);
+  background: var(--c-bg-muted);
+  color: var(--c-text-muted);
+}
+
+.vui-markdown blockquote:not(.vui) p {
+  margin: 0;
+}
+
+.vui-markdown blockquote:not(.vui) blockquote {
+  margin-top: 0.5em;
+}
+
+/* Code - inline */
+.vui-markdown code {
+  border-bottom: 1px dashed var(--c-border-muted);
+}
+.vui-markdown a code {
+  border: none;
+}
+
+/* Code - blocks */
+.vui-markdown pre {
+  display: block;
+  margin: 0.5em 0;
+  padding: 0.5em 0.75em;
+  box-shadow: inset 0 0 0 1px var(--c-border-muted);
+  border-radius: var(--vui-radius-sm);
+  overflow-x: auto;
+}
+
+/* A block, so its line height sets the lines' spacing, not the surrounding text's. */
+.vui-markdown pre code {
+  display: block;
+  padding: 0;
+  background: transparent;
+  line-height: 1.5;
+  border: none;
+}
+
+/* Tables, styled via the vui-table classes from the renderer, and diagrams */
+.vui-markdown .vui-table-container,
+.vui-markdown .vui-mermaid {
+  margin: 0.75em 0;
+}
+
+/* `overflow-wrap: anywhere` collapses min-content column widths to ~1ch; reset so `.vui-table-scroll` scrolls horizontally. */
+.vui-markdown .vui-table {
+  overflow-wrap: normal;
+}
+
+/* Images */
+.vui-markdown img {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--vui-radius-sm);
+}
+
+/* Strikethrough (GFM) */
+.vui-markdown del {
+  text-decoration: line-through;
+  color: var(--c-text-muted);
+}
+
+/* Highlight (`==text==`) */
+.vui-markdown mark {
+  color: inherit;
+  background: var(--c-bg-accent);
+  border-radius: var(--vui-radius-xs);
+  padding: 0 0.15em;
+  box-decoration-break: clone;
+}
+
+/* Strong and emphasis */
+.vui-markdown strong {
+  font-weight: 520;
+}
+
+.vui-markdown em {
+  font-style: italic;
+}
+
+/* Definition lists */
+.vui-markdown dl {
+  margin: 0.75em 0;
+}
+
+.vui-markdown dt {
+  font-weight: 520;
+  margin-top: 0.5em;
+}
+
+.vui-markdown dd {
+  margin-left: 1.5em;
+  color: var(--c-text-muted);
+}
+
+/* Footnotes (GFM) */
+.vui-markdown .footnotes {
+  margin-top: 2em;
+  padding-top: 1em;
+  border-top: 1px solid var(--c-border-muted);
+  font-size: 0.85em;
+  color: var(--c-text-muted);
+}
+
+/* Abbreviations */
+.vui-markdown abbr[title] {
+  text-decoration: underline dotted;
+  cursor: help;
+}

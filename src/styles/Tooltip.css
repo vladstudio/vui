@@ -1,0 +1,62 @@
+.vui-tooltip-positioner {
+  z-index: 1002;
+}
+
+.vui-tooltip-popup {
+  position: relative;
+  z-index: 1000;
+  background-color: var(--c-bg-tooltip);
+  color: var(--c-text-tooltip);
+  padding: var(--pad-sm) var(--pad-md);
+  font-size: var(--size-sm);
+  line-height: 1.4;
+  border-radius: var(--vui-radius-lg);
+  corner-shape: squircle;
+  max-width: 240px;
+  word-wrap: break-word;
+}
+
+.vui-tooltip-trigger {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+  max-width: 100%;
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+  cursor: inherit;
+}
+
+/* An `isMax` child fills the trigger, so the trigger fills its row. */
+.vui-tooltip-trigger:has(> .vui-flex-1) {
+  flex: 1;
+  min-width: 0;
+}
+
+.vui-tooltip-arrow {
+  width: 8px;
+  height: 8px;
+  background-color: var(--c-bg-tooltip);
+  transform: rotate(45deg);
+}
+
+.vui-tooltip-arrow[data-side="top"] {
+  bottom: -4px;
+}
+
+.vui-tooltip-arrow[data-side="bottom"] {
+  top: -4px;
+}
+
+.vui-tooltip-arrow[data-side="left"] {
+  right: -4px;
+}
+
+.vui-tooltip-arrow[data-side="right"] {
+  left: -4px;
+}

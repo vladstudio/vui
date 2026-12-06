@@ -1,0 +1,14 @@
+.vui-calendar-weekday {
+  flex: 1;
+  text-align: center;
+}
+
+.vui-calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+}
+
+.vui-calendar-day-outside {
+  opacity: 0.3;
+}

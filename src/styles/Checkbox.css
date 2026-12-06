@@ -1,0 +1,43 @@
+.checkbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--c-bg);
+  border: 1px solid var(--c-border-default);
+  border-radius: var(--vui-radius-xs);
+  corner-shape: squircle;
+  flex-shrink: 0;
+  transition:
+    background-color 0.075s ease,
+    border-color 0.075s ease,
+    color 0.075s ease;
+  outline: none;
+}
+
+.checkbox:hover {
+  border-color: var(--c-border-accent);
+}
+
+.checkbox:focus-visible {
+  outline: 2px solid var(--c-outline);
+}
+
+.checkbox[data-checked] {
+  background-color: var(--c-border-accent);
+  border-color: var(--c-border-accent);
+  box-shadow: var(--vui-shadow-input);
+  color: white;
+}
+
+.checkbox[data-indeterminate] {
+  background-color: var(--c-text-accent);
+  border-color: var(--c-text-accent);
+  color: white;
+}
+
+.checkbox-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: currentColor;
+}

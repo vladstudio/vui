@@ -1,0 +1,82 @@
+.card {
+  border-radius: var(--vui-radius-lg);
+  /* Not `hidden`, which makes the card a scroll container and breaks sticky children. */
+  overflow: clip;
+  /* Not `squircle`: Chrome skips painting a squircle-clipped box taller than its 16384 device px max texture size. */
+  corner-shape: round;
+}
+
+.card .card,
+[data-base-ui-portal] .card {
+  border-radius: var(--vui-radius-md);
+}
+
+.card-default {
+  background-color: color-mix(in srgb, var(--c-bg) 95%, transparent) !important;
+  border: 1px solid transparent;
+  box-shadow: var(--vui-shadow-card);
+}
+
+.card-elevated {
+  background-color: var(--c-bg) !important;
+  border: 1px solid var(--c-border-muted);
+  box-shadow: var(--vui-shadow-card-elevated);
+}
+
+.card-muted {
+  background-color: var(--c-bg-muted) !important;
+  border: 1px solid var(--c-bg-muted);
+  box-shadow: var(--vui-shadow-card);
+}
+
+.card-bordered {
+  border: 1px solid var(--c-border-muted);
+}
+
+.card-info {
+  background-color: var(--c-bg-info) !important;
+  border: 1px solid var(--c-bg-info);
+}
+
+.card-success {
+  background-color: var(--c-bg-success) !important;
+  border: 1px solid var(--c-bg-success);
+}
+
+.card-danger {
+  background-color: var(--c-bg-danger) !important;
+  border: 1px solid var(--c-bg-danger);
+}
+
+.card-ai {
+  background-color: var(--c-bg-ai-card) !important;
+  border: 1px solid var(--c-border-ai-card);
+}
+
+.card-secondary {
+  background-color: var(--c-bg-secondary) !important;
+  border: 1px solid var(--c-bg-secondary);
+}
+
+.card-accent {
+  background-color: var(--c-bg-accent) !important;
+  border: 1px solid var(--c-accent-muted);
+}
+
+.card-ghost {
+  background: none;
+  border: 1px solid transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+
+/* After the kinds, so it wins over their borders. */
+.card-hover-bordered:is(:hover, :has(:focus-visible)) {
+  border-color: var(--c-border-muted);
+}
+
+.card-selected {
+  border-color: var(--c-border-accent) !important;
+  background-color: var(--c-bg);
+  box-shadow: var(--vui-shadow-card);
+}

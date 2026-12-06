@@ -1,0 +1,52 @@
+/* Accordion Component Styles */
+
+.vui-accordion {
+  width: 100%;
+}
+
+.vui-accordion-card {
+  overflow: hidden;
+}
+
+.vui-accordion-item {
+  position: relative;
+}
+
+.vui-accordion-header {
+  width: 100%;
+  font-weight: normal;
+}
+
+.vui-accordion-trigger {
+  width: 100%;
+  text-align: left;
+}
+
+.vui-accordion-trigger > .vui.text:first-child {
+  flex: 1;
+}
+
+.vui-accordion-icon {
+  transition: transform 0.2s ease;
+  transform-origin: center;
+}
+
+.vui-accordion-item[data-open] .vui-accordion-icon {
+  transform: rotate(45deg);
+}
+
+.vui-accordion-panel {
+  overflow: hidden;
+  transition:
+    height var(--vui-dur-base) var(--vui-ease-out),
+    opacity var(--vui-dur-base) var(--vui-ease-out);
+}
+
+.vui-accordion-panel[data-closed] {
+  height: 0;
+  opacity: 0;
+}
+
+.vui-accordion-panel[data-open] {
+  height: var(--accordion-panel-height);
+}

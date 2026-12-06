@@ -1,0 +1,250 @@
+.badge {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.badge.is-truncated,
+.badge.is-truncated > .truncate-end {
+  flex-shrink: 1;
+  min-width: 0;
+}
+
+.badge-pill,
+.badge-pillBordered {
+  padding: 0.125em 0.5em;
+  border: 1px solid;
+}
+
+/* Scale pill text from its size token (rather than parent em or !important) so explicit size props
+   still apply and heading parents do not inflate the badge. */
+.badge-pill.size-xs,
+.badge-pillBordered.size-xs {
+  --vui-badge-size: var(--size-xs);
+}
+.badge-pill.size-sm,
+.badge-pillBordered.size-sm {
+  --vui-badge-size: var(--size-sm);
+}
+.badge-pill.size-md,
+.badge-pillBordered.size-md {
+  --vui-badge-size: var(--size-md);
+}
+.badge-pill.size-lg,
+.badge-pillBordered.size-lg {
+  --vui-badge-size: var(--size-lg);
+}
+.badge-pill.size-xl,
+.badge-pillBordered.size-xl {
+  --vui-badge-size: var(--size-xl);
+}
+.badge-pill.size-2xl,
+.badge-pillBordered.size-2xl {
+  --vui-badge-size: var(--size-2xl);
+}
+
+.badge.badge-pill,
+.badge.badge-pillBordered {
+  font-size: calc(var(--vui-badge-size, var(--size-sm)) * 0.933334);
+}
+
+/* A pill with an icon tucks it in at the vertical padding, not the full horizontal pad. */
+.badge-pill.has-icon,
+.badge-pillBordered.has-icon {
+  padding-left: 0.25em;
+}
+
+/* Pill bordered variants */
+.badge-pillBordered {
+  background-color: var(--c-bg);
+  color: var(--c-text-badge);
+}
+
+.badge-pillBordered.badge-info {
+  color: var(--c-text-badge-info);
+  border-color: var(--c-border-badge-info);
+}
+
+.badge-pillBordered.badge-success {
+  color: var(--c-text-badge-success);
+  border-color: var(--c-border-badge-success);
+}
+
+.badge-pillBordered.badge-accent {
+  color: var(--c-text-badge-accent);
+  border-color: var(--c-border-badge-accent);
+}
+
+.badge-pillBordered.badge-muted {
+  color: var(--c-text-badge);
+  border-color: var(--c-border-badge-muted);
+}
+
+.badge-pillBordered.badge-danger {
+  color: var(--c-text-danger);
+  border-color: var(--c-border-danger);
+}
+
+.badge-pillBordered.badge-warning {
+  color: var(--c-text-badge-warning);
+  border-color: var(--c-border-badge-warning);
+}
+
+.badge-pillBordered.badge-ai {
+  color: var(--c-text-badge-ai);
+  border-color: var(--c-border-badge-ai);
+}
+
+/* Pill filled — colored bg, inverted text */
+.badge-pill {
+  color: var(--c-text-badge-inverted);
+}
+
+.badge-pill.badge-info {
+  border-color: var(--c-bg-badge-info);
+}
+.badge-pill.badge-success {
+  border-color: var(--c-bg-badge-success);
+}
+.badge-pill.badge-accent {
+  border-color: var(--c-bg-badge-accent);
+}
+.badge-pill.badge-muted {
+  border-color: var(--c-bg-badge-muted);
+}
+.badge-pill.badge-danger {
+  border-color: var(--c-bg-badge-danger);
+}
+.badge-pill.badge-warning {
+  border-color: var(--c-bg-badge-warning);
+}
+.badge-pill.badge-ai {
+  border-color: var(--c-bg-badge-ai);
+}
+
+/* Dot variant (default); an icon leads any variant's label */
+.badge-dot,
+.badge.has-icon {
+  gap: 0.3em;
+}
+
+/* A badge's icon box shrinks to the badge's own text size: VUI icon boxes are a text line tall, which
+   inflates any badge with an icon past the height of a text-only badge. */
+.badge.has-icon > .icon {
+  width: 1em;
+  height: 1em;
+}
+
+.badge-dot.badge-info {
+  color: var(--c-text-badge-info);
+}
+.badge-dot.badge-success {
+  color: var(--c-text-badge-success);
+}
+.badge-dot.badge-accent {
+  color: var(--c-text-badge-accent);
+}
+.badge-dot.badge-muted {
+  color: var(--c-text-badge);
+}
+.badge-dot.badge-danger {
+  color: var(--c-text-danger);
+}
+.badge-dot.badge-warning {
+  color: var(--c-text-badge-warning);
+}
+.badge-dot.badge-ai {
+  color: var(--c-text-badge-ai);
+}
+
+/* Shared bullet/circle shape */
+.badge-dot::before,
+.badge-circle,
+.badge-circleBordered {
+  width: 0.55em;
+  height: 0.55em;
+  border-radius: 50%;
+  corner-shape: round;
+}
+
+.badge-dot::before {
+  content: "";
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.badge-dot.has-icon::before {
+  display: none;
+}
+
+.badge-circleBordered {
+  background-color: var(--c-bg);
+  border: 1px solid;
+}
+
+/* Shared filled colors: dot bullet, circle, and pill background */
+.badge-dot.badge-info::before,
+.badge-circle.badge-info,
+.badge-pill.badge-info {
+  background-color: var(--c-bg-badge-info);
+}
+
+.badge-dot.badge-success::before,
+.badge-circle.badge-success,
+.badge-pill.badge-success {
+  background-color: var(--c-bg-badge-success);
+}
+
+.badge-dot.badge-accent::before,
+.badge-circle.badge-accent,
+.badge-pill.badge-accent {
+  background-color: var(--c-bg-badge-accent);
+}
+
+.badge-dot.badge-muted::before,
+.badge-circle.badge-muted,
+.badge-pill.badge-muted {
+  background-color: var(--c-bg-badge-muted);
+}
+
+.badge-dot.badge-danger::before,
+.badge-circle.badge-danger,
+.badge-pill.badge-danger {
+  background-color: var(--c-bg-badge-danger);
+}
+
+.badge-dot.badge-warning::before,
+.badge-circle.badge-warning,
+.badge-pill.badge-warning {
+  background-color: var(--c-bg-badge-warning);
+}
+
+.badge-dot.badge-ai::before,
+.badge-circle.badge-ai,
+.badge-pill.badge-ai {
+  background-color: var(--c-bg-badge-ai);
+}
+
+.badge-circleBordered.badge-info {
+  border-color: var(--c-text-badge-info);
+}
+.badge-circleBordered.badge-success {
+  border-color: var(--c-text-badge-success);
+}
+.badge-circleBordered.badge-accent {
+  border-color: var(--c-text-badge-accent);
+}
+.badge-circleBordered.badge-muted {
+  border-color: var(--c-text-badge);
+}
+.badge-circleBordered.badge-danger {
+  border-color: var(--c-text-danger);
+}
+.badge-circleBordered.badge-warning {
+  border-color: var(--c-text-badge-warning);
+}
+.badge-circleBordered.badge-ai {
+  border-color: var(--c-text-badge-ai);
+}

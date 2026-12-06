@@ -1,0 +1,42 @@
+.radio {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--c-bg);
+  border: 1px solid var(--c-border-default);
+  border-radius: 50%;
+  corner-shape: round;
+  flex-shrink: 0;
+  transition:
+    background-color 0.075s ease,
+    border-color 0.075s ease;
+  outline: none;
+}
+
+.radio:hover {
+  border-color: var(--c-border-accent);
+}
+
+.radio:focus-visible {
+  outline: 2px solid var(--c-outline);
+}
+
+.radio[data-checked] {
+  background-color: var(--c-border-accent);
+  border-color: var(--c-border-accent);
+  box-shadow: var(--vui-shadow-input);
+}
+
+.radio-indicator {
+  flex-shrink: 0;
+  width: 0.375em;
+  height: 0.375em;
+  background-color: white;
+  border-radius: 50%;
+  transform: scale(0);
+  transition: transform 0.075s ease;
+}
+
+.radio[data-checked] .radio-indicator {
+  transform: scale(1);
+}

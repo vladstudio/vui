@@ -1,0 +1,37 @@
+.selectable-row {
+  align-self: flex-start;
+  transition: background-color 0.075s ease;
+}
+
+.selectable-row:not(.selectable-row-static):not(.selectable-row-disabled) {
+  cursor: pointer;
+}
+
+.selectable-row:not(.selectable-row-static):not(.selectable-row-disabled):hover {
+  background: var(--c-bg-secondary);
+}
+
+.selectable-row.selectable-row-disabled {
+  cursor: not-allowed;
+}
+
+/* Keep the soft accent tint for the default (ghost) row when selected.
+   For non-ghost kinds, Card's .card-selected handles the visual via accent border + shadow. */
+.selectable-row.card-ghost.card-selected {
+  background: var(--c-bg-accent);
+  border-color: transparent !important;
+  box-shadow: none;
+}
+
+/* Control-only disabled visuals are handled on the inner control; keep the row label readable. */
+
+.selectable-row-text {
+  display: flex;
+  align-items: center;
+  flex: 1 1 auto;
+  min-width: 0;
+  gap: var(--space-xs);
+  font-size: inherit;
+  line-height: var(--line-height);
+  user-select: none;
+}

@@ -1,0 +1,111 @@
+/* NumberField */
+
+.number-field {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.number-field-group {
+  display: flex;
+  flex-wrap: nowrap;
+  width: 100%;
+  align-items: stretch;
+  padding: 0;
+  margin: 0;
+}
+
+.number-field-group > .number-field-segment {
+  border-radius: 0;
+  position: relative;
+}
+
+.number-field-group > .number-field-segment:not(:first-child) {
+  margin-left: -1px;
+}
+
+.number-field-group > .number-field-segment:first-child {
+  border-radius: var(--vui-radius-md) 0 0 var(--vui-radius-md);
+}
+
+.number-field-group > .number-field-segment:last-child {
+  border-radius: 0 var(--vui-radius-md) var(--vui-radius-md) 0;
+}
+
+.number-field-group > .number-field-segment:only-child {
+  border-radius: var(--vui-radius-md);
+}
+
+.number-field-group > .number-field-segment:hover,
+.number-field-group > .number-field-segment:focus-within,
+.number-field-group > .number-field-segment:focus-visible {
+  z-index: 1;
+}
+
+/* Steppers and scrub area inherit styling from .button.
+   Only the stepper sizing differs from a regular button. */
+.number-field-group > .button {
+  width: 2.5em;
+  min-width: 2.5em;
+  padding: 0;
+  justify-content: center;
+  user-select: none;
+}
+
+/* Input field */
+.number-field-input {
+  width: 100%;
+  min-width: 3em;
+  border: 1px solid var(--c-border-default);
+  background: var(--c-bg);
+  color: var(--c-text-default);
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  outline: none;
+  box-shadow: var(--vui-shadow-input);
+  transition: border-color 0.075s ease;
+  cursor: text;
+  border-radius: 0;
+  position: relative;
+}
+
+.number-field-input:focus {
+  outline: 2px solid var(--c-outline);
+}
+
+/* Kind variants — input styling only; steppers inherit from .button-${kind} */
+.number-field-bordered .number-field-input {
+  border-color: var(--c-border-muted);
+  box-shadow: none;
+}
+
+/* .button-bordered has transparent bg by default; NumberField wants the steppers
+   to match the input surface. */
+.number-field-bordered > .number-field-group > .button {
+  background: var(--c-bg);
+}
+
+.number-field-secondary .number-field-input {
+  border-color: var(--c-bg-secondary);
+  background: var(--c-bg-secondary);
+  box-shadow: var(--vui-shadow-input-sm);
+}
+
+/* `secondary` has no .button-secondary counterpart — style child buttons inline. */
+.number-field-secondary > .number-field-group > .button {
+  border-color: var(--c-bg-secondary);
+  background: var(--c-bg-secondary);
+  box-shadow: none;
+}
+
+/* Scrub grip area */
+.number-field-scrub-area {
+  padding: 0 var(--pad-sm);
+  cursor: ew-resize;
+}
+
+/* Disabled state handled by global [data-disabled] rule */

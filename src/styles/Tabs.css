@@ -1,0 +1,142 @@
+/*
+ * The list leaves room for the braces of its first and last tabs, and spaces tabs so a closing brace's nib stays a clear
+ * gap from the next tab.
+ */
+.vui-tabs-list {
+  --vui-brace-stroke: 1.33px;
+  /* The space between a brace and its tab, on every side. */
+  --vui-brace-gap: 2px;
+  --vui-brace-nib: 3px;
+  /* How far the caps reach over the tab. */
+  --vui-brace-cap: 1px;
+  --vui-brace-nib-radius: 3px;
+  --vui-brace-radius: 3px;
+  /* From the tab's edge out to the nib's tip, and from its top out to the cap's top. */
+  --vui-brace-reach: calc(var(--vui-brace-nib) + var(--vui-brace-stroke) + var(--vui-brace-gap));
+  --vui-brace-rise: calc(var(--vui-brace-stroke) + var(--vui-brace-gap));
+  --vui-brace-lead: 0.18s cubic-bezier(0.2, 0, 0, 1);
+  --vui-brace-trail: 0.26s cubic-bezier(0.34, 1.3, 0.64, 1) 0.06s;
+  position: relative;
+  /* Tabs that don't fit scroll sideways rather than spill past the row. */
+  overflow-x: auto;
+  scrollbar-width: none;
+  /* A tab scrolled into view brings its braces too. */
+  scroll-padding-inline: var(--vui-brace-reach);
+}
+
+/* Outranks the list Group's own gap and pad classes. */
+.vui-tabs-list.vui-group {
+  column-gap: calc(var(--vui-brace-reach) + var(--vui-brace-gap));
+  padding: var(--vui-brace-rise) var(--vui-brace-reach);
+}
+
+.vui-tabs-list[data-fill] .vui-tabs-tab {
+  flex: 1;
+}
+
+.vui-tabs-tab {
+  justify-content: center;
+}
+
+.vui-tabs-tab.button-ghost[data-active],
+.vui-tabs-tab.button-ghost[data-active]:hover {
+  background: var(--c-bg-accent);
+}
+
+/*
+ * The indicator is a pair of the logo's braces around the active tab, just clear of its background.
+ * Each brace follows its own edge of the tab: on a switch the leading brace moves first and the
+ * trailing one follows with a slight overshoot, so the selection stretches toward the new tab, then
+ * closes around it.
+ */
+.vui-tabs-indicator {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  color: var(--c-icon-accent);
+}
+
+.vui-tabs-brace {
+  position: absolute;
+  top: calc(var(--active-tab-top) - var(--vui-brace-rise));
+  height: calc(var(--active-tab-height) + 2 * var(--vui-brace-rise));
+  width: calc(var(--vui-brace-reach) + var(--vui-brace-cap));
+}
+
+/* The braces move only on a tab switch; on a resize they keep to their tab. */
+.vui-tabs-indicator[data-switching] .vui-tabs-brace {
+  transition: left var(--vui-brace-lead);
+}
+
+.vui-tabs-brace[data-side="start"] {
+  left: calc(var(--active-tab-left) - var(--vui-brace-reach));
+}
+
+/* The closing brace is the opening one, mirrored. */
+.vui-tabs-brace[data-side="end"] {
+  /* From the left: in a scrolled row, the right edge is the visible one, not the tabs' end. */
+  left: calc(var(--active-tab-left) + var(--active-tab-width) - var(--vui-brace-cap));
+  transform: scaleX(-1);
+}
+
+.vui-tabs-indicator[data-switching][data-activation-direction="right"]
+  .vui-tabs-brace[data-side="start"],
+.vui-tabs-indicator[data-switching][data-activation-direction="left"]
+  .vui-tabs-brace[data-side="end"] {
+  transition: left var(--vui-brace-trail);
+}
+
+/*
+ * A brace is two halves, each a cap and a stem drawn by borders. A half's ::after bends its stem's
+ * inner end outward into the nib, where the halves meet. Only the stems stretch with the tab's
+ * height, so the caps and the nib keep the logo's proportions at every size.
+ */
+.vui-tabs-brace > span {
+  position: absolute;
+  left: var(--vui-brace-nib);
+  right: 0;
+  border: var(--vui-brace-stroke) solid currentColor;
+  border-right: none;
+}
+
+.vui-tabs-brace > span::after {
+  content: "";
+  position: absolute;
+  left: calc(-1 * (var(--vui-brace-nib) + var(--vui-brace-stroke)));
+  width: calc(var(--vui-brace-nib) + var(--vui-brace-stroke));
+  height: var(--vui-brace-nib-radius);
+  border: var(--vui-brace-stroke) solid currentColor;
+  border-left: none;
+}
+
+.vui-tabs-brace > span:first-child {
+  top: 0;
+  bottom: calc(50% - var(--vui-brace-stroke) / 2 + var(--vui-brace-nib-radius));
+  border-bottom: none;
+  border-top-left-radius: var(--vui-brace-radius);
+}
+
+.vui-tabs-brace > span:first-child::after {
+  top: 100%;
+  border-top: none;
+  border-bottom-right-radius: var(--vui-brace-nib-radius);
+}
+
+.vui-tabs-brace > span:last-child {
+  bottom: 0;
+  top: calc(50% - var(--vui-brace-stroke) / 2 + var(--vui-brace-nib-radius));
+  border-top: none;
+  border-bottom-left-radius: var(--vui-brace-radius);
+}
+
+.vui-tabs-brace > span:last-child::after {
+  bottom: 100%;
+  border-bottom: none;
+  border-top-right-radius: var(--vui-brace-nib-radius);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vui-tabs-indicator[data-switching] .vui-tabs-brace {
+    transition: none;
+  }
+}

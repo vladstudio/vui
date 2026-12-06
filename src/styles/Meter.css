@@ -1,0 +1,47 @@
+.vui-meter {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  width: 100%;
+}
+
+.vui-meter-track {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 9px;
+  padding: 1px;
+  border-radius: 999px;
+  corner-shape: round;
+  border: 1px solid var(--c-border-muted);
+  overflow: hidden;
+}
+
+.vui-meter-indicator {
+  display: block;
+  /* Override Base UI's inline `height: inherit`, which resolves to the track's outer height instead of its padded content box. */
+  height: 100% !important;
+  border-radius: 999px;
+  corner-shape: round;
+  transition: width 0.3s ease;
+}
+
+.vui-meter-default .vui-meter-indicator {
+  background-color: var(--c-icon-info);
+}
+
+.vui-meter-accent .vui-meter-indicator {
+  background-color: var(--c-icon-accent);
+}
+
+.vui-meter-success .vui-meter-indicator {
+  background-color: var(--c-icon-success);
+}
+
+.vui-meter-warning .vui-meter-indicator {
+  background-color: var(--c-icon-warning);
+}
+
+.vui-meter-danger .vui-meter-indicator {
+  background-color: var(--c-icon-danger);
+}

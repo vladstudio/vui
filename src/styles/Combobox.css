@@ -1,0 +1,15 @@
+.vui-combobox-positioner {
+  /* As wide as the field, so a long option truncates instead of widening the popup past it, such as past a dialog. */
+  width: var(--anchor-width);
+  z-index: 1002;
+}
+
+.vui-combobox-item,
+.vui-select-trigger,
+.vui-select-item {
+  white-space: nowrap;
+}
+
+.vui-select-trigger > :first-child {
+  min-width: 0;
+}

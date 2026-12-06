@@ -1,0 +1,66 @@
+/* Dialog Styles */
+
+@keyframes vui-dialog-popup-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -50%) translateY(6px) scale(0.97);
+  }
+}
+@keyframes vui-dialog-popup-out {
+  to {
+    opacity: 0;
+    transform: translate(-50%, -50%) translateY(4px) scale(0.98);
+  }
+}
+@keyframes vui-dialog-backdrop-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes vui-dialog-backdrop-out {
+  to {
+    opacity: 0;
+  }
+}
+
+.vui-dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  background: var(--c-bg-backdrop);
+  z-index: 1000;
+}
+.vui-dialog-backdrop[data-open] {
+  animation: vui-dialog-backdrop-in var(--vui-dur-base) var(--vui-ease-out);
+}
+.vui-dialog-backdrop[data-closed] {
+  animation: vui-dialog-backdrop-out var(--vui-dur-fast) var(--vui-ease-in) forwards;
+}
+
+.vui-dialog-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1001;
+  /* Same viewport guard as the height cap: without it a wide `w` (e.g. 40 = 800px)
+     pushes the centered popup past the screen edges on phones, hiding the close button. */
+  max-width: calc(100vw - 2rem);
+  max-height: calc(100dvh - 2rem);
+}
+
+.vui-dialog-popup[data-open] {
+  animation: vui-dialog-popup-in var(--vui-dur-base) var(--vui-ease-out);
+}
+
+.vui-dialog-popup[data-closed] {
+  animation: vui-dialog-popup-out var(--vui-dur-fast) var(--vui-ease-in) forwards;
+}
+
+.vui-dialog-content {
+  overflow-y: auto;
+}
+
+/* The frame takes the overlay background; `!important` outranks the elevated card's own. */
+.vui-dialog-popup > .card {
+  background-color: var(--c-bg-dialog) !important;
+}

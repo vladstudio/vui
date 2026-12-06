@@ -1,0 +1,100 @@
+/* The page's own styles, for apps whose whole page is VUI: the document's text, margin,
+   backgrounds, and native scrollbars. index.css imports this; an app that shares its page
+   with other styles imports components.css alone. */
+@import "./bg.css";
+
+html,
+body {
+  font-size: var(--size-base);
+  line-height: var(--line-height-base);
+  font-weight: 400;
+  letter-spacing: 0.006em;
+}
+
+body {
+  margin: 0;
+  color: var(--c-text-default);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+.root,
+#root {
+  isolation: isolate;
+}
+
+/* Icons outside VUI elements, which base.css leaves to the host page. */
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.icon-xs {
+  width: var(--line-height-xs);
+  height: var(--line-height-xs);
+}
+
+.icon-sm {
+  width: var(--line-height-sm);
+  height: var(--line-height-sm);
+}
+
+.icon-md {
+  width: var(--line-height-md);
+  height: var(--line-height-md);
+}
+
+.icon-lg {
+  width: var(--line-height-lg);
+  height: var(--line-height-lg);
+}
+
+.icon-xl {
+  width: var(--line-height-xl);
+  height: var(--line-height-xl);
+}
+
+.icon.is-inline {
+  height: 1em;
+  vertical-align: middle;
+}
+
+/* Native scrollbars — match ScrollArea look */
+::-webkit-scrollbar {
+  width: 0.625rem;
+  height: 0.625rem;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--c-border-default);
+  background-clip: padding-box;
+  border: 0.1875rem solid transparent;
+  border-radius: 0.5rem;
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* Firefox (no ::-webkit-scrollbar support) — fall back to browser preset */
+@supports not selector(::-webkit-scrollbar) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--c-border-default) transparent;
+  }
+}

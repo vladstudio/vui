@@ -1,0 +1,415 @@
+/* VUI CSS Variables — structure inspired by kui2, palette & Lato font from vlad.studio */
+:root {
+  color-scheme: light;
+
+  /* Fonts */
+  --font-sans:
+    "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: "Iosevka", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Text sizes: fractional for proper 1.6 line height */
+  --size-base: 14px;
+  --line-height-base: 22px;
+
+  --size-xs: 13px;
+  --size-sm: 14px;
+  --size-md: 17px;
+  --size-lg: 21px;
+  --size-xl: 27px;
+  --size-2xl: 37px;
+  --size-xs-mono: 12.333px;
+  --size-sm-mono: 14px;
+
+  --line-height-xs: 20px;
+  --line-height-sm: 22px;
+  --line-height-md: 28px;
+  --line-height-lg: 38px;
+  --line-height-xl: 48px;
+  --line-height-2xl: 58px;
+
+  /* Element Padding */
+  --pad-xs: 3px;
+  --pad-sm: 6px;
+  --pad-md: 9px;
+  --pad-lg: 13px;
+  --pad-xl: 20px;
+  --pad-2xl: 32px;
+
+  /* Gap */
+  --gap-xs: 3px;
+  --gap-sm: 6px;
+  --gap-md: 9px;
+  --gap-lg: 13px;
+  --gap-xl: 30px;
+  --gap-2xl: 48px;
+
+  /* Width (22px steps) */
+  --w-1: 22px;
+  --w-2: 44px;
+  --w-3: 66px;
+  --w-4: 88px;
+  --w-5: 110px;
+  --w-6: 132px;
+  --w-7: 154px;
+  --w-8: 176px;
+  --w-9: 198px;
+  --w-10: 220px;
+  --w-11: 242px;
+  --w-12: 264px;
+  --w-14: 308px;
+  --w-16: 352px;
+  --w-18: 396px;
+  --w-20: 440px;
+  --w-24: 528px;
+  --w-28: 616px;
+  --w-32: 704px;
+  --w-36: 792px;
+  --w-40: 880px;
+  --w-44: 968px;
+  --w-48: 1056px;
+  --w-52: 1144px;
+  --w-60: 1320px;
+  --w-64: 1408px;
+  --w-68: 1496px;
+  --w-74: 1628px;
+  --w-80: 1760px;
+
+  /* Height (22px steps) */
+  --h-1: 22px;
+  --h-2: 44px;
+  --h-3: 66px;
+  --h-4: 88px;
+  --h-5: 110px;
+  --h-6: 132px;
+  --h-7: 154px;
+  --h-8: 176px;
+  --h-9: 198px;
+  --h-10: 220px;
+  --h-11: 242px;
+  --h-12: 264px;
+  --h-14: 308px;
+  --h-16: 352px;
+  --h-18: 396px;
+  --h-20: 440px;
+  --h-24: 528px;
+  --h-28: 616px;
+  --h-32: 704px;
+  --h-36: 792px;
+  --h-40: 880px;
+  --h-44: 968px;
+  --h-48: 1056px;
+  --h-52: 1144px;
+  --h-60: 1320px;
+  --h-64: 1408px;
+  --h-68: 1496px;
+  --h-74: 1628px;
+  --h-80: 1760px;
+
+  /* Radius */
+  --vui-radius-xs: 0.175rem;
+  --vui-radius-sm: 0.25rem;
+  --vui-radius-md: 0.5rem;
+  --vui-radius-lg: 0.75rem;
+  --vui-radius-xl: 1.25rem;
+
+  /* Z-index */
+  --z-10: 10;
+  --z-20: 20;
+  --z-30: 30;
+  --z-40: 40;
+  --z-50: 50;
+
+  /* Motion */
+  --vui-dur-instant: 75ms;
+  --vui-dur-fast: 120ms;
+  --vui-dur-base: 180ms;
+  --vui-dur-slow: 240ms;
+  --vui-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --vui-ease-in: cubic-bezier(0.4, 0, 1, 1);
+
+  /* Colors — Light mode (vlad.studio warm palette) */
+  --c-bg: #ffffff;
+  --c-bg-page: hsl(24, 24%, 98%);
+  --c-bg-dialog: hsl(24, 24%, 99%);
+  --c-bg-hover: hsl(24, 48%, 93%);
+  --c-text-default: hsl(32, 2%, 20%);
+  --c-border-default: hsl(24, 30%, 80%);
+
+  /* Accent (vlad.studio warm orange) */
+  --c-text-accent: hsl(18, 82%, 48%);
+  --c-icon-accent: hsl(18, 82%, 55%);
+  --c-bg-accent: hsl(24, 80%, 95%);
+  --c-border-accent: hsl(24, 80%, 74%);
+
+  /* Muted */
+  --c-bg-muted: hsla(24, 60%, 99%, 0.78);
+  --c-text-muted: hsl(32, 4%, 47%);
+  --c-icon-muted: hsl(30, 6%, 56%);
+  --c-border-muted: hsla(24, 45%, 70%, 0.35);
+  --c-accent-muted: hsl(24, 80%, 88%);
+
+  /* Primary (vlad.studio teal) */
+  --c-bg-primary: hsl(180, 50%, 40%);
+  --c-bg-primary-hover: hsl(180, 50%, 35%);
+  --c-text-primary: #ffffff;
+  --c-icon-primary: #ffffff;
+  --c-border-primary: hsl(180, 52%, 32%);
+
+  /* Primary Danger */
+  --c-bg-primary-danger: hsl(12, 72%, 48%);
+  --c-bg-primary-danger-hover: hsl(12, 72%, 42%);
+  --c-border-primary-danger: hsl(12, 75%, 38%);
+
+  /* Info */
+  --c-bg-info: hsla(195, 72%, 52%, 0.13);
+  --c-text-info: hsl(195, 62%, 34%);
+  --c-icon-info: hsl(195, 62%, 38%);
+  --c-border-info: hsla(195, 62%, 38%, 0.28);
+
+  /* Success (vlad.studio deep teal) */
+  --c-bg-success: hsla(180, 72%, 30%, 0.12);
+  --c-text-success: hsl(180, 72%, 28%);
+  --c-icon-success: hsl(180, 72%, 30%);
+  --c-border-success: hsla(180, 72%, 30%, 0.28);
+
+  /* Danger (vlad.studio coral red) */
+  --c-bg-danger: hsla(12, 80%, 55%, 0.14);
+  --c-text-danger: hsl(12, 75%, 45%);
+  --c-icon-danger: hsl(12, 80%, 50%);
+  --c-border-danger: hsla(12, 80%, 50%, 0.32);
+
+  /* Alt / AI (vlad.studio violet) */
+  --c-bg-ai: hsla(270, 55%, 40%, 0.1);
+  --c-text-ai: hsl(270, 55%, 40%);
+  --c-icon-ai: hsl(270, 55%, 44%);
+  --c-border-ai: hsla(270, 55%, 44%, 0.35);
+  --c-bg-ai-primary: hsl(270, 55%, 42%);
+  --c-bg-ai-primary-hover: hsl(270, 55%, 36%);
+  --c-border-ai-primary: hsl(270, 58%, 32%);
+  --c-bg-ai-card: hsl(270, 50%, 97%);
+  --c-border-ai-card: hsl(270, 32%, 86%);
+
+  /* Warning */
+  --c-bg-warning: hsla(38, 86%, 52%, 0.14);
+  --c-text-warning: hsl(34, 72%, 34%);
+  --c-icon-warning: hsl(36, 76%, 40%);
+  --c-border-warning: hsla(36, 76%, 40%, 0.28);
+
+  /* Secondary */
+  --c-bg-secondary: hsla(24, 30%, 50%, 0.08);
+
+  /* Backdrop & Tooltip */
+  --c-bg-backdrop: hsla(24, 16%, 20%, 0.45);
+  --c-bg-tooltip: hsl(36, 20%, 16%);
+  --c-text-tooltip: #ffffff;
+
+  /* Badges */
+  --c-text-badge: hsl(32, 6%, 44%);
+  --c-text-badge-inverted: #ffffff;
+  --c-text-badge-info: hsl(195, 62%, 34%);
+  --c-text-badge-success: hsl(180, 72%, 28%);
+  --c-text-badge-accent: hsl(18, 82%, 46%);
+  --c-text-badge-muted: hsl(32, 4%, 47%);
+  --c-bg-badge-info: hsl(195, 62%, 38%);
+  --c-bg-badge-success: hsl(180, 72%, 30%);
+  --c-bg-badge-accent: hsl(18, 82%, 52%);
+  --c-bg-badge-muted: hsl(32, 6%, 48%);
+  --c-bg-badge-danger: hsl(12, 75%, 48%);
+  --c-text-badge-warning: hsl(34, 72%, 34%);
+  --c-bg-badge-warning: hsl(36, 76%, 42%);
+  --c-text-badge-ai: hsl(270, 55%, 40%);
+  --c-bg-badge-ai: hsl(270, 55%, 42%);
+  --c-border-badge-warning: hsla(36, 76%, 42%, 0.22);
+  --c-border-badge-ai: hsla(270, 55%, 42%, 0.22);
+  --c-border-badge-info: hsla(195, 62%, 38%, 0.22);
+  --c-border-badge-success: hsla(180, 72%, 30%, 0.22);
+  --c-border-badge-accent: hsla(18, 82%, 52%, 0.24);
+  --c-border-badge-muted: hsla(32, 6%, 48%, 0.22);
+  --c-border-badge-danger: hsla(12, 75%, 48%, 0.22);
+
+  /* Focus outline */
+  --c-outline: hsla(24, 70%, 64%, 0.4);
+
+  /* Shadow base colors (warm vlad.studio shadow) */
+  --c-shadow-input: hsla(36, 10%, 20%, 0.025);
+  --c-shadow-top-edge: #ffffff;
+  --c-shadow-card: hsla(28, 18%, 32%, 0.09);
+  --c-shadow-button: hsla(28, 18%, 32%, 0.08);
+  --c-shadow-button-bottom: hsla(28, 18%, 32%, 0.05);
+  --c-shadow-primary: hsla(180, 50%, 24%, 0.22);
+  --c-shadow-primary-bottom: hsla(180, 60%, 16%, 0.1);
+
+  /* Shadows */
+  --vui-shadow-input: inset 0 2px 0 var(--c-shadow-input);
+  --vui-shadow-input-sm: inset 0 1px 0 var(--c-shadow-input);
+  --vui-shadow-card:
+    inset 0 1px 0 var(--c-shadow-top-edge), 0px 1px 3px 0px var(--c-shadow-card),
+    0px 1px 1px 0px var(--c-shadow-card);
+  --vui-shadow-card-reach: 6px;
+  --vui-shadow-card-elevated:
+    inset 0 1px 0 var(--c-shadow-top-edge), 0px 1px 2px 0px var(--c-shadow-card),
+    0px 4px 8px 0px var(--c-shadow-card), 0px 12px 24px 0px var(--c-shadow-card);
+  --vui-shadow-button-default:
+    0px 2px 4px 0px var(--c-shadow-button), 0px 1px 1px 0px var(--c-shadow-button),
+    0px -2px 0px 0px var(--c-shadow-button-bottom) inset;
+  --vui-shadow-button-primary:
+    0px 2px 4px 0px var(--c-shadow-primary), 0px 1px 1px 0px var(--c-shadow-primary),
+    0px -2px 0px 0px var(--c-shadow-primary-bottom) inset;
+  --vui-shadow-button-active: inset 0px 0px 2px 2px var(--c-shadow-button);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --vui-dur-instant: 0ms;
+    --vui-dur-fast: 0ms;
+    --vui-dur-base: 0ms;
+    --vui-dur-slow: 0ms;
+  }
+}
+
+/* Mobile breakpoint: 1.2x scale for touch ergonomics */
+@media (max-width: 768px) {
+  :root {
+    --size-base: 18px;
+    --line-height-base: 26.5px;
+
+    --size-xs: 16px;
+    --size-sm: 18px;
+    --size-md: 20.5px;
+    --size-lg: 25px;
+    --size-xl: 32.5px;
+    --size-2xl: 44.5px;
+    --size-xs-mono: 15px;
+    --size-sm-mono: 17px;
+
+    --line-height-xs: 20.5px;
+    --line-height-sm: 25px;
+    --line-height-md: 32.5px;
+    --line-height-lg: 44.5px;
+    --line-height-xl: 57.5px;
+    --line-height-2xl: 69.5px;
+
+    --pad-xs: 4px;
+    --pad-sm: 6px;
+    --pad-md: 11px;
+    --pad-lg: 18px;
+    --pad-xl: 28px;
+    --pad-2xl: 38px;
+
+    --gap-xs: 4px;
+    --gap-sm: 6px;
+    --gap-md: 11px;
+    --gap-lg: 18px;
+    --gap-xl: 38px;
+    --gap-2xl: 58px;
+  }
+}
+
+/* Dark mode (vlad.studio dark palette) */
+.dark {
+  color-scheme: dark;
+  --c-bg: hsl(210, 5%, 18%);
+  --c-bg-page: hsl(210, 5%, 14%);
+  --c-bg-dialog: hsl(210, 5%, 20%);
+  --c-bg-hover: hsla(210, 5%, 45%, 0.22);
+  --c-text-default: hsl(20, 6%, 94%);
+  --c-border-default: hsla(210, 5%, 44%, 0.55);
+
+  /* Accent */
+  --c-text-accent: hsl(18, 82%, 62%);
+  --c-icon-accent: hsl(18, 82%, 56%);
+  --c-bg-accent: hsla(14, 54%, 34%, 0.45);
+  --c-border-accent: hsl(16, 64%, 40%);
+
+  /* Muted */
+  --c-bg-muted: hsla(210, 5%, 18%, 0.65);
+  --c-text-muted: hsl(20, 6%, 62%);
+  --c-icon-muted: hsl(20, 6%, 58%);
+  --c-border-muted: hsla(210, 5%, 40%, 0.32);
+  --c-accent-muted: hsla(16, 64%, 36%, 0.28);
+
+  /* Primary (vlad.studio dark teal) */
+  --c-bg-primary: hsl(160, 60%, 26%);
+  --c-bg-primary-hover: hsl(160, 60%, 32%);
+  --c-text-primary: hsl(20, 6%, 96%);
+  --c-icon-primary: hsl(20, 6%, 96%);
+  --c-border-primary: hsl(160, 62%, 18%);
+
+  /* Primary Danger */
+  --c-bg-primary-danger: hsl(5, 60%, 44%);
+  --c-bg-primary-danger-hover: hsl(5, 60%, 50%);
+  --c-border-primary-danger: hsl(5, 62%, 34%);
+
+  /* Info */
+  --c-bg-info: hsla(210, 60%, 45%, 0.2);
+  --c-text-info: hsl(206, 72%, 72%);
+  --c-icon-info: hsl(206, 72%, 72%);
+  --c-border-info: hsla(210, 60%, 55%, 0.28);
+
+  /* Success */
+  --c-bg-success: hsla(160, 60%, 40%, 0.18);
+  --c-text-success: hsl(160, 56%, 56%);
+  --c-icon-success: hsl(160, 56%, 56%);
+  --c-border-success: hsla(160, 60%, 44%, 0.32);
+
+  /* Danger */
+  --c-bg-danger: hsla(5, 60%, 50%, 0.18);
+  --c-text-danger: hsl(5, 76%, 68%);
+  --c-icon-danger: hsl(5, 76%, 68%);
+  --c-border-danger: hsla(5, 65%, 56%, 0.32);
+
+  /* Alt / AI */
+  --c-bg-ai: hsla(292, 32%, 36%, 0.35);
+  --c-text-ai: hsl(292, 48%, 74%);
+  --c-icon-ai: hsl(292, 48%, 74%);
+  --c-border-ai: hsl(292, 32%, 44%);
+  --c-bg-ai-primary: hsl(292, 34%, 36%);
+  --c-bg-ai-primary-hover: hsl(292, 34%, 44%);
+  --c-border-ai-primary: hsl(292, 36%, 24%);
+  --c-bg-ai-card: hsl(292, 26%, 24%);
+  --c-border-ai-card: hsl(292, 28%, 34%);
+
+  /* Warning */
+  --c-bg-warning: hsla(38, 72%, 48%, 0.14);
+  --c-text-warning: hsl(40, 64%, 66%);
+  --c-icon-warning: hsl(40, 64%, 66%);
+  --c-border-warning: hsla(40, 64%, 56%, 0.3);
+
+  /* Secondary */
+  --c-bg-secondary: hsla(210, 5%, 50%, 0.12);
+
+  /* Backdrop & Tooltip */
+  --c-bg-backdrop: hsla(20, 4%, 8%, 0.78);
+  --c-bg-tooltip: hsl(20, 6%, 92%);
+  --c-text-tooltip: hsl(20, 5%, 12%);
+
+  /* Badges */
+  --c-text-badge: hsl(20, 6%, 64%);
+  --c-text-badge-inverted: #ffffff;
+  --c-text-badge-info: hsl(206, 72%, 68%);
+  --c-text-badge-success: hsl(160, 56%, 56%);
+  --c-text-badge-accent: hsl(18, 82%, 62%);
+  --c-text-badge-muted: hsl(20, 6%, 54%);
+  --c-bg-badge-info: hsl(210, 52%, 34%);
+  --c-bg-badge-success: hsl(160, 52%, 28%);
+  --c-bg-badge-accent: hsl(16, 68%, 36%);
+  --c-bg-badge-muted: hsl(210, 5%, 32%);
+  --c-bg-badge-danger: hsl(5, 56%, 38%);
+  --c-text-badge-warning: hsl(40, 64%, 64%);
+  --c-bg-badge-warning: hsl(38, 56%, 30%);
+  --c-text-badge-ai: hsl(292, 48%, 74%);
+  --c-bg-badge-ai: hsl(292, 34%, 36%);
+  --c-border-badge-warning: hsla(40, 64%, 64%, 0.28);
+  --c-border-badge-ai: hsla(292, 48%, 74%, 0.28);
+
+  --c-outline: hsla(24, 70%, 54%, 0.35);
+
+  /* Shadow base colors - Dark mode */
+  --c-shadow-input: hsla(0, 0%, 0%, 0.1);
+  --c-shadow-top-edge: hsla(0, 0%, 100%, 0.05);
+  --c-shadow-card: hsla(0, 0%, 0%, 0.22);
+  --c-shadow-button: hsla(0, 0%, 0%, 0.22);
+  --c-shadow-button-bottom: hsla(0, 0%, 0%, 0.14);
+  --c-shadow-primary: hsla(160, 60%, 6%, 0.35);
+  --c-shadow-primary-bottom: hsla(0, 0%, 0%, 0.16);
+}

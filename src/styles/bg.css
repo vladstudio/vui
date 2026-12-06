@@ -1,0 +1,23 @@
+body,
+.bg-page {
+  background-color: var(--c-bg-page);
+}
+
+.bg-watercolor {
+  background: var(--c-bg-page) url("../assets/bg.webp") no-repeat center top / cover fixed;
+}
+
+html.dark.bg-watercolor,
+html.dark .bg-watercolor {
+  background-image: url("../assets/bg-dark.webp");
+}
+
+html.bg-watercolor body {
+  background: transparent;
+}
+
+.debug,
+.debug * {
+  background: radial-gradient(circle at center, #ff00ff03, #ff00ff18) !important;
+  box-shadow: inset 0 0 0 1px #f0f1 !important;
+}

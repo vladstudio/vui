@@ -1,0 +1,12 @@
+.vui-datepicker-trigger {
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+/* base-ui positioner gets min-width: var(--anchor-width); when the trigger wrapper
+   ends up wider than the input (label/hint stretch, full-width parent flex item, etc.)
+   the popup would inherit that width. Pin the popup to max-content so it's the
+   Calendar's natural size regardless of anchor width. */
+.vui-datepicker-popup {
+  width: max-content;
+}

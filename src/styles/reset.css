@@ -1,0 +1,54 @@
+/* CSS RESET, for VUI elements and everything inside them, so it never touches a host page's
+   other elements. :where() keeps each selector's specificity as if it were unscoped. The layer, declared
+   before any other when this file loads first, keeps it below every other rule, so a host's layered styles,
+   such as Tailwind's utilities, still apply to the host's elements inside a VUI element. */
+@layer vui-reset {
+  :where(.vui, .vui *) {
+    box-sizing: border-box;
+    margin: 0;
+    background: none;
+    border: none;
+    outline: none;
+
+    &::before,
+    &::after {
+      box-sizing: border-box;
+    }
+
+    &:is(img, picture, video, canvas, svg) {
+      max-width: 100%;
+    }
+
+    &:is(input, button, textarea, select) {
+      font: inherit;
+    }
+
+    /* Text in a button aligns as its surroundings', not centred: `justify` places a button's items, and
+       `isCentered` centres its text. */
+    &:is(button) {
+      text-align: inherit;
+    }
+
+    &:is(p, h1, h2, h3, h4, h5, h6) {
+      overflow-wrap: break-word;
+    }
+
+    &:is(p) {
+      text-wrap: pretty;
+    }
+
+    &:is(h1, h2, h3, h4, h5, h6) {
+      text-wrap: balance;
+    }
+
+    &:focus-visible {
+      outline-offset: -2px;
+    }
+
+    /* `hidden` wins over a component's own `display`, such as a hidden `Group`'s flex. Important, as a layered rule
+       loses to every unlayered one otherwise. */
+    &[hidden]:not([hidden="until-found"]) {
+      display: none !important;
+    }
+  }
+}

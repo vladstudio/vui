@@ -1,0 +1,35 @@
+.vui-collapsible {
+  width: 100%;
+  min-width: 0;
+}
+
+.vui-collapsible-trigger {
+  width: 100%;
+  text-align: left;
+}
+
+.card > .vui-collapsible > .vui-collapsible-trigger:focus-visible {
+  outline-offset: -2px;
+}
+
+.vui-collapsible-panel {
+  overflow: hidden;
+  height: var(--collapsible-panel-height);
+  transition:
+    height var(--vui-dur-base) var(--vui-ease-out),
+    opacity var(--vui-dur-base) var(--vui-ease-out);
+}
+
+.vui-collapsible-instant .vui-collapsible-panel {
+  transition: none;
+}
+
+.vui-collapsible-panel[data-closed] {
+  height: 0;
+  opacity: 0;
+}
+
+/* Clip only while the height animates, so wide content can overflow to the parent's scroller. */
+.vui-collapsible-panel[data-open]:not([data-starting-style]):not([data-ending-style]) {
+  overflow: visible;
+}

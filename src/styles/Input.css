@@ -1,0 +1,76 @@
+.input {
+  /* display: flex; */
+  /* align-items: center; */
+  gap: var(--gap-sm);
+  outline: none;
+  transition: border-color 0.075s ease;
+  width: 100%;
+  font-family: inherit;
+  border-radius: var(--vui-radius-md);
+  corner-shape: squircle;
+  text-align: left;
+  min-width: 0;
+}
+
+.input-default {
+  background-color: var(--c-bg);
+  border: 1px solid var(--c-border-default);
+  box-shadow: var(--vui-shadow-input);
+  color: var(--c-text-default);
+}
+
+.input-bordered {
+  border: 1px solid var(--c-border-muted);
+  color: var(--c-text-default);
+}
+
+.input-secondary {
+  background-color: var(--c-bg-secondary);
+  box-shadow: var(--vui-shadow-input-sm);
+  border: 1px solid var(--c-bg-secondary);
+  color: var(--c-text-default);
+}
+
+.input-ghost {
+  background-color: transparent;
+  border: 1px solid transparent;
+  color: var(--c-text-default);
+}
+
+.input-ghost:focus-within {
+  background-color: var(--c-bg);
+  border-color: var(--c-border-default);
+  box-shadow: var(--vui-shadow-input);
+}
+
+.input-box {
+  display: flex;
+  align-items: center;
+}
+
+.input:focus-within {
+  outline: 2px solid var(--c-outline);
+}
+
+.base-input {
+  all: unset;
+  flex: 1;
+  min-width: 0;
+}
+
+.textarea :is(.base-input, .vui-mention-editor) {
+  --vui-textarea-max-h: 50dvh;
+  max-height: var(--vui-textarea-max-h);
+  overflow-y: auto;
+  overflow-wrap: anywhere;
+}
+
+[role="dialog"] .textarea :is(.base-input, .vui-mention-editor) {
+  --vui-textarea-max-h: 30dvh;
+}
+
+.vui-autocomplete-positioner {
+  /* As wide as the field, so a long option truncates instead of widening the popup past it, such as past a dialog. */
+  width: var(--anchor-width);
+  z-index: 1002;
+}

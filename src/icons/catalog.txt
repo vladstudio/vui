@@ -1,0 +1,2661 @@
+IconAbstractDots : shape pattern scatter background decorative
+IconAccessibility : universal access disability inclusive wheelchair
+IconAddAbove : insert create new row before
+IconAddBelow : insert create new row after
+IconAddItem : append entry create object list
+IconAddMagic : create generate smart insert ai
+IconAddSection : insert block append divide heading
+IconAddressBook : contact directory people phone numbers
+IconAdjustContrast IconAdjustContrast2 : brightness display image photo screen
+IconAiAgents : robot assistant automation bot autonomous
+IconAiDeveloper : machine learning coding programmer engineer
+IconAiLoading : generating spinner progress thinking processing
+IconAirBaloon : hot float sky fly festival
+IconAirbag : car safety protection vehicle crash
+IconAirplay : streaming screen cast display mirror
+IconAlarmAlert : notification bell warning siren urgent
+IconAlarmCheck : notification reminder confirmed done successful
+IconAlarmClock : wake time morning schedule timer
+IconAlarmMinus : remove reminder notification decrease fewer
+IconAlarmOff : silence mute disable notification none
+IconAlarmPlus : new reminder notification create schedule
+IconAlbum IconAlbum2 IconAlbum3 : music record collection photos gallery
+IconAlertInfo : notice message details help note
+IconAlertQuestion : help notice prompt unsure ask
+IconAlertWarning : danger caution problem error attention
+IconAlien : extraterrestrial ufo space creature monster
+IconAlign2Bottom : vertical place objects lower down
+IconAlign2DistributeHorizontal : space evenly across width spread
+IconAlign2DistributeVertical : space evenly height spread stack
+IconAlign2Horizontal : center objects row middle width
+IconAlign2Left : objects start edge west position
+IconAlign2Right : objects end edge east position
+IconAlign2Top : vertical objects upper upward position
+IconAlign2Vertical : center objects column middle height
+IconAlign3Bottom : objects row lower edge down
+IconAlign3Horizontal : row middle center objects width
+IconAlign3Left : objects start west edge row
+IconAlign3Right : objects end east edge row
+IconAlign3Top : objects row upper edge upward
+IconAlign3Vertical : column middle center objects height
+IconAlignBottom : place lower edge objects row
+IconAlignDistributeHorizontal : even spacing width spread across
+IconAlignDistributeVertical : even spacing height spread stacked
+IconAlignHorizontal : center row width middle objects
+IconAlignLeft : text start edge justify paragraph
+IconAlignRight : text end edge justify paragraph
+IconAlignTidyUp : arrange organize cleanup snap neat
+IconAlignTop : place upper edge objects row
+IconAlignVertical : center column height middle objects
+IconAnchor : ship nautical moor secure boat
+IconAngle : geometry degree corner shape measure
+IconAngleDotted : geometry degree corner dashed measure
+IconAnimationBounce : motion spring jump elastic physics
+IconAnimationFast : motion speed quick rapid playback
+IconAnimationFrames : motion timeline keyframes sequence video
+IconAnimationObj : motion element moving tween layer
+IconAnimationRepeat : motion loop iterate cycle playback
+IconAntenna IconAntenna2 : signal radio broadcast wireless receiver
+IconApartmentBuilding : city residence flats property urban
+IconAperture : camera lens photography shutter focus
+IconAppStack : layers software suite multiple windows
+IconAppStore : marketplace download install applications shop
+IconApple : fruit food fresh healthy snack
+IconApplications : software programs grid launcher tools
+IconArchive IconArchive2 : storage box save history backup
+IconArchiveBookmark : saved storage favorite keep marked
+IconArchiveCheck : stored verified done confirmed backup
+IconArchiveClock : storage scheduled timed history pending
+IconArchiveContent IconArchiveContent2 : storage files documents inside browse
+IconArchiveDownload : retrieve stored get export fetch
+IconArchiveExport IconArchiveExport2 : send stored share extract upload
+IconArchiveMinus : remove stored fewer delete box
+IconArchivePencil : edit stored rename modify box
+IconArchivePlus : new stored item save create
+IconArchiveSearch : find stored lookup inspect box
+IconArchiveSparkle : smart storage magic generate suggest
+IconArchiveSync : refresh storage update replicate backup
+IconAreaLight : illumination lamp glow scene rectangle
+IconArmchair : furniture seat sofa lounge relax
+IconArrowAnticlockwiseText : rewind counterclockwise rotate paragraph direction
+IconArrowBackToBottomLeft : undo restore return origin corner
+IconArrowBackToBottomRight : undo restore return origin corner
+IconArrowBackToUpLeft : undo restore return origin corner
+IconArrowBackToUpRight : undo restore return origin corner
+IconArrowBoldDown : heavy big direction downward move
+IconArrowBoldDownFromLine : heavy direction below edge move
+IconArrowBoldDownToLine : heavy direction toward edge move
+IconArrowBoldLeft : heavy direction westward move back
+IconArrowBoldLeftFromLine : heavy direction away edge westward
+IconArrowBoldLeftToLine : heavy direction toward edge westward
+IconArrowBoldRight : heavy direction eastward move forward
+IconArrowBoldRightFromLine : heavy direction away edge eastward
+IconArrowBoldRightSparkle : heavy forward magic generate send
+IconArrowBoldRightToLine : heavy direction toward edge eastward
+IconArrowBoldUp : heavy direction upward move ascend
+IconArrowBoldUpFromLine : heavy direction away edge upward
+IconArrowBoldUpToLine : heavy direction toward edge upward
+IconArrowCornerBottomLeft : turn bend curve diagonal southwest
+IconArrowCornerBottomRight : turn bend curve diagonal southeast
+IconArrowCornerUpLeft : turn bend curve diagonal northwest
+IconArrowCornerUpRight : turn bend curve diagonal northeast
+IconArrowDashedRotateAnticlockwise : spin counterclockwise circular motion segmented
+IconArrowDashedRotateClockwise : spin circular segmented turn refresh
+IconArrowDiagonalIn IconArrowDiagonalIn2 : compress shrink minimize collapse contract
+IconArrowDoorIn IconArrowDoorIn22 : enter arrival login import admit
+IconArrowDoorOut IconArrowDoorOut2 IconArrowDoorOut3 : exit leave logout export depart
+IconArrowDotRotateAnticlockwise : spin counterclockwise circular points loader
+IconArrowDotRotateClockwise : spin circular points loader refresh
+IconArrowDottedRotateAnticlockwise : spin counterclockwise circular dashed loader
+IconArrowDown : direction downward move descend south
+IconArrowDownFromLine : direction downward away edge descend
+IconArrowDownLeft : diagonal southwest direction descend move
+IconArrowDownRight : diagonal southeast direction descend move
+IconArrowDownToLine : direction downward toward edge descend
+IconArrowFromCornerBottomLeft : origin diagonal outward southwest escape
+IconArrowFromCornerBottomRight : origin diagonal outward southeast escape
+IconArrowFromCornerUpLeft : origin diagonal outward northwest escape
+IconArrowFromCornerUpRight : origin diagonal outward northeast escape
+IconArrowLeft : direction westward move back previous
+IconArrowLeftFromLine : direction westward away edge back
+IconArrowLeftToLine : direction westward toward edge back
+IconArrowMoveToBottom : send lower reposition layer down
+IconArrowMoveToTop : send raise reposition layer upward
+IconArrowPerspDoorIn : enter perspective depth import arrival
+IconArrowPerspDoorOut : exit perspective depth export departure
+IconArrowRight : direction eastward move forward next
+IconArrowRightFromLine : direction eastward away edge forward
+IconArrowRightToLine : direction eastward toward edge forward
+IconArrowRotate : refresh reload spin turn redo
+IconArrowRotateAnticlockwise : counterclockwise spin turn undo refresh
+IconArrowRotateAnticlockwiseCheck : counterclockwise verified synced restored confirmed
+IconArrowRotateAnticlockwiseSlash : counterclockwise disabled blocked sync denied
+IconArrowRotateAnticlockwiseXmark : counterclockwise failed sync error cancel
+IconArrowRotateClockwise : redo spin turn refresh circular
+IconArrowRotateClockwisePlus : redo spin add refresh update
+IconArrowRotateClockwiseSlash : redo disabled blocked sync denied
+IconArrowSymbolDown : pointer indicator dropdown southward descend
+IconArrowSymbolDownLeft : pointer indicator diagonal southwest corner
+IconArrowSymbolDownRight : pointer indicator diagonal southeast corner
+IconArrowSymbolLeft : pointer indicator westward back previous
+IconArrowSymbolRight : pointer indicator eastward forward next
+IconArrowSymbolUp : pointer indicator ascend northward rise
+IconArrowSymbolUpLeft : pointer indicator diagonal northwest corner
+IconArrowSymbolUpRight : pointer indicator diagonal northeast corner
+IconArrowThroughCircleRight : piercing pass eastward forward penetrate
+IconArrowThroughLineDown : piercing pass downward descend southward
+IconArrowThroughLineLeft : piercing pass westward back penetrate
+IconArrowThroughLineRight : piercing pass eastward forward penetrate
+IconArrowThroughLineUp : piercing pass upward ascend northward
+IconArrowToCornerBottomLeft : destination diagonal inward southwest embed
+IconArrowToCornerBottomRight : destination diagonal inward southeast embed
+IconArrowToCornerTopLeft : destination diagonal inward northwest embed
+IconArrowToCornerTopRight : destination diagonal inward northeast embed
+IconArrowTrendDown : decline decrease loss chart statistics
+IconArrowTrendUp : growth increase gain chart statistics
+IconArrowTriangleLineDown : collapse scroll southward descend reveal
+IconArrowTriangleLineExpand : fullscreen open reveal stretch outward
+IconArrowTriangleLineExpandDiagonal IconArrowTriangleLineExpandDiagonal2 IconArrowTriangleLineExpandDiagonal3 IconArrowTriangleLineExpandDiagonal4 : fullscreen enlarge stretch corners maximize
+IconArrowTriangleLineLeft : eject collapse westward back retract
+IconArrowTriangleLineMinimizeDiagonal IconArrowTriangleLineMinimizeDiagonal2 : shrink restore corners reduce contract
+IconArrowTriangleLineRight : eject collapse eastward forward retract
+IconArrowTriangleLineUp : eject expand northward ascend reveal
+IconArrowTurnDown IconArrowTurnDown2 : redirect bend southward corner descend
+IconArrowTurnLeft IconArrowTurnLeft2 : redirect bend westward corner back
+IconArrowTurnRight IconArrowTurnRight2 : redirect bend eastward corner forward
+IconArrowTurnUp IconArrowTurnUp2 : redirect bend northward corner ascend
+IconArrowUp : direction upward ascend rise northward
+IconArrowUpDownTrail : bidirectional motion exchange swoosh vertical
+IconArrowUpFromLine : direction upward away edge ascend
+IconArrowUpLeft : diagonal northwest direction ascend move
+IconArrowUpRight : diagonal northeast direction ascend external
+IconArrowUpToLine IconArrowUpToLine1 : direction upward toward edge ascend
+IconArrowsAllDirections : omnidirectional pan move every way
+IconArrowsBoldOppositeDirection : exchange swap heavy opposing transfer
+IconArrowsConverge : merge narrow funnel gather focus
+IconArrowsCross : intersect opposing diagonal swap cancel
+IconArrowsDiagonalOppositeDirection IconArrowsDiagonalOppositeDirection2 : stretch shrink opposing exchange resize
+IconArrowsExpand : enlarge stretch resize grow outward
+IconArrowsExpandDiagonal IconArrowsExpandDiagonal2 IconArrowsExpandDiagonal3 IconArrowsExpandDiagonal4 IconArrowsExpandDiagonal5 IconArrowsExpandDiagonal6 : enlarge maximize resize stretch corners
+IconArrowsExpandX : widen horizontal stretch grow sideways
+IconArrowsExpandY : heighten vertical stretch grow lengthwise
+IconArrowsFilter : sort narrow funnel refine stream
+IconArrowsFromLineX : diverge horizontal away axis spread
+IconArrowsFromLineY : diverge vertical away axis spread
+IconArrowsLeftRightTrail : horizontal motion exchange swoosh sideways
+IconArrowsOppositeDirectionX : horizontal swap exchange opposing sideways
+IconArrowsOppositeDirectionY : vertical swap exchange opposing lengthwise
+IconArrowsReduceDiagonal IconArrowsReduceDiagonal2 : shrink minimize resize corners contract
+IconArrowsReduceX : narrow horizontal compress shrink sideways
+IconArrowsReduceY : shorten vertical compress shrink lengthwise
+IconArrowsRotateCenter : spin pivot orbit middle circular
+IconArrowsSpin : whirl loader circular refresh loop
+IconArrowsThroughLineX : horizontal pass cross axis traverse
+IconArrowsThroughLineY : vertical pass cross axis traverse
+IconArrowsToCenter : gather middle funnel collapse converge
+IconArrowsToLineX : horizontal converge axis narrow tighten
+IconArrowsToLineY IconArrowsToLineY2 : vertical converge axis narrow tighten
+IconArrowsTransaction : transfer exchange money swap payment
+IconArrowsUpRightDownLeft : diagonal quadrants multidirectional resize move
+IconArtificialIntelligence : machine learning brain smart neural
+IconAscendingSorting IconAscendingSorting2 : order rank lowest upward arrange
+IconAspectRatioHorizontal IconAspectRatioHorizontal2 : landscape wide rectangle dimensions proportions
+IconAspectRatioSquare IconAspectRatioSquare2 : equal dimensions proportions rectangle shape
+IconAspectRatioVertical IconAspectRatioVertical2 : portrait tall rectangle dimensions proportions
+IconAsterisk : reference footnote required star multiply
+IconAtSign : email handle mention username address
+IconAtmMachine : cash withdraw bank terminal money
+IconAtom : science physics molecule particle chemistry
+IconAugmentedReality IconAugmentedReality2 : virtual overlay camera glasses headset
+IconAutoFocus : camera lens sharpness target adjustment
+IconAutomatedLogistics IconAutomatedLogistics2 : robotic warehouse conveyor shipping supply
+IconAward IconAward2 : medal trophy prize winner ribbon
+IconAwardCertificate : diploma achievement document credential recognition
+IconAwardPlaque : trophy recognition honor shield achievement
+IconAxis IconAxis2 : graph coordinates plot dimensions reference
+IconAxisDottedX : graph horizontal coordinates plot dimensions
+IconAxisDottedY : graph vertical coordinates plot dimensions
+IconAxisDottedZ : graph depth coordinates plot dimensions
+IconAxisX : graph horizontal coordinates plot reference
+IconAxisY : graph vertical coordinates plot reference
+IconAxisZ : graph depth coordinates plot reference
+IconBabyCarSeat : child safety vehicle restraint toddler
+IconBabyCarriage : stroller infant pram pushchair newborn
+IconBackpack2 IconBackpack3 : bag hiking school travel pack
+IconBadgeCheck IconBadgeCheck2 : verified certified approved trusted seal
+IconBadgeDollar : price premium money verified paid
+IconBag : shopping purchase cart retail sack
+IconBagAlert : shopping issue warning purchase problem
+IconBagCheck : shopping purchased confirmed order done
+IconBagClock : shopping pending order wait delivery
+IconBagCursor : shopping select click purchase pointer
+IconBagLink : shopping order reference purchase url
+IconBagMinus : shopping remove item decrease cart
+IconBagOutForDelivery : shipping transit courier package underway
+IconBagPen : shopping edit order purchase modify
+IconBagPlus : shopping add item increase cart
+IconBagRefresh : shopping update order sync purchase
+IconBagSearch : shopping find lookup inspect purchase
+IconBagShopping IconBagShopping22 : cart purchase retail store buy
+IconBagUser : customer shopper account buyer purchase
+IconBagXmark : shopping remove cancel order delete
+IconBalance2 : justice scale legal fairness law
+IconBalanceOff IconBalanceOff2 : unfair bias justice disabled scale
+IconBallEatingDots : loader spinner bouncing wait game
+IconBallSoccer : football sport game kick match
+IconBallotCircle : vote election radio choice round
+IconBallotRect : vote election checkbox choice box
+IconBaloon : party float celebration helium decoration
+IconBan : forbidden blocked prohibited denied restrict
+IconBankStatement : finance document report account transactions
+IconBarcode : scan upc product retail identification
+IconBarsFilter : sort refine funnel options menu
+IconBasement : underground floor house cellar level
+IconBasketShopping : grocery cart purchase retail buy
+IconBattery : power charge energy level device
+IconBatteryAlert : power low warning charge energy
+IconBatteryCharging : power recharge energy bolt plug
+IconBatteryFull : power charged energy maximum level
+IconBatteryHigh : power level energy mostly charged
+IconBatteryLow : power level energy depleted weak
+IconBatteryMedium : power level energy partial half
+IconBell : notification alert ring reminder sound
+IconBellDot : notification unread alert badge reminder
+IconBellMinus : notification remove fewer reminders decrease
+IconBellOn : notification active enabled ringing alerts
+IconBellPlus : notification add create reminder subscribe
+IconBellSlash : mute notifications silent disabled alerts
+IconBellSnooze : reminders later postpone notification sleep
+IconBelt : fashion clothing accessory waist leather
+IconBicycle : bike cycling ride transport pedal
+IconBinary : code bits ones zeros computing
+IconBirdhouse : birds nest garden shelter wooden
+IconBitcoin IconBitcoin2 : crypto currency blockchain coin wallet
+IconBlockquote : citation quotation reference text formatting
+IconBlog : articles writing posts content journal
+IconBlueprint : plan architecture draft design schematic
+IconBolt : lightning energy flash power electricity
+IconBoltSlash : lightning disabled power outage electricity
+IconBoltSpeed : lightning fast quick performance turbo
+IconBook IconBook2 : reading textbook pages literature study
+IconBookBookmark : reading saved pages marked study
+IconBookOpen IconBookOpen22 IconBookOpen3 IconBookOpen4 IconBookOpen5 : reading pages literature manual study
+IconBookSettings : manual configure guide documentation options
+IconBookWrench : manual guide documentation repair maintenance
+IconBookmark : save favorite later tag ribbon
+IconBookmarkCheck : saved favorite confirmed done tag
+IconBookmarkList : saved favorites collection items queue
+IconBookmarkMinus IconBookmarkMinus2 : unsave remove favorite fewer tag
+IconBookmarkPlus IconBookmarkPlus2 : save new favorite add tag
+IconBookmarkSlash : unsave remove favorite disabled tag
+IconBookmarkedBook IconBookmarkedBook2 : saved reading pages marked library
+IconBookmarks : saved favorites collection multiple tags
+IconBooks IconBooks2 : library reading collection volumes stack
+IconBooleanExclude : subtract venn difference remove logic
+IconBooleanFlatten : merge venn combine shapes logic
+IconBooleanIntersect : overlap venn common shapes logic
+IconBooleanSubtract : difference venn remove shapes logic
+IconBooleanUnion : merge combine venn shapes logic
+IconBorder : frame edge stroke shape boundary
+IconBorderBottom : frame edge lower stroke line
+IconBorderBottomLeft : frame edge corner shape layout
+IconBorderBottomRight : frame edge corner shape layout
+IconBorderCenterX : frame edge middle horizontal axis
+IconBorderCenterY : frame edge middle vertical axis
+IconBorderLeft : frame edge side margin layout
+IconBorderNone : frame edge remove hide blank
+IconBorderRight : frame edge side margin layout
+IconBorderTop : frame edge side margin layout
+IconBorderTopLeft : frame edge corner shape layout
+IconBorderTopRight : frame edge corner shape layout
+IconBorderWidth : stroke thickness size weight line
+IconBorderX : frame edge horizontal sides axis
+IconBorderY : frame edge vertical sides axis
+IconBox IconBox2 IconBox3 : package container parcel shipping storage
+IconBox2ArrowDown : package receive import delivery inbound
+IconBox2Check : package delivered complete verified order
+IconBox2Clock : package pending wait delivery time
+IconBox2Minus : package remove subtract fewer item
+IconBox2Plus : package add create new item
+IconBox2Search : package track find lookup inventory
+IconBoxAlert : package warning problem damaged shipment
+IconBoxArchive IconBoxArchive22 IconBoxArchive3 : store saved inventory history retain
+IconBoxArchive2Download : stored save export retrieve backup
+IconBoxArchiveDownload : stored save export retrieve backup
+IconBoxArrowDown : package receive delivery import inbound
+IconBoxCheck : package delivered complete verified order
+IconBoxClock : package pending wait delivery time
+IconBoxDoor : package doorstep delivery porch arrival
+IconBoxHeart : package favorite wishlist loved product
+IconBoxLock : package locked secure private sealed
+IconBoxMinus : package remove subtract fewer item
+IconBoxPin : package pinned location address delivery
+IconBoxPlus : package add create new item
+IconBoxScale : package weight measure shipping balance
+IconBoxSearch : package track find lookup inventory
+IconBoxShield : package protected insured safe shipping
+IconBoxSparkle : package new magical ai generated
+IconBracketsCurly : code braces object json syntax
+IconBracketsCurlyDots : code placeholders template variables ellipsis
+IconBracketsCurlySparkle : code magical generate template ai
+IconBracketsSquare : code array syntax braces edit
+IconBracketsSquareDots : code array placeholder ellipsis more
+IconBrain : mind think intelligence ai memory
+IconBranchMerge : git combine integrate code versioning
+IconBranchOut : git fork diverge split history
+IconBranchSplit : git fork diverge divide versioning
+IconBrandDatabricks : logo company data analytics platform
+IconBrandFacebook : logo social network meta community
+IconBrandGoogle : logo company search engine internet
+IconBrandInstagram : logo social network photo camera
+IconBrandKadoa : logo company product identity
+IconBrandLinkedin : logo social network professional profile
+IconBrandS3 : logo storage cloud bucket amazon
+IconBrandSlack : logo chat messaging workspace team
+IconBrandSnowflake : logo data warehouse cloud analytics
+IconBrandTelegram : logo social messenger chat channel
+IconBrandTwitter : logo social network microblog bird
+IconBrandYoutube : logo video streaming channel media
+IconBrightnessDecrease : dim lower light contrast adjust
+IconBrightnessIncrease : brighten raise light contrast adjust
+IconBrochure : pamphlet flyer document marketing print
+IconBroom : clean sweep tidy janitor cleanup
+IconBroomSparkle : clean sweep tidy magical automated
+IconBrush IconBrush2 : paint draw color design artwork
+IconBucket IconBucket2 : fill water pail pour container
+IconBucketPaint IconBucketPaint2 : fill color pigment pour coat
+IconBug : insect error defect debug report
+IconBugSlash : insect error disabled fixed resolved
+IconBulletList : items unordered points tasks enumeration
+IconBullhorn : announce megaphone promote broadcast marketing
+IconBullseye : target goal aim focus accuracy
+IconButterfly : nature spring insect pretty decorate
+IconButton : press action element click control
+IconButtonCursor : clickable press pointer hover control
+IconButtonPlus : press add create new control
+IconCake : birthday celebration party dessert anniversary
+IconCalculator IconCalculator2 IconCalculator3 : math compute sum arithmetic finance
+IconCalendar IconCalendar2 : date schedule event month agenda
+IconCalendarAlert IconCalendarAlert2 : schedule reminder warning due deadline
+IconCalendarAttachment : schedule attached document file event
+IconCalendarBolt : schedule urgent quick event fast
+IconCalendarBookmark : schedule saved favorite event keep
+IconCalendarCheck IconCalendarCheck2 : schedule confirmed done available booked
+IconCalendarCheckIn : arrival hotel booking attendance start
+IconCalendarCheckOut : departure hotel leave end attendance
+IconCalendarClock : schedule time deadline reminder when
+IconCalendarCloud : schedule sync online event remote
+IconCalendarDate : day month schedule when period
+IconCalendarDays IconCalendarDays2 : month schedule period duration monthly
+IconCalendarDots : schedule more month options overview
+IconCalendarDownload : schedule export save ics event
+IconCalendarEvent : schedule occurrence meeting appointment happening
+IconCalendarFeather : schedule lightweight quick event write
+IconCalendarGrid : schedule month view layout overview
+IconCalendarHeart : schedule favorite loved wedding personal
+IconCalendarKey : schedule access private password restricted
+IconCalendarLink : schedule share invite url meeting
+IconCalendarLock : schedule private locked hidden restricted
+IconCalendarMinus IconCalendarMinus2 : remove unschedule cancel fewer slot
+IconCalendarPen : schedule edit modify rename appointment
+IconCalendarPhone : schedule call mobile meeting appointment
+IconCalendarPin : schedule pinned location important meeting
+IconCalendarPlanning : schedule plan organize roadmap timeline
+IconCalendarPlus IconCalendarPlus2 : add create schedule new appointment
+IconCalendarRefresh : schedule update reschedule sync again
+IconCalendarSearch : schedule find lookup event query
+IconCalendarSettings : schedule preferences configure options manage
+IconCalendarShield : schedule protected secure private guarded
+IconCalendarSparkle : schedule magical ai suggest smart
+IconCalendarStar : schedule favorite starred important featured
+IconCalendarUpdate : schedule reschedule changed modify latest
+IconCalendarUser : schedule personal attendee owner meeting
+IconCalendarXmark : cancel remove delete unschedule declined
+IconCamera : photo picture snapshot take capture
+IconCameraFrame : photo viewfinder shot capture screen
+IconCameraOff : photo disabled video muted stop
+IconCardSparkle : tile magical ai suggestion featured
+IconCards : deck stack multiple tiles gallery
+IconCaretAllDirections : move resize arrows omnidirectional drag
+IconCaretDown : dropdown expand open more select
+IconCaretDownFromLine : expand divider section open rows
+IconCaretDownToLine : scroll bottom limit reach jump
+IconCaretExpandX : widen stretch horizontal resize grow
+IconCaretExpandY : heighten stretch vertical resize grow
+IconCaretLeft : back previous collapse navigate breadcrumb
+IconCaretLeftFromLine : collapse sidebar hide panel push
+IconCaretLeftToLine : scroll beginning limit reach jump
+IconCaretMaximize : fullscreen enlarge open zoom grow
+IconCaretMaximizeDiagonal IconCaretMaximizeDiagonal2 : fullscreen enlarge zoom stretch open
+IconCaretMinimize : restore shrink collapse small reduce
+IconCaretMinimizeDiagonal IconCaretMinimizeDiagonal2 : restore shrink collapse compress reduce
+IconCaretReduceX : narrow shrink horizontal width compress
+IconCaretReduceY : shorten shrink vertical height compress
+IconCaretRight : forward next expand navigate continue
+IconCaretRightFromLine : sidebar show panel expand unhide
+IconCaretRightToLine : scroll end limit reach jump
+IconCaretUp : collapse close fewer options hide
+IconCaretUpFromLine : collapse divider section hide close
+IconCaretUpRightDownLeft : resize diagonal stretch enlarge drag
+IconCaretUpToLine : scroll top limit reach jump
+IconCarousel IconCarousel2 : slideshow gallery rotate slides pager
+IconCartAlert : shopping warning issue checkout basket
+IconCartArrowDown : shopping add purchase basket checkout
+IconCartBolt : shopping fast express quick checkout
+IconCartHeart : shopping wishlist favorite save later
+IconCartKey : shopping access secure purchase restricted
+IconCartMinus : shopping remove item fewer basket
+IconCartPen : shopping edit quantity modify basket
+IconCartPlus : shopping add item new basket
+IconCartRefresh : shopping update sync reload order
+IconCartShopping : purchase checkout ecommerce basket store
+IconChair : furniture seat office sitting desk
+IconChart IconChart2 IconChart3 : graph analytics data visualization stats
+IconChartActivity IconChartActivity2 IconChartActivity3 : pulse heartbeat monitor analytics health
+IconChartArea IconChartArea2 : filled graph data visualization region
+IconChartBar : histogram statistics compare graph quantity
+IconChartBarAxisX : histogram horizontal data comparison measurements
+IconChartBarAxisY : histogram vertical data comparison measurements
+IconChartBarTrendDown : histogram decline loss decrease performance
+IconChartBarTrendUp : histogram growth increase gain performance
+IconChartBubble : proportional circles data sizes comparison
+IconChartCandlestick IconChartCandlestick2 : stock trading candles finance market
+IconChartCircular IconChartCircular2 : progress ring radial gauge percentage
+IconChartColumn : histogram compare statistics bars vertical
+IconChartColumnHorizontal : histogram compare statistics bars sideways
+IconChartColumnTrendDown : histogram decline loss decrease drop
+IconChartColumnTrendUp : histogram growth increase gain rise
+IconChartCombo : mixed combined graph multiple series
+IconChartDonut IconChartDonut2 IconChartDonut3 : proportion segments share percentage ring
+IconChartGantt : timeline tasks schedule project phases
+IconChartHistogram : distribution frequency bins statistics density
+IconChartHistory : time series past timeline archive
+IconChartLine IconChartLine2 : graph trend data series analytics
+IconChartLineDot : graph trend markers dots data
+IconChartPie IconChartPie2 : proportion share segments breakdown slices
+IconChartPyramid : hierarchy levels funnel layered triangle
+IconChartRadar : spider web compare multivariate dimensions
+IconChartScatter : dots correlation points clusters data
+IconChartStackedArea : layers cumulative filled region composition
+IconChartStackedBar : layers segments composition bars grouped
+IconChartStackedLine : layered cumulative series lines composition
+IconChartStockPrice : market finance trading shares candle
+IconChartTrendDown : decline loss decrease fall negative
+IconChartTrendUp : growth increase gain rise positive
+IconChartUsage : meter consumption quota resources spending
+IconChatBot : assistant automated support ai helper
+IconChatBubble : message conversation comment talk reply
+IconChatBubbleArrowRight : message sent forward reply outgoing
+IconChatBubbleCheck : message read delivered confirmed sent
+IconChatBubbleClip : message attachment file shared media
+IconChatBubbleClock : message pending scheduled later wait
+IconChatBubbleContent : message text body details conversation
+IconChatBubbleFlag : message report moderation issue complain
+IconChatBubbleForward : message share relay pass along
+IconChatBubbleHeart : message liked favorite love reaction
+IconChatBubbleLock : message private encrypted secure confidential
+IconChatBubblePen : message edit draft compose annotate
+IconChatBubblePlus : message new comment add thread
+IconChatBubbleQuote : message citation testimonial review mention
+IconChatBubbleRunning : message active ongoing conversation moving
+IconChatBubbleSmile : message friendly feedback sentiment reaction
+IconChatBubbleSparkle : message magical ai assistant generated
+IconChatBubbleStar : message favorite starred important rated
+IconChatBubbleUnread : message unseen new notification inbox
+IconChatBubbleUser : message person author contact mention
+IconChatBubbleWriting : message typing composing active indicator
+IconChatImage : photo message shared media picture
+IconChatInfo : message details help question about
+IconChatTask : message todo assignment follow-up action
+IconChats : conversations multiple messages threads inbox
+IconCheck IconCheck2 IconCheck3 : done success complete verified approved
+IconCheckBoxArrow : select task move submit todo
+IconCheckDouble : message read seen delivered receipt
+IconCheckList : todo completed tasks done items
+IconCheckUnderline : verified confirmed approved validated marked
+IconCheckboxChecked : selected ticked done option form
+IconCheckboxUnchecked : unselected empty option form toggle
+IconChevronAllDirections : resize move expand arrows drag
+IconChevronDown : dropdown expand open more select
+IconChevronExpandX : widen stretch horizontal resize grow
+IconChevronExpandY IconChevronExpandY1 : heighten stretch vertical resize grow
+IconChevronLeft : back previous collapse navigate breadcrumb
+IconChevronLeftToLine : collapse sidebar hide edge start
+IconChevronMaximizeDiagonal IconChevronMaximizeDiagonal2 : fullscreen enlarge zoom open stretch
+IconChevronMinimizeDiagonal IconChevronMinimizeDiagonal2 : restore shrink collapse compress reduce
+IconChevronReduceX : narrow shrink horizontal compress width
+IconChevronReduceY : shorten shrink vertical compress height
+IconChevronRight : forward next expand navigate continue
+IconChevronRightToLine : collapse sidebar hide edge end
+IconChevronSquareAllDirections : resize move arrows drag omnidirectional
+IconChevronUp : collapse close fewer options hide
+IconChevronUpRightDownLeft : resize diagonal drag arrows stretch
+IconCircleArrowDown : round download receive scroll move
+IconCircleArrowIn : round import login receive enter
+IconCircleArrowLeft : round back previous undo navigate
+IconCircleArrowOut : round export logout share leave
+IconCircleArrowRight : round forward next continue go
+IconCircleArrowUp : round upload top submit scroll
+IconCircleArrowsOppositeDirection : swap reverse exchange flip synchronize
+IconCircleAsterisk : round required footnote reference mandatory
+IconCircleBarsFilter : round funnel options refine narrow
+IconCircleBitcoin : cryptocurrency round coin btc payment
+IconCircleBolt : round fast quick energy flash
+IconCircleCaretDown : round dropdown expand open select
+IconCircleCaretLeft : round back previous collapse navigate
+IconCircleCaretRight : round forward next expand continue
+IconCircleCaretUp : round collapse close fewer hide
+IconCircleChartLine IconCircleChartLine2 : round analytics trend badge stats
+IconCircleCheck IconCircleCheck2 IconCircleCheck3 : round done success verified approved
+IconCircleCheckPlus IconCircleCheckPlus2 : round approved add confirmed created
+IconCircleChevronDown : round dropdown expand open select
+IconCircleChevronExpand IconCircleChevronExpand2 : round widen stretch resize fullscreen
+IconCircleChevronLeft : round back previous collapse navigate
+IconCircleChevronRight : round forward next expand continue
+IconCircleChevronUp : round collapse close fewer hide
+IconCircleCoinIn : round money received deposit income
+IconCircleCoinOut : round money sent withdrawal expense
+IconCircleCoinPlus : round money added deposit fund
+IconCircleCompose IconCircleCompose2 IconCircleCompose3 : round write new message edit
+IconCircleConversion : round convert exchange transform currency
+IconCircleCopy IconCircleCopy2 : round duplicate clone clipboard paste
+IconCircleCopyPlus IconCircleCopyPlus2 : round duplicate add new clone
+IconCircleCross : round close reject error cancel
+IconCircleDashed : round pending loading progress incomplete
+IconCircleDashedCheck : round pending partial verified almost
+IconCircleDashedClock : round pending waiting scheduled time
+IconCircleDashedXmark : round pending cancelled invalid failed
+IconCircleDollar : round money usd payment finance
+IconCircleDollarDown : round money decrease loss expense
+IconCircleDollarIn : round money received income deposit
+IconCircleDollarOut : round money sent expense withdrawal
+IconCircleDollarUp : round money increase profit gain
+IconCircleDots : round more options menu ellipsis
+IconCircleDotsVertical : round kebab menu more actions
+IconCircleDotted : round loading progress pending dashed
+IconCircleDottedClock : round loading wait pending time
+IconCircleDottedImage : round loading picture pending media
+IconCircleDottedUser : round loading account person pending
+IconCircleGridDots : round dotted pattern texture points
+IconCircleHalfArrowDown : round lower pointing partial select
+IconCircleHalfArrowLeft : round leftward pointing partial back
+IconCircleHalfArrowRight : round rightward pointing partial next
+IconCircleHalfArrowUp : round upward pointing partial top
+IconCircleHalfDashedArrowRight : round partial forward progress moving
+IconCircleHalfDashedCheck : round partial done progress almost
+IconCircleHalfDashedPause : round partial suspended paused waiting
+IconCircleHalfDashedStop : round partial halted stopped cancelled
+IconCircleHalfDottedChart IconCircleHalfDottedChart2 : round partial analytics progress stats
+IconCircleHalfDottedCheck : round partial done verified progress
+IconCircleHalfDottedClock : round partial waiting pending time
+IconCircleHalfDottedPlus : round partial add adding progress
+IconCircleHalfDottedSparkle : round partial magical generating ai
+IconCircleHashtag : round label topic number social
+IconCircleImage : round photo picture avatar media
+IconCircleInfinity : round endless unlimited forever loop
+IconCircleInfo : round details help about tooltip
+IconCircleInfoSparkle : round details help ai tips
+IconCircleKey : round access password credential secure
+IconCircleLock : round locked secure private permission
+IconCircleLogin : round sign-in enter access join
+IconCircleLogout : round sign-out exit leave session
+IconCircleMinus : round remove subtract fewer collapse
+IconCircleMusicNote : round audio song melody sound
+IconCircleNumberOne : round first rank single step
+IconCircleOpenArrowDown : round expanded download receive export
+IconCircleOpenArrowLeft : back previous navigate undo return
+IconCircleOpenArrowRight : forward next navigate continue go
+IconCircleOpenArrowUp : top scroll upload increase expand
+IconCircleOpenArrowUpLeft : diagonal north-west back previous navigate
+IconCircleOpenArrowUpRight : diagonal north-east forward next navigate
+IconCircleOpenDownLeft : diagonal south-west incoming reply receive
+IconCircleOpenDownRight : diagonal south-east outgoing send forward
+IconCirclePause : suspend hold wait media player
+IconCirclePencil : edit write compose modify draw
+IconCirclePercentage : percent discount rate math ratio
+IconCirclePlay : start media video run begin
+IconCirclePlus : add create new more item
+IconCirclePlusMinus : add remove toggle expand collapse
+IconCirclePowerOff : shutdown reboot system quit terminate
+IconCircleQuestion : help support faq unknown info
+IconCircleSignal : connectivity strength bars network reception
+IconCircleSliders : settings filters adjust preferences controls
+IconCircleSortArrows : order ranking arrange ascending descending
+IconCircleSparkle : magic ai generate enhance auto
+IconCircleStop : halt end media player terminate
+IconCircleUser : profile account avatar person member
+IconCircleUserBan : block deny restrict account person
+IconCircleUserCheck : verified account approved person member
+IconCircleUserMinus : remove member demote account person
+IconCircleUserPlus : add member invite new person
+IconCircleUserSparkle IconCircleUserSparkle2 : ai assistant account magic profile
+IconCircleWarning : alert caution danger error attention
+IconCircleWarningFilled : alert danger critical error caution
+IconCircleWaveformLines : audio voice sound equalizer recording
+IconCircleXmark : close cancel dismiss remove reject
+IconCircles IconCircles2 IconCircles3 IconCircles4 IconCircles5 IconCircles6 : shapes group dots overlap collection
+IconCircuits IconCircuits2 : electronics hardware wiring board electricity
+IconCityBuilding : town skyline urban skyscraper downtown
+IconClapperboard : movie film cinema slate production
+IconClapperboardPlay : movie film start cinema video
+IconClearTextFormatting IconClearTextFormatting2 : remove styling erase rich editor
+IconClipboard : paste copy buffer storage pasteboard
+IconClipboardArrowIn : paste copy import add buffer
+IconClipboardArrowOut : export share copy send buffer
+IconClipboardCheck : task complete done approved survey
+IconClipboardClock : scheduled task deadline time pending
+IconClipboardContent : paste data details payload buffer
+IconClipboardDocument : paste report file record buffer
+IconClipboardLink : paste url address share hyperlink
+IconClipboardList : paste items tasks inventory notes
+IconClipboardSlash : no paste disabled buffer unavailable
+IconClipboardUser : paste contact member account person
+IconClock IconClock2 : time schedule watch hour duration
+IconClockCoins : billing time money hours cost
+IconClockMinus : reduce time shorten subtract hours
+IconClockPlus : extend time add hours duration
+IconClockRotateAnticlockwise : history rewind time backwards restore
+IconClockRotateClockwise IconClockRotateClockwise3 : forward time history refresh redo
+IconClockSnooze : delay alarm later remind postpone
+IconClockTime : schedule hour watch timestamp duration
+IconClone IconClone2 : duplicate copy replicate identical twin
+IconCloneDashed IconCloneDashed2 IconCloneDashed3 : duplicate copy placeholder replicate preview
+IconCloneImageDashed : duplicate picture copy placeholder photo
+IconClonePlus IconClonePlus2 : duplicate add copy replicate new
+IconCloneVideoDashed : duplicate movie copy placeholder media
+IconCloneXmark IconCloneXmark2 : duplicate remove copy delete cancel
+IconClosedCaptions : subtitles accessibility video cc dialogue
+IconClosingQuotationMark : quote end speech punctuation cite
+IconClothesHanger : fashion shopping wardrobe retail store
+IconCloud : storage weather sky remote backup
+IconCloudBolt : storm thunder weather lightning forecast
+IconCloudDownload IconCloudDownload2 : fetch remote storage transfer get
+IconCloudDroplet : rain weather drizzle forecast humidity
+IconCloudFog : mist haze weather visibility forecast
+IconCloudHail : storm weather ice precipitation forecast
+IconCloudHailMixed : sleet storm weather precipitation forecast
+IconCloudNodes : distributed network infrastructure cluster servers
+IconCloudPlay : stream media remote start video
+IconCloudRefresh : sync update remote reload storage
+IconCloudShowers : rain weather precipitation drizzle forecast
+IconCloudSlash : offline no storage disconnected unavailable
+IconCloudSnow : winter weather cold precipitation forecast
+IconCloudStreaming : live broadcast media remote video
+IconCloudUpload IconCloudUpload2 : push remote storage transfer send
+IconCloudeCode : claude anthropic ai assistant agent
+IconClover : luck irish leaf plant fortune
+IconCode IconCode2 : programming developer syntax script source
+IconCodeAction : quick fix refactor suggestion programming
+IconCodeBranch : git fork version control merge
+IconCodeCommit : git save changes version history
+IconCodeCompare : diff difference git changes review
+IconCodeDots : programming snippet more syntax developer
+IconCodeEditor : ide programming development syntax writing
+IconCodeFork : git branch split diverge repository
+IconCodeMerge : git combine pull changes branch
+IconCodePullRequest : git review merge contribution proposal
+IconCodePullRequestClosed : git rejected merge contribution declined
+IconCodeSquare : programming snippet syntax developer block
+IconCoffee : cafe break caffeine drink espresso
+IconCoin : money currency payment token finance
+IconCoinStack : money savings cash pile finance
+IconCoins : money currency payment finance cash
+IconCollision : impact crash conflict overlap physics
+IconColorPalette IconColorPalette2 : paint theme pigments design swatch
+IconComb : groom hair grooming salon styling
+IconCommand : shortcut keys terminal prompt console
+IconCompactDisk : cd dvd media album optical
+IconCompass : navigation direction bearing explore map
+IconCompose IconCompose2 IconCompose3 : write draft new email message
+IconComputer : desktop pc monitor workstation machine
+IconComputerSpeaker : audio desktop sound output volume
+IconComputerWallpaper : desktop theme display customize picture
+IconConditionalCode : logic branch programming if statement
+IconConditionalLogic : rules branch decision flow if
+IconConferenceRoom : meeting office space booking team
+IconConnect : link attach join pair network
+IconConnectPlus : add link attach new pair
+IconConnectedDots IconConnectedDots2 IconConnectedDots3 IconConnectedDots4 IconConnectedDots5 : network topology nodes graph linked
+IconConnection IconConnection2 IconConnection3 : link network attach socket pair
+IconConnections IconConnections2 IconConnections3 : network links topology multiple linked
+IconConsole : terminal shell command cli prompt
+IconConstructionCrane : building site development works machinery
+IconConstructionSign : under maintenance work barrier warning
+IconContacts : address book people directory phone
+IconContentNotification : message alert update post feed
+IconContrast : brightness adjust display theme accessibility
+IconConversion : transform convert switch exchange changeover
+IconCookie : browser tracking consent website snack
+IconCopies IconCopies2 IconCopies3 IconCopies4 IconCopies5 : multiples duplicates pages print stack
+IconCopiesPlus IconCopiesPlus2 : duplicate add multiple new pages
+IconCopy IconCopy2 : duplicate clipboard paste buffer reproduce
+IconCopyDelete : duplicate remove clipboard paste cut
+IconCopyId : identifier duplicate key paste reference
+IconCopyright : license rights legal intellectual trademark
+IconCornerRadius : rounded shape border design curve
+IconCosmeticJar : beauty cream skincare product lotion
+IconCoupon : discount voucher promo deal ticket
+IconCover : album artwork book jacket overlay
+IconCreativeCommons : license open sharing attribution legal
+IconCreditCard IconCreditCard2 : payment banking finance checkout debit
+IconCreditCardAlert : payment declined issue banking fraud
+IconCreditCardCheck : payment verified approved success banking
+IconCreditCardContactless IconCreditCardContactless2 : tap nfc wireless payment banking
+IconCreditCardHeart : payment favorite saved banking donate
+IconCreditCardLock : payment secure frozen banking protect
+IconCreditCardMinus : remove payment unsubscribe banking billing
+IconCreditCardPen : edit payment update banking details
+IconCreditCardPlus : add payment new method banking
+IconCreditCardReader : pos terminal payment checkout hardware
+IconCreditCardRefresh : update payment sync billing recurring
+IconCreditCardSignal : wireless payment nfc banking tap
+IconCreditCards : multiple payment methods banking wallet
+IconCritical : severity urgent priority high blocker
+IconCrop : trim image resize cut photo
+IconCropAlphaGrid : transparency trim checkerboard image background
+IconCropRotate : trim spin reorient image photo
+IconCrosshairs IconCrosshairs22 IconCrosshairs3 IconCrosshairs4 IconCrosshairs5 : target aim locate focus gps
+IconCrosshairs2Slash : no target disabled aim locate
+IconCrosshairsSlash : untrack disabled aim off locate
+IconCrowd : people audience group mass gathering
+IconCrown IconCrown2 : king premium vip royalty winner
+IconCryptography : encryption security keys cipher secure
+IconCube IconCube2 : box 3d shape object package
+IconCubeAxis : 3d orientation coordinates dimensions object
+IconCubeFloor : 3d ground plane base scene
+IconCubeSettings : 3d model configure preferences object
+IconCubeTransparent : 3d glass see-through shape render
+IconCubes IconCubes2 : blocks 3d multiple shapes objects
+IconCupTogo : takeaway coffee drink beverage disposable
+IconCurrencyDollar : usd money cash price payment
+IconCurrencyEuro : eur money cash price payment
+IconCurrencyExchange : forex convert money swap rate
+IconCurrencyRupee : inr money cash price payment
+IconCurrencySterling : gbp money cash price payment
+IconCurrencyYen : jpy money cash price payment
+IconCursorDefault : pointer mouse select normal arrow
+IconCursorRays : pointer click highlight effect mouse
+IconCursorRipple : pointer click effect touch interaction
+IconCurve : bezier spline path smooth drawing
+IconCyborg : robot android ai machine futuristic
+IconCylinder : tube 3d shape database geometry
+IconDarkLight : theme toggle brightness mode contrast
+IconDarkMode : night theme dim moon display
+IconDarkModeSparkle : night theme ai magic moon
+IconDataSettings : database preferences configure schema tune
+IconDatabase : storage server sql records data
+IconDatabaseCheck : storage verified healthy sql success
+IconDatabaseCloud : remote storage hosted sql backup
+IconDatabaseExport : dump backup transfer sql send
+IconDatabaseKey : encrypted storage access secure credentials
+IconDatabaseLock : secured storage protected restricted access
+IconDatabaseMinus : remove records storage sql shrink
+IconDatabasePen : edit records modify storage sql
+IconDatabasePlus : add records storage new sql
+IconDatabaseSearch : query lookup find records sql
+IconDeaf : accessibility hearing disability ear mute
+IconDecentralize : distributed blockchain peer network spread
+IconDecisionProcess : flowchart branch choose logic workflow
+IconDeleteLeft : backspace erase remove text keyboard
+IconDeleteRight : forward erase remove text keyboard
+IconDependencyLink : requires relates module chain reference
+IconDescendingSorting IconDescendingSorting22 : order down arrange highest lowest
+IconDesignFile : sketch figma artwork document creative
+IconDesignFileDownload : sketch artwork save export document
+IconDesignFileEdit : sketch artwork modify document revise
+IconDesignFileImport : sketch artwork upload document bring
+IconDesignFilePlus : sketch artwork create new document
+IconDesignFileSend : sketch artwork share document deliver
+IconDesignFileShared : sketch artwork collaborate document team
+IconDeskLamp : reading light workplace furniture illumination
+IconDeskNamePlate : office label identifier seating reception
+IconDesktopArrowDown : install app get platform application
+IconDesktopArrowUp : publish app upload platform application
+IconDesktopDock : taskbar launcher tray system panel
+IconDeviceConnection : pair gadget phone hardware link
+IconDeviceMockup : phone frame preview template responsive
+IconDiagramGantt : project timeline schedule tasks planning
+IconDiagramVenn : overlap sets intersection circles relationships
+IconDial : knob gauge adjust rotate control
+IconDiamondSparkle : gem premium luxury magic value
+IconDiamondTurnLeft : gem rotate west direction spin
+IconDiamondTurnRight : gem rotate east direction spin
+IconDice IconDice1 IconDice2 IconDice3 IconDice4 IconDice5 IconDice6 : random chance gambling game probability
+IconDiet : nutrition food healthy eating meal
+IconDietApple : fruit nutrition healthy food eating
+IconDietCalendar : meal nutrition plan schedule eating
+IconDiff : changes compare differences git review
+IconDirections : navigation route gps map path
+IconDirectionsAll : navigation routes multiple map paths
+IconDiscount : sale price offer cheap promo
+IconDiscountCode : promo voucher coupon deal redeem
+IconDiscountTag : sale label price offer promo
+IconDividerX : separator horizontal rule hr line
+IconDividerXDotted : separator horizontal dashed hr section
+IconDividerY : separator vertical rule line column
+IconDividerYDotted : separator vertical dashed rule section
+IconDna : genetics biology genome helix science
+IconDoNotWash : laundry care forbidden cleaning label
+IconDocumentScan : ocr recognize paper text digitize
+IconDoodle : sketch drawing scribble freehand creative
+IconDoorOpen : entrance exit welcome entry hallway
+IconDot : point status indicator single marker
+IconDotFormation : pattern points cluster shape arrangement
+IconDots : more menu ellipsis overflow options
+IconDotsVertical : more menu overflow options column
+IconDoubleChevronDown : collapse expand scroll bottom arrows
+IconDoubleChevronLeft : rewind back navigate previous arrows
+IconDoubleChevronRight : fast-forward forward navigate next arrows
+IconDoubleChevronUp : expand scroll top arrows navigate
+IconDownload IconDownload2 IconDownload3 : save fetch get import transfer
+IconDrawCompass2 IconDrawCompass22 : drafting circle geometry tool architecture
+IconDrawFinger : sketch touch handwriting annotation freehand
+IconDrawingTablet : pen stylus graphics sketch hardware
+IconDropCap : typography paragraph initial letter text
+IconDropdownList IconDropdownList2 : select options choices menu picker
+IconDropdownMenu : select options actions picker expand
+IconDropdownSelect : choose options choices picker form
+IconDroplet : water drop humidity liquid rain
+IconDropletSlash : no water dry humidity disabled
+IconDuplicate IconDuplicate2 : clone copy replicate double identical
+IconDuplicatePlus IconDuplicatePlus2 : clone add copy replicate new
+IconEar : hearing audio listen accessibility deaf
+IconEarSound : listening audio volume hearing accessibility
+IconEarphones : headphones audio listen music headset
+IconEarth IconEarth2 : globe world global planet language
+IconEarthAlert : globe world crisis planet warning
+IconEarthCheck : globe world verified planet success
+IconEarthCursor : globe world pointer location select
+IconEarthLeaf : globe eco green planet sustainability
+IconEarthLock : globe world secure planet privacy
+IconEarthPin : globe world location marker map
+IconEarthPosition : globe world geolocation coordinates place
+IconEarthSearch : globe world find explore discover
+IconEarthShield : globe world secure planet safety
+IconEaseIn : animation acceleration timing curve motion
+IconEaseInOut : animation timing curve smooth motion
+IconEaseOut : animation deceleration timing curve motion
+IconEclipse : sun moon shadow overlap astronomy
+IconEditCircle : modify draw shape ellipse sketch
+IconEditEasing : animation timing curve adjust motion
+IconEditPolygon : modify shape vertices vector sketch
+IconEditSquare : write modify compose note pencil
+IconEditSquarePlus : write add new note compose
+IconEditTriangle : modify shape vector vertices sketch
+IconEgg : food breakfast shell protein chicken
+IconEggs : food breakfast carton protein dozen
+IconEmbed : iframe integrate snippet code html
+IconEmpty : blank void null nothing placeholder
+IconEnterDoor : entrance login access arrival exit
+IconEnterHome : arrive house welcome login arrival
+IconEnterKey : return submit keyboard carriage confirm
+IconEnvelope : email message mail letter inbox
+IconEnvelopeAlert : email message urgent attention mail
+IconEnvelopeArrowRight : send email forward message mail
+IconEnvelopeBan : block email spam unsubscribe mail
+IconEnvelopeCheck : email sent delivered verified mail
+IconEnvelopeClip : email attachment file message mail
+IconEnvelopeClock : email pending scheduled waiting message
+IconEnvelopeContent : email body preview message text
+IconEnvelopeFeather : lightweight email newsletter message mail
+IconEnvelopeHeart : love email favorite message mail
+IconEnvelopeMinus : remove email unsubscribe message mail
+IconEnvelopeNotification : new email unread badge message
+IconEnvelopeOpen : read email message inbox mail
+IconEnvelopeOpenCheck : read email verified delivered message
+IconEnvelopeOpenHeart : mail love message letter
+IconEnvelopePen : mail compose write message
+IconEnvelopePhone : mail mobile message call
+IconEnvelopePlus : mail add new message compose
+IconEnvelopeSparkle : mail magic message ai generate
+IconEnvelopes : mail messages inbox bulk
+IconEqualGreaterThan : comparison operator at-least bigger
+IconEqualLessThan : comparison operator at-most smaller
+IconEqualizer IconEqualizer2 : audio settings adjust levels volume
+IconEquals : equality same comparison operator
+IconEquation IconEquation2 : formula math expression calculation
+IconEraser : remove drawing pencil correction
+IconEraserSparkle : remove magic clean drawing edit
+IconEscalatorDown : descending staircase transport direction
+IconEscalatorUp : ascending staircase transport direction
+IconExitDoor : leave log-out depart quit
+IconExpand IconExpand2 IconExpand3 : enlarge maximize grow bigger
+IconExpandObj IconExpandObj2 : enlarge resize grow scale
+IconExpandWide : stretch horizontal enlarge lengthen
+IconExplodingHead : mind-blown amazed overwhelmed shock
+IconExport IconExport2 : share send transfer outgoing
+IconExternalLink : open new-tab outbound redirect
+IconEye IconEye2 : view visibility preview watch
+IconEye2Slash : hide invisibility conceal secret
+IconEyeClosed : hidden invisible blind asleep
+IconEyeDashed : preview draft placeholder visibility
+IconEyeDropper : color pick sample palette
+IconEyeLens : contact vision optics sight
+IconEyeOpen : visible watching show preview
+IconEyeScanner : scan retina biometric vision
+IconEyeSensor : detect presence motion monitoring
+IconEyeSlash : hide conceal invisible private
+IconEyeSparkle : magic enhance beautify vision
+IconFaceAngry : mad furious rage emotion
+IconFaceCheck : verified approve identity emotion
+IconFaceCrossedOutEyes : unseen blind denial expression
+IconFaceDisappointed : sad letdown unimpressed emotion
+IconFaceEdit : edit avatar emoji customize
+IconFaceEnraged : furious rage livid emotion
+IconFaceEvil : devil wicked mischievous emotion
+IconFaceExpression : emoji mood emotion selector
+IconFaceGrin IconFaceGrin2 : happy smile joy laugh
+IconFaceGrinClosedEyes : laugh joyful gleeful emotion
+IconFaceGrinUpsideDown : silly playful goofy inverted
+IconFaceGrinWink : playful joking sly happy
+IconFaceKiss : kiss affection love emoji
+IconFaceKissHeartEyes : love infatuated adoring emoji
+IconFaceLaughing IconFaceLaughing2 : lol haha joyful amused
+IconFaceLossForWords : speechless stunned dumbfounded emotion
+IconFaceMelting : heat sarcasm exhaustion emotion
+IconFaceMinus : unfriend remove mood negative
+IconFaceMustache : disguise gentleman hipster avatar
+IconFaceNauseated : sick queasy vomit ill
+IconFaceNerd : geek smart glasses brainy
+IconFaceNerdSmile : geek clever brainy happy
+IconFaceNeutral : meh indifferent calm unbothered
+IconFacePlus : add mood emotion create
+IconFacePouting : sulky annoyed grumpy displeased
+IconFaceRobot IconFaceRobot2 IconFaceRobot3 IconFaceRobot4 : robot bot android ai
+IconFaceSad IconFaceSad2 : sad unhappy sorrow upset
+IconFaceSearch : search emoji find mood
+IconFaceSinging : karaoke song music vocal
+IconFaceSleeping : asleep tired snooze drowsy
+IconFaceSmile IconFaceSmile2 : happy glad cheerful positive
+IconFaceSmileClosedEyes : content blissful serene happy
+IconFaceSmileUpsideDown : silly ironic playful sarcastic
+IconFaceSmileWink : playful cheeky joking happy
+IconFaceSpeechlessSweat : awkward embarrassed uneasy nervous
+IconFaceSun : summer bright cheerful weather
+IconFaceSurprise : astonished shocked amazed startled
+IconFaceTongueClosedEyes : silly goofy playful teasing
+IconFaceTongueWink : silly playful teasing joking
+IconFaceWoozy : dizzy drunk confused drowsy
+IconFaceWorried IconFaceWorried2 : anxious concerned nervous uneasy
+IconFaceXmark : reject remove mood denied
+IconFacialRecognition : biometric identify unlock scan
+IconFan : cooling ventilation breeze airflow
+IconFavoriteDownload : bookmark save keep star
+IconFeather IconFeather22 : light quill writing weightless
+IconFeather2Plus : lightweight add write create
+IconFeather2Sparkle : lightweight magic write auto
+IconFeatherPlus : quill add write compose
+IconFile : document paper page record
+IconFileAlert : document warning caution issue
+IconFileArrowIn : document import receive incoming
+IconFileBan : document blocked forbidden restricted
+IconFileBookmark : document bookmark save keep
+IconFileCheck : document verified complete approved
+IconFileClip : document attachment paperclip attach
+IconFileClock : document time history scheduled
+IconFileCloud : document cloud online storage
+IconFileContent : document contents preview text
+IconFileCsv : csv spreadsheet data comma
+IconFileDownload : document download save retrieve
+IconFileExport : document send transfer share
+IconFileFeather : document light draft writing
+IconFileGif : animated image media loop
+IconFileHeart : document loved favorite keep
+IconFileImage : image photo picture document
+IconFileKey : document password secure credentials
+IconFileLink : document hyperlink attach reference
+IconFileLock : document locked secure private
+IconFileMinus : document remove subtract shrink
+IconFileMusic : document audio song track
+IconFilePdf : pdf document print format
+IconFilePen : document edit annotate write
+IconFilePlay : document video media preview
+IconFilePlus : document add create new
+IconFilePointer : document cursor select hover
+IconFileRefresh : document reload update sync
+IconFileReplace : document swap substitute exchange
+IconFileScan : document scan digitize ocr
+IconFileSearch : document search find inspect
+IconFileSend : document send share deliver
+IconFileSettings : document settings configure options
+IconFileShield : document protected secure security
+IconFileSparkle : document magic auto generate
+IconFileStar : document starred important rating
+IconFileTree : hierarchy directory structure branches
+IconFileUser : document person profile resume
+IconFileXmark : document remove invalid delete
+IconFileZip IconFileZip2 : compressed archive package extract
+IconFiles IconFiles2 : documents multiple copies papers
+IconFilesContent : documents contents text preview
+IconFill : paint color bucket shade
+IconFillLoader : loading progress spinner solid
+IconFilm : movie cinema video reel
+IconFilmPlay : movie video watch media
+IconFilter IconFilter2 IconFilter3 : funnel refine narrow results
+IconFilterMinus : funnel remove narrow deselect
+IconFilterOff : funnel disabled unfiltered clear
+IconFilterPlus : funnel add include narrow
+IconFilters : funnel refine criteria multiple
+IconFindEdit : search locate modify correct
+IconFindReplace : search substitute swap overwrite
+IconFinder : browse locate mac files
+IconFingerprint : biometric identity touch unique
+IconFire : hot trending popular flame
+IconFlag : report mark attention warn
+IconFlagCheckered : finish race goal end
+IconFlagMenu : report moderate menu mark
+IconFlame : hot trending popular burn
+IconFlameSlash : extinguish disable hot muted
+IconFlashlight : torch light search illuminate
+IconFlask : experiment chemistry lab science
+IconFlickRight : swipe gesture slide next
+IconFlightTicket : boarding pass travel airplane
+IconFlipHorizontal IconFlipHorizontal2 : mirror reflect reverse width
+IconFlipVertical IconFlipVertical2 : mirror reflect reverse height
+IconFloatLeft : align text wrap aside
+IconFloatRight : align text wrap beside
+IconFloppyDisk : save diskette storage backup
+IconFlowNodes : workflow diagram nodes pipeline
+IconFlower : blossom bloom nature spring
+IconFocus : center target sharpen concentrate
+IconFocusCenter : concentrate aim target midpoint
+IconFocusMode : concentration deep distraction-free session
+IconFocusModeOff : distraction-free disabled normal break
+IconFog : mist haze weather visibility
+IconFolder IconFolder2 IconFolder3 IconFolder4 IconFolder5 : directory organize files archive
+IconFolder2Open : directory browse contents revealed
+IconFolder5Open : directory expanded browse documents
+IconFolderAlert : directory warning caution issue
+IconFolderBan : directory blocked restricted forbidden
+IconFolderBolt : directory fast quick energy
+IconFolderBookmark : directory saved keep organized
+IconFolderCheck : directory verified complete approved
+IconFolderClip : directory attachment attach papers
+IconFolderClock : directory scheduled recent time
+IconFolderCloud : directory cloud synced online
+IconFolderContent IconFolderContent2 : directory contents files preview
+IconFolderDots : directory menu options more
+IconFolderDownload : directory download save fetch
+IconFolderFeather : directory light notes draft
+IconFolderGrin : directory happy fun playful
+IconFolderHeart : directory loved favorite keep
+IconFolderImport IconFolderImport2 : directory import bring receive
+IconFolderKey : directory secured access credentials
+IconFolderLink : directory shared attach reference
+IconFolderLock : directory private locked secure
+IconFolderMinus : directory remove delete shrink
+IconFolderMusic : directory audio songs albums
+IconFolderOpen : directory expanded browse reveal
+IconFolderPen : directory rename edit organize
+IconFolderPlay : directory media videos album
+IconFolderPlus : directory add create new
+IconFolderPointer : directory cursor select click
+IconFolderRefresh : directory reload sync update
+IconFolderReplace : directory swap move exchange
+IconFolderSearch : directory search find locate
+IconFolderSend : directory send share deliver
+IconFolderSettings : directory configure options manage
+IconFolderShield : directory protected secure safe
+IconFolderSparkle : directory magic auto smart
+IconFolderStar : directory starred important favorite
+IconFolderTree : directory hierarchy structure nested
+IconFolderUser : directory person shared profile
+IconFolderXmark : directory delete remove error
+IconFolders : directories multiple groups organize
+IconFollowObjDown : track camera subject descend
+IconFollowObjDownLeft : track camera subject southwest
+IconFollowObjDownRight : track camera subject southeast
+IconFollowObjLeft : track camera subject westward
+IconFollowObjRight : track camera subject eastward
+IconFollowObjUp : track camera subject ascend
+IconFollowObjUpLeft : track camera subject northwest
+IconFollowObjUpRight : track camera subject northeast
+IconFoodDeliveryBox : takeout container meal package
+IconFootsteps : walking steps trail track
+IconFork : utensil dining cutlery eating
+IconForklift : warehouse logistics lifting pallets
+IconForm : fields inputs survey questionnaire
+IconFrame IconFrame2 : border picture canvas crop
+IconFramework : architecture components structure boilerplate
+IconFullScreen IconFullScreen2 IconFullScreen3 IconFullScreen4 : maximize viewport enlarge expand
+IconFxBlur : soften haze effect image
+IconGamepadButtons : controller console gaming play
+IconGamingBlocks : puzzle tetris arcade building
+IconGamingButtons : controller console play arcade
+IconGanttChart : timeline schedule project planning
+IconGap : spacing distance space between
+IconGapX : spacing horizontal distance width
+IconGapY : spacing vertical distance height
+IconGauge IconGauge2 IconGauge3 IconGauge5 : speedometer dashboard meter performance
+IconGavel : law auction verdict judge
+IconGear : settings preferences configuration cog
+IconGearArrowRight : settings proceed configuration next
+IconGearNodes : automation pipeline nodes processing
+IconGears : settings automation machinery processing
+IconGem : premium jewel diamond valuable
+IconGhostGrin : ghost playful spooky halloween
+IconGif : animated image loop meme
+IconGifPlayback : animated loop autoplay motion
+IconGift IconGift22 IconGift3 IconGift4 : present reward surprise bonus
+IconGiftCard : voucher reward certificate redeem
+IconGlass : drink beverage water tumbler
+IconGlassJuice : juice drink beverage refreshment
+IconGlasses IconGlasses2 : spectacles eyewear vision reading
+IconGlassesHeart : spectacles romance eyewear love
+IconGlobe IconGlobe2 IconGlobe3 : global world web international
+IconGlobeLock : global restricted private region
+IconGlobePointer : global cursor web click
+IconGlobeSearch : global web search find
+IconGoGlobal : internationalize worldwide localize translate
+IconGoalFlag : goal target achievement milestone
+IconGoldBars : wealth treasure bullion value
+IconGolfFlag : course sport hole putter
+IconGradient IconGradient2 : color fade blend transition
+IconGraduationCap : education university degree college
+IconGrafana : monitoring dashboards metrics charts
+IconGreaterThan : comparison operator larger bigger
+IconGreekTemple IconGreekTemple2 : ancient landmark history greece
+IconGrid IconGrid2 IconGrid3 : layout cells matrix table
+IconGrid2x2 : layout four quadrants matrix
+IconGrid3x3 : layout nine cells matrix
+IconGrid4x4 : layout sixteen cells matrix
+IconGridCheck : layout verified cells selection
+IconGridCircle : round cells layout pattern
+IconGridCircleList : round cells list view
+IconGridCirclePlus : round cells add create
+IconGridDots : cells layout pattern points
+IconGridEmptyObjBottomLeft : place anchor corner alignment
+IconGridEmptyObjBottomRight : place anchor corner positioning
+IconGridLayout IconGridLayout10 IconGridLayout11 IconGridLayout2 IconGridLayout3 IconGridLayout4 IconGridLayout5 IconGridLayout6 IconGridLayout7 IconGridLayout8 IconGridLayout9 : layout arrangement columns rows
+IconGridLayoutCols IconGridLayoutCols3 : layout columns arrangement width
+IconGridLayoutRows IconGridLayoutRows3 : layout rows arrangement height
+IconGridLayoutRowsSparkle : rows layout magic arrange
+IconGridList : list rows layout view
+IconGridObjSnapToBottomLeft : dock align corner placement
+IconGridObjSnapToBottomRight : dock align corner positioning
+IconGridObjSnapToTopLeft : dock align corner anchoring
+IconGridObjSnapToTopRight : dock align corner orientation
+IconGridPlus IconGridPlus2 : add cells layout insert
+IconGridRectCircle : rounded rectangles shapes pattern
+IconGridSearch : search cells find pattern
+IconGridSparkle : magic layout generate auto
+IconGridSquareCirclePlus : rounded shapes add create
+IconGridSystem IconGridSystem2 : blueprint layout columns scaffolding
+IconGripDots : drag handle move reorder
+IconGripDotsVertical : drag handle vertical reorder
+IconGroundPlaneDetection : surface ar scanning environment
+IconGymBag : duffel workout sports equipment
+IconHailMixed : weather precipitation storm sleet
+IconHalfDashedCirclePlay : partial playback start media
+IconHalfDottedCircleOne : partial playback single step
+IconHalfDottedCirclePause : partial playback hold media
+IconHalfDottedCirclePlay : partial playback resume media
+IconHalfDottedCircleStop : partial playback halt media
+IconHammer IconHammer2 : build fix tool strike
+IconHand IconHand2 IconHand3 : gesture stop wave palm
+IconHand2Ban : gesture blocked deny refuse
+IconHand2Shield : protect gesture guard defense
+IconHandBookOpen : reading teaching guide learning
+IconHandCheck IconHandCheck2 : approve confirm okay agree
+IconHandCube : hold manipulate ar grab
+IconHandHoldingBox : carry deliver package support
+IconHandHoldingCoin : donate payment charity receive
+IconHandHoldingGift : donate reward offering charity
+IconHandHoldingGlobe : stewardship global care environment
+IconHandHoldingHeart : charity donation care compassion
+IconHandHoldingKey : access permission security grant unlock
+IconHandHoldingMedicine : care health pharmacy medication dosage
+IconHandHoldingMoney IconHandHoldingMoney2 : payment donation charity funding salary
+IconHandPointer : click select cursor tap choose
+IconHandPointingCube : select object pick grab interact
+IconHandWave2 : greet hello farewell salute
+IconHandsHeart : care love charity support volunteer
+IconHandshake : deal agreement partnership greeting trust
+IconHaptic : vibration feedback touch alert phone
+IconHardDrive : storage disk memory server data
+IconHashtag : trend social topic label category
+IconHeading1 IconHeading2 IconHeading3 IconHeading4 IconHeading5 IconHeading6 : text title document format hierarchy
+IconHeadphones : audio music listen sound earbuds
+IconHeadset : customer support call center audio
+IconHeart IconHeart2 : favorite like love bookmark wishlist
+IconHeart2Broken : sad breakup lost rejected emotion
+IconHeart2List : favorites loved saved collection items
+IconHeart2Lock : private favorite protected love secure
+IconHeart2Minus : unfavorite remove like unlike decrease
+IconHeart2Plus : favorite add like save increase
+IconHeart2Slash : unlike hide favorite disable mute
+IconHearts2 : love couple romance relationship affection
+IconHeightMax : tallest size expand vertical grow
+IconHeightMin : shortest size shrink vertical reduce
+IconHelpChat : support question message assistance conversation
+IconHexadecagon : polygon shape geometry sides sixteen
+IconHexagon : polygon shape geometry six badge
+IconHexagonCheck : verified approved complete badge passed
+IconHexagonImage : photo picture avatar frame thumbnail
+IconHexagonSparkle IconHexagonSparkle2 : magic creative ai generated badge
+IconHexagonUser : profile account member person avatar
+IconHighDefinition : resolution quality video clarity sharp
+IconHiking : trail outdoor adventure mountain walk
+IconHistogramAxisX : chart data distribution frequency statistics
+IconHistory IconHistory2 : recent past previous restore activity
+IconHospital : health medical clinic emergency care
+IconHotDrink : coffee tea warm beverage cafe
+IconHotspot : feature point marker highlight interactive
+IconHotspotOff : disable hide markers remove focus
+IconHourglass : time wait countdown patience timer
+IconHourglassClock : deadline countdown timer elapsed waiting
+IconHourglassEnd : finish deadline expiring time almost
+IconHourglassStart : begin countdown timer waiting initial
+IconHouse IconHouse22 IconHouse3 IconHouse52 IconHouse8 : home main dashboard landing address
+IconHouseAlert : home warning notification emergency issue
+IconHouseBolt : home energy power electricity outage
+IconHouseBookmark : saved home address favorite pinned
+IconHouseCloud : smart remote storage weather connected
+IconHouseDashboard IconHouseDashboard2 : home overview status stats main
+IconHouseDollarSign : mortgage property price real-estate value
+IconHouseDots : home network devices menu connected
+IconHouseHeart : favorite home saved love wishlist
+IconHouseLink : home url share address shortcut
+IconHouseLock : secure home private access restricted
+IconHouseMinus IconHouseMinus2 : remove home address delete shrink
+IconHouseModern IconHouseModern2 : property real-estate villa building home
+IconHousePen : edit home address rename update
+IconHousePin : home location marker address saved
+IconHousePlus : add home property new create
+IconHouseSearch : find property listing browse home
+IconHouseSettings : preferences configuration options controls manage
+IconHouseShield : protect home security insurance safe
+IconHouseSparkle : smart home magic new decorate
+IconHouseStar : rate home favorite saved featured
+IconHouseUser IconHouseUser2 : resident tenant owner account member
+IconHumidity IconHumidity2 : moisture weather damp air water
+IconIcosahedron : polygon shape geometry solid polyhedron
+IconIdBadge IconIdBadge2 : identification card employee credentials profile
+IconImage : photo picture graphic media gallery
+IconImageBinary : raw bytes encoding data format
+IconImageDepth : 3d layers dimensions perspective parallax
+IconImageDepthSparkle : magic generated enhanced dimensions parallax
+IconImageMinus : delete photo remove zoom-out shrink
+IconImageMountain IconImageMountain22 : landscape scenery photo nature placeholder
+IconImagePlus : upload photo add insert create
+IconImageScale : resize dimensions proportions adjust fit
+IconImageSparkle IconImageSparkle22 IconImageSparkle3 : enhance generate magic edit filter
+IconImageUpscale : enlarge enhance quality zoom sharpen
+IconImages IconImages2 IconImages3 : gallery photos collection multiple grid
+IconImmersiveSlider : fullscreen carousel gallery slideshow panorama
+IconImport : ingest upload external transfer data
+IconInbox : mail messages received tray folder
+IconInboxArrowDown : receive incoming deliver email message
+IconInboxArrowUp : send outgoing upload submit email
+IconInboxStack : queued messages backlog batches pending
+IconIncognito : private browsing anonymous hidden stealth
+IconIndentDecrease IconIndentDecrease2 : outdent shift-left paragraph format margin
+IconIndentIncrease IconIndentIncrease2 : shift-right paragraph nesting format margin
+IconInfinity : unlimited endless forever loop eternal
+IconInputField : text entry form textbox type
+IconInputPassword : secret credential login secure masked
+IconInputPasswordAlert : weak warning insecure credential risk
+IconInputPasswordCheck : valid correct strong accepted verified
+IconInputPasswordEdit : change modify update credential rewrite
+IconInputPasswordPointer : focus select field click caret
+IconInputPasswordSettings : configure options preferences policy manage
+IconInputPasswordXmark : clear wrong invalid error remove
+IconInputSearch : find query filter lookup text
+IconInsertCrypto : cryptocurrency token coin add embed
+IconInsertDollar : currency price add embed finance
+IconInstall IconInstall2 : setup download deploy application package
+IconIntersection : overlap combine venn common shared
+IconInvestment IconInvestment2 IconInvestment3 : portfolio stocks growth funding returns
+IconInvoice : bill receipt payment accounting document
+IconInvoiceDollar : billing paid charge receipt amount
+IconInvoiceIn : received bill payable vendor purchase
+IconInwardFlow : incoming traffic intake inbound receive
+IconIsolatedCube : single standalone object separate 3d
+IconItinerary IconItinerary2 IconItinerary3 IconItinerary4 IconItinerary5 : route trip schedule travel journey
+IconJoinedHands : pray gratitude support community thanks
+IconKey : password credential access unlock secret
+IconKeyNodes : cryptography network graph secure points
+IconKeyboard : typing keys input hardware device
+IconKeyboardCable : wired tether peripheral hardware connection
+IconKeyboardHideDown : dismiss collapse close retract typing
+IconKeyboardMouse : peripherals input devices controls desktop
+IconKeysLeftRight : navigate arrows shortcuts horizontal movement
+IconKeysUpDown : navigate arrows shortcuts vertical movement
+IconLabel IconLabel2 IconLabel3 : tag category badge organize mark
+IconLabel2Check : tagged verified categorized approved selected
+IconLabel2Minus : untag remove category deselect shrink
+IconLabel2Plus : add tag categorize create assign
+IconLabel2Slash : untag disable hide remove category
+IconLabelInfo : tagged details metadata note description
+IconLabelMinus : remove tag untag delete deselect
+IconLabelPlus : add tag new create assign
+IconLanguage : translate locale internationalization speech tongue
+IconLaptop IconLaptop22 IconLaptop3 : computer notebook portable work device
+IconLaptopChartCols : analytics dashboard report data remote
+IconLaptopChartLine : analytics trends dashboard monitoring remote
+IconLaptopChartPie : analytics share dashboard report remote
+IconLaptopMobile : responsive sync devices cross-platform screens
+IconLaptopVideo : call meeting webcam remote conference
+IconLasso : select region crop selection tool
+IconLassoSparkle : magic select enhance generate ai
+IconLawShield : legal protection compliance regulation defense
+IconLayerBack : send behind z-index arrange below
+IconLayerDown : lower z-index arrange beneath order
+IconLayerFront : bring above z-index arrange topmost
+IconLayerReplace : swap substitute exchange overwrite position
+IconLayerUp : raise z-index arrange above order
+IconLayers IconLayers2 IconLayers3 : stack overlap level composition design
+IconLayersMinus : remove stack level reduce delete
+IconLayersPlus : add stack level new duplicate
+IconLayersStacked : pile depth multiple organize archive
+IconLayoutBottom : panel below dock region position
+IconLayoutFooter : page bottom section document site
+IconLayoutHeader : page top section document banner
+IconLayoutLeft : sidebar panel dock region position
+IconLayoutMainContent : body center article page area
+IconLayoutMoveToBottom : reposition shift arrange relocate lower
+IconLayoutMoveToLeft : reposition shift arrange relocate panel
+IconLayoutMoveToRight : reposition shift arrange relocate section
+IconLayoutMoveToTop : reposition shift arrange relocate upper
+IconLayoutRight : sidebar panel dock aside position
+IconLayoutSidebar : navigation drawer menu secondary column
+IconLayoutTop : panel above dock region position
+IconLeaf : nature plant eco sustainability green
+IconLectern IconLectern2 : presentation podium speech stand conference
+IconLessThan : comparison operator smaller below math
+IconLetterSpacing : typography kerning tracking text format
+IconLevels : ranking tiers skill difficulty bars
+IconLicense : certificate permit legal credential document
+IconLifeRing IconLifeRing2 : rescue support safety help buoy
+IconLightSpark IconLightSpark2 : glow flash energy shine brightness
+IconLightSwitch : toggle turn power control state
+IconLightbulb IconLightbulb2 IconLightbulb3 : idea innovation tip insight inspiration
+IconLightbulbSparkle : creative idea generate magic innovation
+IconLineDashed : border divider dotted style stroke
+IconLineHeight : typography text spacing vertical format
+IconLineSpacing : typography paragraph leading gap format
+IconLinear : equation graph function math slope
+IconLinesY IconLinesY2 : axis chart grid vertical rows
+IconLink IconLink22 IconLink3 IconLink4 IconLink5 : url anchor chain connect attach
+IconLink2Slash : detach disconnect remove severed broken
+IconLink4Slash : detach disconnect severed broken disable
+IconLink5Slash : detach disconnect sever disable hidden
+IconLinkBroken : dead disconnected severed error stale
+IconLinkMinus : detach disconnect remove severed delete
+IconLinkPlus : attach connect new add reference
+IconLinkSlash : detach disconnect disable severed hidden
+IconLips : kiss mouth beauty speech cosmetic
+IconLipstick : makeup beauty cosmetics shade gloss
+IconListCheckbox IconListCheckbox2 : tasks done selected survey items
+IconListExport : share items download backup send
+IconListMultipleChoice : options poll answers quiz form
+IconListRadio : options single-choice select poll form
+IconListTodo : tasks checklist pending agenda items
+IconListTree : hierarchy nested branches structure indentation
+IconLive : streaming broadcast realtime online recording
+IconLiveOff : ended offline stream stop broadcast
+IconLoader IconLoader2 IconLoader3 IconLoader4 IconLoader5 IconLoader6 : spinner busy progress wait pending
+IconLoadingStatus IconLoadingStatus2 : progress pending processing state indicator
+IconLocation IconLocation2 IconLocation3 IconLocation4 IconLocation5 IconLocation6 : pin place marker position gps
+IconLock : secure private protected privacy access
+IconLockCircle : secure badge protected status private
+IconLockCircleOpen IconLockCircleOpen2 : access granted released unprotected exposed
+IconLockKey : credentials encryption authorization secure access
+IconLockOpen IconLockOpen2 : access granted released unprotected secure
+IconLockPassword : credentials secure login protect authentication
+IconLockedChat : private conversation encrypted secure messages
+IconLogo : brand identity trademark company mark
+IconMagicShield : enchantment protect spell fantasy defense
+IconMagicWand : wizard spell apply effects transform
+IconMagicWandSparkle : ai generate enhance automatic wizard
+IconMagnet : attract attachment snap pull metal
+IconMagnetBolt : attract snap energy quick pull
+IconMagnifier IconMagnifier22 IconMagnifier3 : search find zoom inspect lookup
+IconMagnifierAlert IconMagnifierAlert2 : search warning issue investigate attention
+IconMagnifierCheck : search verified found validated confirmed
+IconMagnifierHistory : search recent past previous queries
+IconMagnifierMinus : zoom-out shrink reduce smaller view
+IconMagnifierPlus : zoom-in enlarge bigger closer view
+IconMagnifierSlash : no-results disabled search hidden unavailable
+IconMagnifierSparkle IconMagnifierSparkle2 : ai search smart magic discover
+IconMagnifierStar IconMagnifierStar2 : search favorites featured rating find
+IconMailbox : letters delivery correspondence postal addresses
+IconMakeupBrush : cosmetics beauty paint apply powder
+IconMakeupCream : cosmetics skincare beauty moisturizer lotion
+IconMap : navigation geography location directions atlas
+IconMapAlert : location warning navigation issue hazard
+IconMapCheck : location verified route confirmed selected
+IconMapClock : location time travel schedule duration
+IconMapCursor : location select position pointer marker
+IconMapDownload : offline save location fetch export
+IconMapHeart : favorite location place saved love
+IconMapLink : share location url address directions
+IconMapLock : private location secure restricted geofence
+IconMapMinus : zoom-out remove location shrink smaller
+IconMapPen : edit location annotate route rename
+IconMapPin : marker location destination drop point
+IconMapPlus : zoom-in add location create enlarge
+IconMapPosition : gps coordinates current pinpoint tracking
+IconMapRefresh : update reload location sync routes
+IconMapSearch : find location explore lookup discover
+IconMapSettings : preferences layers options configure controls
+IconMapStar : favorite place featured saved rating
+IconMapXmark : remove location wrong close delete
+IconMarkdown : text formatting syntax documentation readme
+IconMarketingTarget : audience campaign advertising goals reach
+IconMars : male gender planet space astronomy
+IconMaskCircle : privacy blur anonymize face hidden
+IconMaskRect : privacy blur censor region hidden
+IconMaterial IconMaterial2 : texture resources assets supplies fabric
+IconMathFunction : formula equation calculation expression graph
+IconMaximizeWindow : fullscreen expand enlarge open screen
+IconMeasure : ruler dimensions size units calibration
+IconMedal : award achievement winner prize honor
+IconMediaEject : remove unmount expel disc tray
+IconMediaFastBackwards : rewind skip previous reverse quickly
+IconMediaFastForward : skip ahead quickly advance speed
+IconMediaLibrary IconMediaLibrary2 : collection videos music assets catalog
+IconMediaNext : skip forward track following advance
+IconMediaPause : stop temporarily halt suspend hold
+IconMediaPlay : start video begin resume watch
+IconMediaPlayPauseToggle : switch control playback alternate video
+IconMediaPlaylist : queue tracks songs videos compilation
+IconMediaPrevious : rewind track prior backward restart
+IconMediaRecord : capture audio video filming session
+IconMediaSkipToEnd : finish last final forward jump
+IconMediaSkipToStart : begin first rewind jump initial
+IconMediaStop : halt end terminate quit playback
+IconMegaphone : announcement broadcast marketing promotion loud
+IconMembership : subscription plan card tier benefits
+IconMemories : past nostalgia photos flashback anniversary
+IconMenu IconMenu2 IconMenu3 IconMenu4 : options list navigation drawer hamburger
+IconMenuArrowLeft : collapse sidebar navigate close backward
+IconMenuArrowRight : expand sidebar navigate open forward
+IconMenuBars : hamburger navigation drawer options toggle
+IconMenuLeft IconMenuLeft2 : sidebar navigation drawer collapse chevron
+IconMenuRight IconMenuRight2 : sidebar navigation drawer expand chevron
+IconMerge IconMerge2 IconMerge3 : combine join unite consolidate blend
+IconMessage : chat comment text conversation note
+IconMessageArrowRight : send reply outgoing deliver forward
+IconMessageBubbleUser : chat avatar conversation contact person
+IconMessageCheck : read seen verified approved sent
+IconMessageClip : attachment file documents upload send
+IconMessageClock : pending scheduled delayed time conversation
+IconMessageContent : body text details preview article
+IconMessageFlag : report spam moderation attention mark
+IconMessageForward : share send redirect pass onward
+IconMessageHeart : like love reaction favorite appreciation
+IconMessageLock : encrypted secure private conversation protected
+IconMessagePen : edit compose draft reply write
+IconMessagePlus : new chat compose create add
+IconMessageQuote : reply citation reference respond mention
+IconMessageSmile : emoji reaction friendly sentiment feedback
+IconMessageSparkle : ai generated reply magic summarize
+IconMessageStar : important favorite rate highlight save
+IconMessageUnread : new notification unseen badge fresh
+IconMessageUser : contact profile chat person account
+IconMessageWriting : typing draft composing indicator active
+IconMessages : chat conversations inbox threads dialogue
+IconMicrochip : hardware processor circuit semiconductor cpu
+IconMicrophone IconMicrophone22 IconMicrophone3 IconMicrophone4 : audio record voice speak podcast
+IconMicrophone2Slash : muted silent disabled audio recording
+IconMicrophone3Off : muted silent voice disabled recording
+IconMicrophoneSlash : muted silent audio disabled privacy
+IconMicroscope : science research laboratory biology analyze
+IconMilitaryMedal : honor rank service award veteran
+IconMinimizeWindow : collapse shrink reduce smaller screen
+IconMinus : subtract decrease remove dash negative
+IconMirrorObj : flip reflect reverse transform symmetric
+IconMirrorObjX : flip horizontally reflect reverse symmetric
+IconMirrorObjXDotted : flip horizontally reflect dashed symmetric
+IconMirrorObjY : flip vertically reflect reverse symmetric
+IconMirrorObjYDotted : flip vertically reflect dashed symmetric
+IconMobile IconMobile2 : phone smartphone device cell handheld
+IconMobileCircuit : phone device chip electronics hardware
+IconMobileHeart : phone love favorite app health
+IconMobileSignal : phone network coverage bars antenna
+IconMobileTouch : phone tap gesture screen interaction
+IconMobileWave IconMobileWave2 : phone vibrating ring call alert
+IconMolecule : chemistry atoms science structure compound
+IconMoney : cash finance payment currency funds
+IconMoneyBill IconMoneyBill2 : cash banknote currency payment dollar
+IconMoneyBillCoin : cash banknote currency payment change
+IconMoneyBills IconMoneyBills2 : cash banknotes currency payment stack
+IconMoneyDollar : cash currency usd finance payment
+IconMoneyRefund : cash return reimbursement cashback rebate
+IconMoneyTransfer : cash send payment remittance wire
+IconMonitor : screen display desktop computer television
+IconMonitorChartCols : analytics dashboard data desktop graph
+IconMonitorChartLine : analytics trends desktop data dashboard
+IconMonitorSettings : screen display preferences adjust config
+IconMonitorVideo : display streaming playback screen media
+IconMoon : night lunar dark astronomy sleep
+IconMoonCloud : night overcast weather lunar sky
+IconMoonCloudBolt : night storm thunder lightning weather
+IconMoonCloudDroplet : night rain drizzle weather lunar
+IconMoonCloudFog : night mist haze weather lunar
+IconMoonCloudHail : night icy precipitation storm weather
+IconMoonCloudHailMixed : night sleet freezing-rain storm weather
+IconMoonCloudShowers : night downpour rainfall drizzle weather
+IconMoonCloudSnow : night snowfall blizzard weather lunar
+IconMoonFog : night mist haze lunar weather
+IconMoonStars : night sky clear lunar constellations
+IconMortarPestle : pharmacy grinding crush herbs medicine
+IconMotionAlongPath : animation movement follow trajectory route
+IconMouse IconMouse2 : click cursor hardware input peripheral
+IconMouseCable : wired click peripheral input cord
+IconMouseScroll : wheel zoom navigate input hardware
+IconMouseScrollDown : wheel navigate zoom input direction
+IconMoveObjDown IconMoveObjDown2 : shift lower reposition descend element
+IconMoveObjDownLeft : shift descend diagonal southwest element
+IconMoveObjDownRight : shift descend diagonal southeast element
+IconMoveObjLeft : shift westward reposition slide element
+IconMoveObjRight : shift eastward reposition slide element
+IconMoveObjUp IconMoveObjUp2 : shift raise reposition ascend element
+IconMoveObjUpLeft : shift ascend diagonal northwest element
+IconMoveObjUpRight : shift ascend diagonal northeast element
+IconMoveToBottom : send behind rear layer reposition
+IconMoveToLeft : shift westward reposition align element
+IconMoveToRight : shift eastward reposition align element
+IconMoveToTop : send front frontmost layer raise
+IconMovie : film video cinema watch play
+IconMovieReel : film spool cinema footage projector
+IconMsg IconMsg2 : chat comment talk conversation bubble
+IconMsgArrowRight : chat send outgoing reply forward
+IconMsgBubbleUser : chat comment account person conversation
+IconMsgCheck : chat read confirmed verified sent
+IconMsgClip : chat attachment attach file document
+IconMsgClock : chat scheduled pending reminder later
+IconMsgContent : chat text conversation details compose
+IconMsgDotted : chat typing indicator ellipsis pending
+IconMsgFlag : chat report flagged attention marker
+IconMsgForward : chat share redirect send onward
+IconMsgHeart : chat love like favorite reaction
+IconMsgLock : chat private encrypted secure confidential
+IconMsgPen : chat compose edit draft write
+IconMsgPenContent : chat edit annotate revise compose
+IconMsgPenGrin : chat happy feedback annotate smiling
+IconMsgPlus : chat new create compose start
+IconMsgQuote : chat cite reply reference respond
+IconMsgSleep : chat muted snooze do-not-disturb inactive
+IconMsgSmile IconMsgSmile22 : chat emoji reaction feedback happy
+IconMsgSparkle : chat ai-generated magic smart assistant
+IconMsgStar : chat starred favorite bookmark important
+IconMsgUser : chat contact person account conversation
+IconMsgWriting : chat composing typing draft reply
+IconMsgs IconMsgs22 : inbox conversations chat thread forum
+IconMug IconMug2 : coffee tea drink beverage breakfast
+IconMusic : audio song melody sound tune
+IconMusicAlbum : audio record collection discography songs
+IconMusicNote IconMusicNote2 : audio song melody tune sound
+IconMusicNote2Plus : audio compose create song new
+IconMusicNote2Sparkle : audio ai-generated compose magic smart
+IconMusicNoteSlash : audio muted silent disabled sound
+IconMusicNoteSparkle : audio ai-generated melody magic enhance
+IconMusicPlaylist IconMusicPlaylist2 : audio queue tracklist songs library
+IconMusicPlus : audio add song create library
+IconNail : hardware fastener construction hammer build
+IconNamePlate : badge label identification desk door
+IconNavigation : directions compass location route gps
+IconNavigationHorizontal : directions sideways arrows compass gps
+IconNavigationVertical : directions compass gps up-down arrows
+IconNecktie IconNecktie2 : business formal attire professional suit
+IconNewspaper IconNewspaper2 : news press journal media headlines
+IconNightMode : dark-theme sleep moonlight evening toggle
+IconNightModeOff : dark-theme disable daylight morning toggle
+IconNightShift : dark-theme schedule evening warmth display
+IconNodes IconNodes22 IconNodes3 IconNodes4 : network graph points topology connections
+IconNotEqual : inequality comparison difference math mismatch
+IconNote IconNote2 IconNote3 IconNote4 : memo jot sticky document reminder
+IconNotebook : journal diary writing school notes
+IconNotebookBookmark : journal saved-page diary favorite reference
+IconNotebookClock : journal schedule diary reminder planner
+IconNotepad : memo jot writing draft scratchpad
+IconNotes : memo list reminders jot paper
+IconNotification : alert bell notify message ping
+IconNumberInput : field numeric form quantity spinner
+IconNumbers : digits count list ordered math
+IconNut IconNut2 : hardware bolt fastener construction mechanical
+IconObj3dBack : rear depth layer behind send
+IconObj3dFront : frontmost depth layer bring forward
+IconObjAdd : insert create new element shape
+IconObjIncreaseSizeX : widen expand stretch resize horizontal
+IconObjIncreaseSizeY : heighten expand stretch resize vertical
+IconObjReduceSizeX : narrow shrink compress resize horizontal
+IconObjReduceSizeY : shorten shrink compress resize vertical
+IconObjRemove : delete erase element shape clear
+IconObjSizeIncrease : grow enlarge scale bigger expand
+IconObjSizeIncreaseX : widen grow expand scale horizontal
+IconObjSizeIncreaseY : heighten grow expand scale vertical
+IconObjSizeReduce : shrink downsize scale smaller contract
+IconObjSizeReduceX : narrow shrink scale horizontal contract
+IconObjSizeReduceY : shorten shrink scale vertical contract
+IconObjectSelection : select tool pick design choose
+IconObjsGroup : combine bundle merge cluster design
+IconObjsUngroup : separate unbundle split cluster design
+IconOctagonCheck : verified success approved polygon badge
+IconOctagonInfo : details polygon alert help tooltip
+IconOctagonQuestion : help polygon unknown support query
+IconOctagonUser : account polygon person profile verification
+IconOctagonWarning : alert danger caution polygon stop
+IconOffice IconOffice2 IconOffice22 : building company workplace corporate business
+IconOfficeUser : employee workplace business company colleague
+IconOilCanDrop : lubricant maintenance grease service machine
+IconOpenCircleBolt : power energy flash ring lightning
+IconOpenExternal : new-tab launch outside redirect popout
+IconOpenInBrowser : new-tab launch web outside visit
+IconOpenInNewWindow : launch outside popout redirect detached
+IconOpenRectArrowIn : import receive download insert transfer
+IconOpenRectArrowOut : export upload share transfer emit
+IconOpeningQuotationMark : quote begin punctuation text citation
+IconOrbitSparkle : ai-generated revolution magic cosmic enhance
+IconOrderedList IconOrderedList22 : numbered sequence ranking items sorted
+IconOrganizeObjs : arrange align sort layout tidy
+IconOrientationLandscape : horizontal widescreen rotate layout aspect
+IconOrientationPortrait : vertical rotate layout aspect phone
+IconOutwardFlow : export distribute emanate spread direction
+IconPage IconPage2 : document file paper sheet article
+IconPaintRoller IconPaintRoller2 : decorate theme wall renovation brush
+IconPaintbrush : brush color design edit artwork
+IconPaintbrushSparkle : brush ai-generated enhance magic artwork
+IconPalette IconPalette2 : colors theme design artistic choose
+IconPallet : shipping warehouse freight logistics stacking
+IconPalletPackage : shipping cargo freight delivery warehouse
+IconPanorama : wide-view scenic photos landscape vista
+IconPanoramaImage : wide-angle scenic landscape vista sweeping
+IconPaperPlane IconPaperPlane2 IconPaperPlane4 : send message submit share telegram
+IconPaperPlane4Clock : send scheduled delayed message later
+IconPaperPlane4Link : send share url message referral
+IconPaperPlaneFast : send quick express rapid message
+IconPaperclip IconPaperclip2 : attachment attach file clip document
+IconPaperclipMinus : detach unattach file remove document
+IconPaperclipPlus : attach file document add upload
+IconParachute : skydiving delivery fallback drop safety
+IconParagraph : text block writing indent prose
+IconParagraphAdd : text insert block writing new
+IconParagraphCheck : text proofread done approved writing
+IconParagraphClear : text erase wipe formatting empty
+IconParagraphSpacing : line-gap text layout leading formatting
+IconParkingSensor : car proximity detection assist automotive
+IconParkingSign : car spot zone automotive restriction
+IconParty : celebration confetti event fun birthday
+IconPassport : travel identification document abroad visa
+IconPassword IconPassword2 : secret credentials secure login key
+IconPatch : fix repair update software mend
+IconPatches : fixes updates repairs software mend
+IconPath IconPath2 : route vector trajectory course trail
+IconPaw : pet animal footprint veterinary zoo
+IconPeace : pacifist victory harmony doves tranquility
+IconPen IconPen2 IconPen3 : edit write compose signature draw
+IconPenArrowClockwise : edit redo redraw rotate rewrite
+IconPenDraw : sketch write illustrate design drafting
+IconPenDrawSparkle : sketch ai-generated illustrate magic artwork
+IconPenNib IconPenNib2 IconPenNib3 : ink vector bezier calligraphy design
+IconPenPlus : write new signature create sketch
+IconPenSparkle : write ai-generated magic enhance edit
+IconPenWriting IconPenWriting2 IconPenWriting3 IconPenWriting4 IconPenWriting5 IconPenWriting6 IconPenWriting7 IconPenWriting8 : compose handwriting signature journaling author
+IconPencil IconPencil2 : edit write draw sketch draft
+IconPendulum : physics time swing oscillation clock
+IconPeople IconPeople2 IconPeople3 : team users crowd community group
+IconPeopleAlert : team crowd warning members attention
+IconPeopleRoof IconPeopleRoof2 : family household home members shelter
+IconPercentage : percent ratio discount math stats
+IconPercentageArrowDown : discount decrease ratio decline stats
+IconPercentageArrowUp : markup increase ratio growth stats
+IconPerfume : fragrance scent spray aroma bottle
+IconPerson : user profile account human individual
+IconPersonArrowDown : demote decrease decline unload profile
+IconPersonArrowUp : promote increase growth ascend profile
+IconPersonBiking : cycling bicycle ride fitness sport
+IconPersonCane : elderly accessibility senior mobility support
+IconPersonDelivery : courier parcel shipping logistics postman
+IconPersonDoor : visitor entry arrival guest exit
+IconPersonDress : female woman lady attire wardrobe
+IconPersonDressArrowDown : female weight-loss decline diet decrease
+IconPersonDressArrowUp : female weight-gain increase growth fitness
+IconPersonJumpingRope : skipping exercise fitness cardio workout
+IconPersonWalking : stroll hike fitness steps pedestrian
+IconPersonWheelchair : accessibility disability mobility inclusive handicap
+IconPhone : call telephone contact dial ring
+IconPhoneCallCross : decline cancel hang-up reject telephone
+IconPhoneCallForward : redirect divert transfer ringing telephone
+IconPhoneCallIncoming : receive ringing dial answering telephone
+IconPhoneCallOutgoing : outbound ringing originate caller telephone
+IconPhoneCheck : accept verified answered ringing telephone
+IconPhoneDots : dial keypad typing ringing telephone
+IconPhoneModern : smartphone handset device cellular telephone
+IconPhoneMsg : voicemail texting chat handset telephone
+IconPhoneOffice : desk workplace reception business handset
+IconPhoneOld IconPhoneOld2 : landline vintage handset retro telephone
+IconPhonePlus : add contact dial telephone extension
+IconPhoneRotary : landline vintage dial retro handset
+IconPhoneSlash : mute hang-up blocked ended telephone
+IconPhoneVolume : ringtone loudspeaker speakerphone audio handset
+IconPhoto : image picture gallery snapshot camera
+IconPhotoAlbum : gallery collection memories pictures scrapbook
+IconPhotoEditor : image edit retouch manipulate enhance
+IconPhotoFrame : picture framing border gallery portrait
+IconPhotoMinus : image delete remove gallery picture
+IconPhotoPlus : image upload add gallery picture
+IconPhotos : gallery images pictures snapshots collection
+IconPickaxe : mining digging excavation tools quarry
+IconPicnicTable : outdoor dining bench park furniture
+IconPictInPictBottomLeft : overlay video floating pip southwest
+IconPictInPictBottomRight : overlay video floating pip southeast
+IconPictInPictTopLeft : overlay video floating pip northwest
+IconPictInPictTopRight : overlay video floating pip northeast
+IconPiggyBank : savings deposit coins finance investing
+IconPilcrow : paragraph text formatting editing typography
+IconPillow : sleep comfort bedding cushion rest
+IconPin : location marker place gps map
+IconPinA : location marker route point map
+IconPinB : location marker destination route map
+IconPinCheck : location verified marker confirmed map
+IconPinClock : location scheduled reminder timed marker
+IconPinHeart : location favorite loved saved marker
+IconPinLink : location shared url marker navigation
+IconPinLock : location locked secure restricted marker
+IconPinMinus : location unpin remove marker deselect
+IconPinPen : location edit marker rename map
+IconPinPlus : location add marker new map
+IconPinRefresh : location update relocate marker sync
+IconPinRoute : location directions destination journey marker
+IconPinSearch : location find locate lookup marker
+IconPinSettings : location options configure marker preferences
+IconPinSlash : location unpin disabled removed marker
+IconPinStar : location starred favorite highlight marker
+IconPinTack IconPinTack2 : thumbtack attach noticeboard fasten memo
+IconPinTackSlash : thumbtack detach unfasten memo remove
+IconPins IconPins2 : locations markers map destinations multiple
+IconPinwheel : toy spinning wind festival playful
+IconPivotTable : spreadsheet data analysis summary statistics
+IconPizza : italian food slice delivery fast-food
+IconPizzaSlice : italian food portion snack delivery
+IconPlane IconPlane2 : flight travel airplane aviation airport
+IconPlaneLanding : arrival touchdown descent airport aviation
+IconPlaneSlash : flights-disabled cancelled no-travel aviation restricted
+IconPlaneTakeOff : departure ascent travel airport aviation
+IconPlanet : space world astronomy global universe
+IconPlant : nature grow leaf garden eco
+IconPlayProgress : playback loading streaming buffering running
+IconPlayRotateClockwise IconPlayRotateClockwise2 : replay loop rewatch repeat requeue
+IconPlaylist IconPlaylist2 IconPlaylist3 IconPlaylist4 : queue tracklist songs audio library
+IconPlug IconPlug2 IconPlug21 IconPlug3 : power connect electricity socket charge
+IconPlug3Sparkle : power ai-generated charging smart enhance
+IconPlugConnected : powered linked electricity charging cable
+IconPlugOff : unplugged disconnected electricity charging cable
+IconPlugSensor : smart-outlet iot monitoring electricity detect
+IconPlugSparkle : power ai-generated enhance electricity smart
+IconPlus : add create new insert more
+IconPodcast : audio episodes broadcast listen show
+IconPointer : cursor click select mouse arrow
+IconPointerCircle : cursor click target select ripple
+IconPop : popout eject burst quick sudden
+IconPortalSparkle : magic gateway teleport ai-generated fantasy
+IconPositionBottom : snap align lower dock layout
+IconPositionBottomLeft : snap align southwest corner layout
+IconPositionBottomRight : snap align southeast corner layout
+IconPositionCenter : snap align middle layout dock
+IconPositionLeft : snap align west dock layout
+IconPositionRight : snap align east dock layout
+IconPositionTop : snap align upper dock layout
+IconPositionTopLeft : snap align northwest corner layout
+IconPositionTopRight : snap align northeast corner layout
+IconPost IconPost2 : publish article blog share social
+IconPostageStamp : mail letter envelope philately shipping
+IconPotion : elixir brew magic flask drink
+IconPowerLevel : battery strength meter charge capacity
+IconPowerLightning : electric bolt energy charge voltage
+IconPowerOff : shutdown switch standby halt disconnect
+IconPresentation : demo slides seminar teaching lecture
+IconPresentationScreen : demo slides projector display lecture
+IconPresentationScreenChartCols : demo slides bar-graph statistics lecture
+IconPresentationScreenChartLine : demo slides trend-graph statistics lecture
+IconPresentationScreenChartPie : demo slides share-breakdown statistics lecture
+IconPresentationScreenCheck : demo slides approved verified lecture
+IconPresentationScreenLink : demo slides hyperlink url sharing lecture
+IconPresentationScreenMinus : demo slides remove decrease lecture
+IconPresentationScreenPlay : demo slides start playback lecture
+IconPresentationScreenPlus : demo slides add increase lecture
+IconPresentationScreenSparkle : demo slides magic generate-ai lecture
+IconPresentationScreenVideo : demo slides media-playback recording lecture
+IconPress : push tap click touch hold
+IconPrint IconPrint22 : printer paper document output hardcopy
+IconPriorityHigh IconPriorityHigh2 : urgent important arrow-up top severe
+IconPriorityHighest : urgent critical top-most maximum severe
+IconPriorityLow IconPriorityLow2 : minor unimportant arrow-down bottom deferred
+IconPriorityLowest : minor bottom-most minimal deferred optional
+IconPriorityMedium IconPriorityMedium2 : normal moderate average standard neutral
+IconProfileAnalytics : user-stats demographics audience insights persona
+IconProfileBasic : user-info account personal identity contact
+IconProfiles IconProfiles2 : users accounts people multiple-identities avatars
+IconProgressBar : loading completion percentage meter status
+IconProgressCircle0Of4 IconProgressCircle0Of8 : loading gauge steps empty none
+IconProgressCircle1Of4 IconProgressCircle1Of8 : loading gauge steps quarter initial
+IconProgressCircle2Of4 IconProgressCircle2Of8 : loading gauge steps halfway advancing
+IconProgressCircle3Of4 IconProgressCircle3Of8 : loading gauge steps almost finishing
+IconProgressCircle4Of4 IconProgressCircle4Of8 : loading gauge steps complete finished
+IconProgressCircle5Of8 : loading gauge steps majority advancing
+IconProgressCircle6Of8 : loading gauge steps majority further
+IconProgressCircle7Of8 : loading gauge steps nearly almost
+IconProgressCircle8Of8 : loading gauge steps complete full
+IconProgressIndicator IconProgressIndicator2 : loading status completion percentage spinner
+IconProgressSegments1Of4 : loading stages quarter starter initial
+IconProgressSegments2Of4 : loading stages quarter halfway advancing
+IconProgressSegments3Of4 : loading stages quarter almost finishing
+IconPromotion : sale discount offer marketing deal
+IconPrototype : wireframe mockup draft sketch preview
+IconPurse : wallet handbag pouch money accessories
+IconPuzzlePiece : plugin integration component jigsaw extension
+IconPyramid : hierarchy layers structure egypt ancient
+IconQrcode : scan barcode matrix decode square
+IconQueue : waiting list order backlog sequence
+IconQuickAccess : shortcut fast-open launcher speed favorites
+IconQuickActions : shortcut commands fast-launch speed-dial toolbar
+IconQuickSearch : find fast-find lookup magnifier instant
+IconQuickTimer : stopwatch countdown fast-clock alarm seconds
+IconQuickstart : onboarding launch guide intro setup
+IconQuote : quotation citation blockquote testimonial cite
+IconRadar IconRadar2 : detection sonar scan signal sweep
+IconRadio : choice option select form single-pick
+IconRadioChecked : selected option choice chosen filled
+IconRadioOff : unselected option choice empty deselected
+IconRainbow : colors spectrum multicolor arc pride
+IconRainbowCloud : weather colors sky multicolor forecast
+IconRaindrops : water weather humidity drizzle wet
+IconRam : memory hardware computer storage chips
+IconRanking : leaderboard standings position scoreboard placement
+IconRankingStar : leaderboard top-rated favorites scoreboard best
+IconReading : book study learning literature education
+IconReceipt IconReceipt2 IconReceipt3 IconReceipt4 : invoice bill payment purchase paper-slip
+IconRecord : recording capture audio rec-dot media
+IconRectArrowDown : direction box southward descend navigate
+IconRectArrowDownLeft : direction box southwest navigate diagonal
+IconRectArrowDownRight : direction box southeast navigate diagonal
+IconRectArrowLeft : direction box westward navigate shift
+IconRectArrowRight : direction box eastward navigate shift
+IconRectArrowUp : direction box northward ascend navigate
+IconRectArrowUpLeft : direction box northwest navigate diagonal
+IconRectArrowUpRight : direction box northeast navigate diagonal
+IconRectCenterX : horizontal-align middle alignment axis symmetry
+IconRectCenterY : vertical-align middle alignment axis symmetry
+IconRectLayoutGrid IconRectLayoutGrid2 IconRectLayoutGrid3 IconRectLayoutGrid4 IconRectLayoutGrid5 : blueprint template wireframe blocks mosaic
+IconRectLogin : sign-in enter access arrive gate
+IconRectLogout : sign-out leave exit depart gate
+IconRecycle : reuse eco sustainable waste renew
+IconRedo IconRedo2 IconRedo3 : repeat-action forward reapply next-step again
+IconReduce IconReduce2 : minimize decrease shrink compress smaller
+IconRefresh IconRefresh2 IconRefresh3 : reload sync update restart cyclic
+IconRefresh3AnticlockwiseSlash : no-reload sync-blocked update-cancel counterclockwise disabled
+IconRefresh3ClockwiseSlash : no-reload sync-blocked update-cancel rotate-forward disabled
+IconRefreshAnticlockwise : reload sync update counterclockwise rotate-back
+IconRefreshAnticlockwiseSlash : no-reload sync-cancel counterclockwise disabled update-blocked
+IconRefreshClockwise : reload sync update rotate-forward redo
+IconRefreshClockwiseSlash : no-reload sync-cancel rotate-forward disabled update-blocked
+IconRefrigerator : fridge freezer kitchen appliance food-storage
+IconRemoteControl IconRemoteControl2 : tv television channels buttons clicker
+IconRename : edit-title relabel retitle identifier text-change
+IconRepeat : loop replay iterate cycle again
+IconRepeatOnce : loop iterate replay solo one-time
+IconReplaceObjs : swap substitute exchange transform overwrite
+IconReport : flag summary complaint review document
+IconReportFile : flag document summary complaint paperwork
+IconReposition : move relocate drag shift realign
+IconRerouting : redirect detour alternate-path navigation diversion
+IconResizeX : width stretch horizontal expand adjust
+IconResizeY : height stretch vertical expand adjust
+IconRestaurantMenu : dining food dishes eatery cuisine
+IconReturnKey : enter submit keyboard confirm new-line
+IconReuse : recycle repurpose apply-again reutilize renewed
+IconReusePlus : recycle repurpose reutilize reapply append
+IconRings : circles jewelry bands orbit hoops
+IconRoad : street highway path asphalt driving
+IconRoadmap IconRoadmap22 : timeline milestones plan strategy journey
+IconRobot IconRobot2 IconRobot4 : bot automation android machine ai-agent
+IconRoboticArm : automation manufacturing machine mechanical assembly-line
+IconRockOn : hand-sign gesture horns metal concert
+IconRocket IconRocket1 : launch startup spaceship liftoff fast-growth
+IconRollerBlade : skates skating inline sport wheels
+IconRopeStanchions : barrier velvet vip queue restricted
+IconRotateCube : spin dimensional flip turn-around transform
+IconRotateImageAnticlockwise : photo-spin counterclockwise turn-left flip-picture
+IconRotateImageClockwise : photo-spin turn-right flip-picture swivel
+IconRotateObjAnticlockwise : spin-object counterclockwise turn-left item-flip transform
+IconRotateObjClockwise : spin-object turn-right item-flip transform
+IconRotation360 IconRotation36022 : spin turn-around full-circle degrees orbit
+IconRoute : path directions journey navigation itinerary
+IconRouteAlert : path-warning navigation-caution directions hazard journey
+IconRouteClosed : path-blocked journey-shut directions detour inaccessible
+IconRouteOpen : path-available journey-start directions accessible unblocked
+IconRouter : network wifi modem internet hardware
+IconRowsOffsetLeft : indent table-shift spacing align margin
+IconRowsOffsetRight : outdent table-shift spacing align margin
+IconRuler : measure dimensions length scale-tool straightedge
+IconRulerCursor : measure-pointer dimensions precision-design select-measure layout
+IconRulerPen IconRulerPen22 : measure-draw design-tools drafting precision sketching
+IconRulerTriangle : measure-angle set-square drafting geometry precision
+IconSack : bag pouch burlap carry storage
+IconSackCoins : money-bag cash wealth savings currency
+IconSackDollar : money-bag cash savings currency banking
+IconSailboat : sailing yacht nautical marine ship
+IconSatellite : space orbit antenna transmission dish
+IconSavedItems IconSavedItems2 : bookmarks favorites collections watchlist keep
+IconScale : weighing balance justice weight measurement
+IconScaleFromBottomLeft IconScaleFromBottomLeft2 : resize-corner expand diagonal-grow southwest-corner transform
+IconScaleFromBottomRight IconScaleFromBottomRight2 : resize-corner expand diagonal-grow southeast-corner transform
+IconScaleFromTopLeft IconScaleFromTopLeft2 : resize-corner expand diagonal-grow northwest-corner transform
+IconScaleFromTopRight IconScaleFromTopRight2 IconScaleFromTopRight3 : resize-corner expand diagonal-grow northeast-corner transform
+IconScaleImg4k : enlarge resolution enhance hd high-quality
+IconScaleUnbalanced IconScaleUnbalanced2 : injustice unfair weighing imbalance bias
+IconScan : reader detect capture examine inspect
+IconScanCode : qr-reader barcode detect decode matrix
+IconScanCube : dimensional-capture object-detect modeling recognize ar
+IconScanImage : photo-detect ocr picture-capture recognize analyze
+IconScanLock : secure-verify identity-check authentication privacy detector
+IconScanText : ocr recognize characters document-reading extract-words
+IconSchemaGroup : database-structure data-model entities relations organization
+IconScissors : cut crop shear trim snip
+IconScissorsComb : barber grooming haircut hairdresser pet-care
+IconScissorsCoupon2 : voucher-cut discount offer deal clipping
+IconScissorsSparkle : magic-cut smart-trim ai-crop cutout auto-trim
+IconScreenReader IconScreenReader2 : accessibility voiceover assistive text-to-speech nonvisual
+IconScreenSharing : cast broadcast present share-display stream
+IconScreenSharingOff : stop-cast broadcast-stop share-end disconnect private
+IconScribble : doodle sketch draw handwriting messy
+IconScroll : parchment paper-roll history-document unroll diploma
+IconScrollText : manuscript parchment document story writing
+IconScrollX : horizontal-slide swipe sideways marquee overflow
+IconScrollY : vertical-slide swipe overflow wheel scrollbar
+IconSearchArea : find-region zone-detect locate magnifier scope
+IconSearchChart : analyze-data find-trends graph-lookup insights statistics
+IconSearchContent IconSearchContent2 : find-material explore-inside inspect lookup discover
+IconSeatbelt : car-safety buckle restraint driving protection
+IconSection : divide part segment split-block heading
+IconSectionTestimonial : review-quote customer-feedback endorsements praise block
+IconSeedling : sprout plant growth eco sapling
+IconSelect : choose pick choice picker highlight
+IconSelectArea IconSelectArea2 : choose-region marquee region-picker drag-box lasso
+IconSelectDropdown : choose-option picker combobox menu-list expand
+IconSelectNew : fresh-choice pick-again choose-another add-selection re-pick
+IconSelectObj : choose-object pick-item highlight-element mark-target selection-tool
+IconSelectSpeaker : audio-device choose output sound pick
+IconSeparateX : divide-horizontal detach split-width spacing apart
+IconSeparateY : divide-vertical detach split-height spacing apart
+IconServer : hosting datacenter rack network database-host
+IconSettingsWrench : tools maintenance configuration repair preferences
+IconShadow IconShadow2 IconShadow3 : dark-silhouette drop-effect blur eclipse shade
+IconShakaHand : hang-loose gesture fingers surf greeting
+IconShapeCircle : round ellipse oval geometry curve
+IconShapeCustom : freeform pen-tool bezier draw-anything vector
+IconShapeLine : stroke draw segment straight vector-path
+IconShapePolygon : multisided geometry vertices pentagon hexagon
+IconShapeRectangle : box quadrilateral geometry four-sided block
+IconShapeSquare : quadrilateral geometry right-angles equal-sides box
+IconShapeTriangle : three-sided geometry delta pyramid-form angles
+IconShapes IconShapes22 : geometry forms figures drawing-tools silhouette
+IconShareAllLeft : distribute transfer broadcast send-westward outgoing
+IconShareAllRight : distribute transfer broadcast send-eastward outgoing
+IconShareLeft IconShareLeft2 IconShareLeft3 IconShareLeft4 : transfer send-westward broadcast outgoing forward
+IconShareRight IconShareRight2 IconShareRight3 IconShareRight4 : transfer send-eastward broadcast outgoing forward
+IconShareUpLeft IconShareUpLeft2 : transfer send-northwest broadcast outgoing skyward
+IconShareUpRight : transfer send-northeast broadcast outgoing skyward
+IconSharing : collaboration distribute networking peer-to-peer community
+IconSharkWater : predator ocean danger marine jaws
+IconShield IconShield2 : protection security defense guard armor
+IconShieldAlert : security-warning protection-threat defense-caution vulnerability guard
+IconShieldCheck : verified protected secure safety-approved trusted
+IconShieldGlobe : worldwide-protection global-security international-defense web-safety internet-guard
+IconShieldHalved : partial-protection half-guard split-armor defense divided
+IconShieldKey : secure-access protected-credentials security-password guarded-login authorization
+IconShieldKeyhole : secure-access privacy-protection guarded-entry lock-security authorization
+IconShieldLock : secure-lockdown protection-security privacy-defense encrypted-guard vault
+IconShieldSlash : unprotected vulnerable no-defense insecure exposed
+IconShieldUser : account-protection personal-security privacy-guard identity-safety member-defense
+IconShip : vessel cargo maritime boat freight
+IconShipWheel : helm steering captain rudder navigation
+IconShippingContainer : cargo freight logistics storage-box delivery
+IconShirt : tshirt clothing apparel garment fashion
+IconShirtSport : jersey athletic-wear activewear team-uniform clothing
+IconShoeSneakers : footwear trainers running kicks athletic
+IconShop IconShop22 : store storefront boutique retail market
+IconShopping : cart buy ecommerce purchases checkout
+IconShovel : dig spade gardening excavation scoop
+IconShowers : rain weather bathroom raindrops bathing
+IconShuffle IconShuffle2 : random mix randomize reorder playlist
+IconShuffleSparkle : magic-randomize ai-mix smart-reorder auto-generate variety
+IconSidebarEdit : panel-modify drawer-change inspector adjust-column toolbar
+IconSidebarLeft IconSidebarLeft2 IconSidebarLeft3 IconSidebarLeft4 : drawer panel navigation column layout
+IconSidebarLeft2Hide : collapse conceal fold minimize close-panel
+IconSidebarLeft2Show : reveal expand unhide maximize open-panel
+IconSidebarLeft3Hide : collapse conceal fold minimize close-panel
+IconSidebarLeft4Hide : collapse conceal fold minimize close-panel
+IconSidebarLeft4Show : reveal expand unhide maximize open-panel
+IconSidebarLeft5Hide : collapse conceal fold minimize close-panel
+IconSidebarLeftHide : collapse conceal fold minimize close-panel
+IconSidebarLeftShow : reveal expand unhide maximize open-panel
+IconSidebarRight IconSidebarRight2 IconSidebarRight3 IconSidebarRight4 : drawer panel navigation column layout
+IconSidebarRight3Hide : collapse conceal fold minimize close-panel
+IconSidebarRight4Hide : collapse conceal fold minimize close-panel
+IconSidebarRight4Show : reveal expand unhide maximize open-panel
+IconSidebarRight5Hide : collapse conceal fold minimize close-panel
+IconSidebarRightHide : collapse conceal fold minimize close-panel
+IconSidebarRightShow : reveal expand unhide maximize open-panel
+IconSignal IconSignal2 : connection-strength bars cellular reception coverage
+IconSignal2Off : disconnected no-reception offline bars-lost muted
+IconSignalOff : disconnected no-reception offline bars-lost muted
+IconSignature IconSignature2 IconSignature3 : autograph signing consent handwriting endorsement
+IconSignboard : billboard placard advertising notice storefront
+IconSignboardCheck : verified-notice approved-billboard confirmed-placard acceptance posted
+IconSiren : alarm emergency police warning beacon
+IconSitemap IconSitemap2 IconSitemap3 IconSitemap4 IconSitemap5 : hierarchy structure pages-tree navigation-architecture org-chart
+IconSize : dimensions resize scale magnitude measurement
+IconSizeLg : large big huge maximum oversized
+IconSizeMd : medium moderate average middle normal
+IconSizeSm : small tiny compact minimal shrunken
+IconSkateboarding : skateboard sport tricks ollie youth
+IconSlashCircle : forbidden blocked disabled prohibited no-entry
+IconSleepingTime : rest bedtime nap night dreams
+IconSlice : cut-piece portion segment divide carve
+IconSlider : range adjust control volume-level seekbar
+IconSliders IconSliders2 IconSliders22 IconSliders3 IconSliders4 : settings adjust controls equalizer preferences
+IconSliders2Vertical : settings adjust-controls preferences equalizer-upright column
+IconSliders3Vertical : settings adjust-controls preferences equalizer-upright column
+IconSlidersVertical : settings adjust-controls preferences equalizer-upright column
+IconSlideshow : carousel deck autoplay photos-transition presentation
+IconSmoking : cigarette tobacco smoker nicotine habit
+IconSmokingBan : no-cigarettes prohibited tobacco-free restricted disallowed
+IconSnail : slow slug shell patience creeping
+IconSneeze : allergy achoo cold illness reaction
+IconSnowflake : winter cold freeze frost ice-crystal
+IconSocialDistancing : distance people pandemic apart spacing
+IconSocks : footwear hosiery pair clothing apparel
+IconSofa : couch furniture living-room seating lounge
+IconSolarPanel : renewable sunlight photovoltaic sun-power green
+IconSortAlphaAscending : alphabetical a-to-z increasing letters order
+IconSortAlphaDescending : alphabetical z-to-a decreasing letters order
+IconSortArrows : order arrange reorder up-down organize
+IconSortBottomToMiddle : reorder move-up lift-item rearrange promote
+IconSortBottomToTop IconSortBottomToTop2 : reorder raise upward flip-stack reverse
+IconSortDateAscending : chronological oldest-first calendar timeline increasing
+IconSortDateDescending : chronological newest-first calendar timeline decreasing
+IconSortDown : arrange-descending move-lower reposition decrease downward
+IconSortMiddleToBottom : reorder move-lower demote sink rearrange-downward
+IconSortMiddleToTop : reorder move-upper promote lift rearrange-upward
+IconSortNumAscending : numeric low-high ranking count-increase ordered
+IconSortNumDescending : numeric high-low ranking count-decrease ordered
+IconSortObjBottomToTop : reorder-items raise-objects move-upward invert-stack flip
+IconSortObjTopToBottom : reorder-items lower-objects move-downward stack-invert flip
+IconSortTopToBottom IconSortTopToBottom2 : arrange-descending move-lower demote sink downward
+IconSortTopToMiddle : reorder move-lower demote descend shift-center
+IconSortUp : arrange-ascending move-upper reposition increase upward
+IconSortVertical : arrange-column up-down reorder top-bottom organize
+IconSorting : arrange categorize ordering grouping classify
+IconSpace3d : volume depth dimensions cube-environment perspective
+IconSpaceX : horizontal-gap margin padding width-spacing gutter
+IconSpaceY : vertical-gap margin padding height-spacing gutter
+IconSparkle IconSparkle2 IconSparkle3 IconSparkle4 : magic ai shine glitter generate
+IconSpatial : position ar dimensional location volumetric
+IconSpeaker : audio sound volume loudspeaker stereo
+IconSpeedometer IconSpeedometer2 : gauge dashboard performance velocity kmh
+IconSpellCheck : grammar proofread dictionary correct-writing language
+IconSphere IconSphere2 : ball globe orb planet round
+IconSpider : crawler bug arachnid insect-web halloween
+IconSpiderWeb : cobweb trap network interconnected mesh
+IconSpiral : swirl coil helix vortex whirl
+IconSplit IconSplit2 IconSplit3 IconSplit4 : divide separate fork partition branch
+IconSplitObjX : divide horizontally separate partition bisect
+IconSplitObjY : divide vertically separate partition bisect
+IconSplitThreeWays : divide trisection partition separate thirds
+IconSplitVideo : clip cut divide footage editing
+IconSplitView : panes divide side-by-side dual windows
+IconSpoon : utensil cutlery eating scoop stir
+IconSprayCan : aerosol paint mist nozzle graffiti
+IconSquareActivityChart : analytics dashboard stats metrics container
+IconSquareArrowDown : download move-lower container import receive
+IconSquareArrowDownLeft IconSquareArrowDownLeft2 : receive import southwest container inbound
+IconSquareArrowDownRight IconSquareArrowDownRight2 : send export southeast container outbound
+IconSquareArrowLeft : back previous container navigate westward
+IconSquareArrowRight : forward next container navigate eastward
+IconSquareArrowUp : upload move-higher container export northward
+IconSquareArrowUpLeft IconSquareArrowUpLeft2 : reply inbound container northwest transfer
+IconSquareArrowUpRight IconSquareArrowUpRight2 : external-link open export northeast outbound
+IconSquareBars : stats histogram analytics levels equalizer
+IconSquareBolt : energy lightning-fast quick-action power flash
+IconSquareBracketsCurly : code json braces programming snippet
+IconSquareBulletList : items unordered agenda tasks menu
+IconSquareCaretDown : expand dropdown selector unfold options
+IconSquareCaretLeft : collapse previous hide backtrack fold
+IconSquareCaretRight : expand next forward play reveal
+IconSquareCaretUp : collapse hide fold retract minimize
+IconSquareChart IconSquareChart2 : analytics graph data visualization dashboard
+IconSquareChartBookmark : saved analytics graph favorite pinned-metrics
+IconSquareChartHeart : favorite metrics health stats graph
+IconSquareChartLine IconSquareChartLine2 : trend analytics graph data growth
+IconSquareChartLock : private analytics secured graph restricted
+IconSquareChartMinus : decrease stats graph decline reduce
+IconSquareChartPen : edit analytics graph customize annotate
+IconSquareChartPlus : increase stats graph growth add
+IconSquareChartSearch : analyze stats inspect graph investigate
+IconSquareChartSettings : analytics configuration graph preferences customize
+IconSquareChartShared : collaborative analytics graph team publish
+IconSquareCheck3 : done complete verified success tick
+IconSquareChevronDown : expand dropdown unfold options reveal
+IconSquareChevronLeft : previous back collapse fold backtrack
+IconSquareChevronRight : next forward expand play proceed
+IconSquareChevronUp : collapse fold retract minimize hide
+IconSquareCircle : shapes geometry overlap selection region
+IconSquareCircleGroup : shapes cluster arrange composition overlap
+IconSquareCode : programming developer syntax snippet compiler
+IconSquareCommand : keyboard shortcut meta mac keystroke
+IconSquareDashed IconSquareDashed2 : selection marquee area pending placeholder
+IconSquareDashedContent : placeholder region draft pending drop-zone
+IconSquareDashedCursor : select-region pointer snapping marquee grab
+IconSquareDashedDownload : receive import drop-zone retrieve incoming
+IconSquareDashedImage : placeholder picture frame draft missing-photo
+IconSquareDashedMinus : remove-region subtract deselect area shrink
+IconSquareDashedPlus IconSquareDashedPlus2 : add-region create select-area extend grow
+IconSquareDashedSearchSparkle : smart find-region magic auto-detect discover
+IconSquareDashedSparkle : magic select-region ai auto enhance
+IconSquareDashedText : placeholder paragraph draft editable block
+IconSquareDashedTextMinus : remove paragraph deselect shrink erase
+IconSquareDashedTextPlus : add paragraph extend grow insert-block
+IconSquareDashedTextXmark : delete paragraph clear erase remove
+IconSquareDashedUpload : publish region transfer-out send drop-zone
+IconSquareDots : menu options more overflow ellipsis
+IconSquareDotsVertical : kebab menu overflow more actions
+IconSquareDotted : marquee selection area perimeter pending
+IconSquareDottedArrowBottomLeft : resize drag expand reposition southwest corner
+IconSquareDottedArrowBottomRight : resize drag expand reposition southeast corner
+IconSquareDottedArrowTopLeft : resize drag expand reposition northwest corner
+IconSquareDottedArrowTopRight : resize drag expand reposition northeast corner
+IconSquareExpand : enlarge fullscreen maximize resize grow
+IconSquareGrid IconSquareGrid2 IconSquareGrid3 : layout mosaic tiles gallery cells
+IconSquareGridDots : pattern pixels texture mosaic lattice
+IconSquareInfo : details help about notice tooltip
+IconSquareKanban IconSquareKanban2 : board columns tasks workflow scrum
+IconSquareLayoutGrid IconSquareLayoutGrid2 IconSquareLayoutGrid3 IconSquareLayoutGrid4 IconSquareLayoutGrid6 : dashboard mosaic tiles columns arrange
+IconSquareLock : private secured restricted encrypted protect
+IconSquareMenu : options hamburger navigation drawer overflow
+IconSquareMinus IconSquareMinus22 : remove collapse shrink subtract deselect
+IconSquareMoveObjDownLeft : reposition element drag southwest shift
+IconSquareMoveObjDownRight : reposition element drag southeast shift
+IconSquareMoveObjUpLeft : reposition element drag northwest shift
+IconSquareMoveObjUpRight : reposition element drag northeast shift
+IconSquareNumberOne : rank first top winner priority
+IconSquareNut : hardware fastener settings hex mechanics
+IconSquarePaintbrush : paint design fill draw brushwork
+IconSquarePath : vector route drawing bezier shape
+IconSquarePlay : start run begin video launch
+IconSquarePlus IconSquarePlus22 : add create new insert append
+IconSquarePlusMinus : add-remove toggle zoom increment decrement
+IconSquarePointer : click select mouse target interaction
+IconSquareQuestion : help faq support unknown info
+IconSquareSettings : preferences configuration options gear adjust
+IconSquareSliders : filters preferences adjustments controls tune
+IconSquareSparkle : magic ai enhance auto beautify
+IconSquareStreaming : live broadcast video realtime media
+IconSquareTable : spreadsheet data rows database grid
+IconSquareTerminal : console shell command-line developer coding
+IconSquareTimeline : schedule history progress events duration
+IconSquareUser : profile account person member avatar
+IconSquareUserMinus : remove-member unfollow demote revoke kick
+IconSquareUserPlus : add-member invite follow promote join
+IconSquareUserSparkle IconSquareUserSparkle2 : ai-profile magic contact enhance generate
+IconSquareWandSparkle : magic ai wizard enchant auto-fix
+IconSquareWarning : alert caution danger error attention
+IconSquareXmark : close dismiss cancel remove clear
+IconSquaresConnected : nodes network linked shapes integration
+IconStack IconStack2 IconStack3 : layers pile group heap collection
+IconStack2Plus : add layers group append collect
+IconStack3Plus : multiple layers append extend group
+IconStackPerspective IconStackPerspective22 IconStackPerspective3 : iso depth layers dimensional tilt
+IconStackX IconStackX2 IconStackX3 : remove layers discard ungroup clear
+IconStackXPlus : layers manage add remove organize
+IconStackY IconStackY2 IconStackY3 : layers column vertical pile arrange
+IconStackYPlus : layers column append vertical group
+IconStadium : arena sports event venue crowd
+IconStage : performance theater phase presentation spotlight
+IconStairs : levels steps ascend climb progress
+IconStamp : approve seal postage rubber imprint
+IconStar IconStar22 : favorite rating bookmark like review
+IconStar2Slash : unfavorite unrate remove-rating unlike dismiss
+IconStarGrin : excited rating delight happy feedback
+IconStarHalf IconStarHalf2 : partial rating mid-score average review
+IconStarHand : rate feedback gesture award give
+IconStarList : favorites ranking playlist top rated
+IconStarLock : locked favorite pinned rating protect
+IconStarMinus : unfavorite remove-rating decrease demote unlike
+IconStarPlus : favorite add-rate increase promote feature
+IconStarSlash : unfavorite unrate disable no-rating dismiss
+IconStarSparkle IconStarSparkle22 : magic favorite ai recommend highlight
+IconStarTrail : shooting meteor sparkle-path orbit night
+IconStarUpgrade : promote favorite improve rating level-up
+IconStarUser : top-member favorite person rating vip
+IconStarWorried : concerned rating feedback disappointed poor-review
+IconStars IconStars2 : rating reviews quality score feedback
+IconSteeringWheel : driving control navigation vehicle driver
+IconStepsIndicator : progress wizard milestones process journey
+IconSticker : decal emoji label badge scrapbook
+IconStickerSmile : emoji happy face reaction decal
+IconStickerSquare : decal badge shape label crop
+IconStillRings : gymnastics apparatus strength calisthenics gym
+IconStopSign : halt danger road prohibition alert
+IconStopwatch : timer chronometer elapsed time race
+IconStopwatchBolt : quick timer speed fast race
+IconStorage : database drive disk capacity archive
+IconStorehouse : warehouse depot inventory storage building
+IconStrategy : plan tactics chess business playbook
+IconStringContains : text-match substring query filter includes
+IconStringDoesNotContain : exclude substring query filter mismatch
+IconStringEndsWith : suffix match query filter tail
+IconStringStartsWith : prefix match query filter head
+IconStyle : appearance design formatting theme cosmetics
+IconSubscript : chemistry formula baseline typography lower-index
+IconSubscription IconSubscription2 : billing plan renewal membership recurring
+IconSubtitles IconSubtitles2 : captions cc translation video accessibility
+IconSuitcase IconSuitcase2 IconSuitcase3 IconSuitcase4 IconSuitcase5 IconSuitcase6 : luggage briefcase travel business baggage
+IconSuitcaseAlert : travel baggage notification issue warning
+IconSuitcaseArrowDown : baggage drop travel receive check-in
+IconSuitcaseBolt : express travel power quick baggage
+IconSuitcaseBookmark : saved trip travel itinerary favorite
+IconSuitcaseCheck : trip confirmed approved travel ready
+IconSuitcaseClip : attach luggage-tag travel baggage fasten
+IconSuitcaseClock : travel-time business trip schedule duration
+IconSuitcaseCloud : travel-sync remote baggage trip online
+IconSuitcaseDollar : business-trip expense travel budget money
+IconSuitcaseHeart : favorite travel wishlist honeymoon loved-trip
+IconSuitcaseKey : work-access credentials travel business secure
+IconSuitcaseLink : trip booking itinerary travel reference
+IconSuitcaseLock : secure baggage travel tsa protected
+IconSuitcaseMedical : first-aid travel health emergency kit
+IconSuitcaseMinus : remove baggage item travel unpack
+IconSuitcaseMusic : travel-playlist audio baggage trip songs
+IconSuitcasePen : edit trip itinerary travel plan
+IconSuitcasePin : destination location travel trip map-marker
+IconSuitcasePlus : add baggage item trip pack
+IconSuitcasePointer : pick trip select travel choose
+IconSuitcaseRefresh : rebook trip renew travel update
+IconSuitcaseSearch : find trip lookup travel inspect
+IconSuitcaseSettings : trip preferences travel configuration options
+IconSuitcaseShield : travel-insurance protection baggage secure safe
+IconSuitcaseSparkle : magic-trip ai travel enhance generator
+IconSuitcaseStar : favorite-trip rated travel wishlist top
+IconSuitcaseUser : business-traveler employee trip personnel assignee
+IconSummitFlag : goal achievement peak milestone top
+IconSun : brightness light day sunny weather
+IconSunCloud : partly-cloudy weather forecast day sky
+IconSunCloudBolt : thunderstorm weather forecast lightning day
+IconSunCloudDroplet : drizzle weather rain forecast day
+IconSunCloudFog : mist weather forecast visibility haze
+IconSunCloudHail : hailstorm weather forecast precipitation day
+IconSunCloudHailMixed : sleet wintry weather forecast day
+IconSunCloudShowers : rain-shower weather forecast drizzle day
+IconSunCloudSnow : snowfall weather forecast flurries day
+IconSunFog : foggy weather forecast haze morning
+IconSunHaze : hazy weather humidity mist atmosphere
+IconSunglasses : shades summer cool eyewear vacation
+IconSunrise IconSunrise2 : dawn morning daybreak begin am
+IconSunset : dusk evening twilight nightfall pm
+IconSuperscript : exponent footnote math typography upper-index
+IconSwap : exchange transfer replace switch invert
+IconSword : battle attack combat weapon fight
+IconSyringe : injection vaccine medical dose needle
+IconTShirt : apparel clothing merch fashion wearable
+IconTabClose : dismiss browser window discard terminate
+IconTabOpen : new browser window launch create
+IconTable : spreadsheet rows columns data database
+IconTableCode : schema sql database developer rows
+IconTableColDeleteLeft : remove leftward spreadsheet drop-field column
+IconTableColDeleteRight : remove rightward spreadsheet drop-field column
+IconTableColMergeLeftRight : combine join spreadsheet column consolidate
+IconTableColMergeRight : combine join spreadsheet rightward column
+IconTableColNewLeft IconTableColNewLeft2 : insert leftward spreadsheet add column
+IconTableColNewRight IconTableColNewRight2 : insert rightward spreadsheet add column
+IconTableCols IconTableCols2 : spreadsheet fields columns data attributes
+IconTableColsMerge : combine spreadsheet consolidate join column
+IconTableColsMinus IconTableColsMinus2 : remove spreadsheet fields shrink columns
+IconTableColsPlus IconTableColsPlus2 : add spreadsheet fields extend columns
+IconTableDownload : export spreadsheet csv save retrieve
+IconTableLock : protect spreadsheet secured restricted freeze
+IconTableRowDeleteBottom : remove downward spreadsheet drop-field record
+IconTableRowDeleteTop : remove upward spreadsheet drop-field record
+IconTableRowMergeBottom : combine downward spreadsheet consolidate records
+IconTableRowMergeTop : combine upward spreadsheet consolidate records
+IconTableRowNewBottom IconTableRowNewBottom2 : insert downward spreadsheet append record
+IconTableRowNewTop IconTableRowNewTop2 : insert upward spreadsheet append record
+IconTableRows IconTableRows2 : spreadsheet records lines data entries
+IconTableRows2Cols3 : matrix layout dimensions spreadsheet structure
+IconTableRows3Cols2 IconTableRows3Cols3 : matrix grid dimensions spreadsheet cells
+IconTableRowsMerge : combine spreadsheet consolidate join records
+IconTableRowsMinus IconTableRowsMinus2 : remove spreadsheet records shrink entries
+IconTableRowsPlus IconTableRowsPlus2 : add spreadsheet records extend entries
+IconTableSearch : lookup spreadsheet filter query find
+IconTableSettings : spreadsheet configuration preferences columns customize
+IconTableSparkle : magic spreadsheet ai generate auto
+IconTableUser : assignee spreadsheet person record membership
+IconTablet : device touchscreen ipad portable mobile
+IconTabletMobile : responsive devices screen-size portable hybrid
+IconTabs : browser windows pages multi-open sheets
+IconTabsMinus : close browser windows remove sheet
+IconTabsPlus : open browser windows add sheet
+IconTag IconTag2 IconTag3 : label classify category badge marker
+IconTagCheck : labeled verified approved category confirmed
+IconTagMinus : unlabel remove category detach strip
+IconTagPlus : label add categorize assign classify
+IconTagSlash : unlabel disabled category off remove
+IconTags : labels categories many classify badges
+IconTakeSelfie : camera self-portrait photo pose front-camera
+IconTarget : goal aim bullseye focus objective
+IconTask IconTask2 : todo checklist assignment chore job
+IconTaskDebug : troubleshoot bug fix diagnose inspect
+IconTaskSearch : find todo lookup inspect assignment
+IconTasks IconTasks2 : todo agenda backlog checklist assignments
+IconTeepee : tipi tent camping indigenous shelter
+IconTelescope : astronomy observe explore stargaze discovery
+IconTemperature : thermometer heat cold degrees weather
+IconTemperatureDown : cooling colder degrees thermostat freeze
+IconTemperatureUp : heating warmer degrees thermostat warming
+IconTemplate : boilerplate preset blueprint layout reusable
+IconTerminal : console shell command-line prompt cli
+IconTerminalRunning : executing process console active shell-session
+IconText : paragraph content words typography body
+IconTextA : letter font character alphabet typography
+IconTextASparkle : magic letter font ai auto-write
+IconTextAdjust : formatting tune typography spacing refine
+IconTextAlignCenter IconTextAlignCenter2 : middle formatting paragraph typography symmetric
+IconTextAlignJustify IconTextAlignJustify2 : justified formatting paragraph full-width edges
+IconTextAlignLeft IconTextAlignLeft2 : leftward formatting paragraph flush ragged-right
+IconTextAlignRight IconTextAlignRight2 : rightward formatting paragraph flush ragged-left
+IconTextArea : multiline-input form-field paragraph editable box
+IconTextBgColor : background highlight tinting fill typography
+IconTextBold : emphasis strong typeface weight heavy
+IconTextColor IconTextColor2 : tint typography foreground hue font
+IconTextColumns : newspaper multicolumn layout editorial print
+IconTextHighlight IconTextHighlight22 IconTextHighlight3 : marker emphasis background annotate pen
+IconTextInput : entry field form typing placeholder
+IconTextItalic : slanted cursive typeface oblique emphasis
+IconTextLowercase : minuscule small alphabet transform case-shift
+IconTextMinus : shrink font decrease smaller condense
+IconTextOutdentLeft : dedent leftward paragraph margin unindent
+IconTextOutdentRight : dedent rightward paragraph margin unindent
+IconTextOverline : top-line annotation typography accent header
+IconTextPlus : grow font increase larger expand
+IconTextPrompt : ai-input instruction query cli typing
+IconTextScaleX : widen horizontally stretch typography width
+IconTextScaleY : heighten vertically stretch typography height
+IconTextSelection : highlight select-range copy cursor picking
+IconTextSize : typography scale font magnitude letter-height
+IconTextSizeChange : rescale typography adjust font magnitude
+IconTextSizeDecrease : reduce font smaller condense shrink
+IconTextSizeDown : reduce font smaller condense lower
+IconTextSizeIncrease : enlarge font bigger expand grow
+IconTextSizeUp : enlarge font bigger expand raise
+IconTextSparkle : magic writing ai generate rewrite
+IconTextStrikethrough : strike removed deleted crossed annotate
+IconTextTitleCase : capitalization headline words capitalize naming
+IconTextToImage IconTextToImage2 : ai-generation prompt-picture generate artwork diffusion
+IconTextTool IconTextTool2 : editing typewriter write copy annotate
+IconTextTracking : kerning letter-spacing typography gaps width
+IconTextUnderline : underscore emphasis annotation hyperlink beneath
+IconTextUppercase : majuscule caps alphabet transform case-shift
+IconTextXmark : delete paragraph clear erase remove
+IconTexture IconTexture2 : pattern material surface fabric finish
+IconTheatreMask : drama comedy acting performance tragedy
+IconThread : sewing discussion conversation fiber string
+IconThreeArrowsDown : bulk-download mass lower parallel cascade
+IconThreeArrowsLeft : triple chevron previous slide
+IconThreeArrowsRight : triple chevron next forward
+IconThreeArrowsUp : triple chevron ascend elevate
+IconThreeWayArrowMerge : combine join converge unite
+IconThreeWayArrowSplit : fork diverge branch separate
+IconThumbsDown : dislike reject negative disapprove
+IconThumbsUp : like approve endorse positive
+IconThumbsUpDown : vote rating feedback mixed
+IconTicket IconTicket2 IconTicket3 IconTicket4 : admission event pass coupon
+IconTileToBottom : layout grid dock panel-below
+IconTileToLeft : layout grid dock snap-aside
+IconTileToRight : layout grid dock snap-aside
+IconTileToTop : layout grid dock panel-above
+IconTimelineDots : milestones schedule progress points
+IconTimelineVertical IconTimelineVertical2 : schedule milestones history events
+IconTimer IconTimer2 : stopwatch countdown duration alarm
+IconTimerProgress IconTimerProgress2 : countdown stopwatch elapsed loading
+IconToggle IconToggle2 IconToggle3 : switch enable disable binary
+IconToggles : settings preferences switches options
+IconToolArrow : repair fix wrench adjust
+IconToolMesh : sculpt modeling polygon edit
+IconTopHat : gentleman magician formal headwear
+IconTornado : storm whirlwind wind disaster
+IconTouchClick IconTouchClick2 : tap gesture pointer interaction
+IconTowel : bath dry beach shower
+IconTrafficCone : road construction warning caution
+IconTransform : convert resize morph manipulate
+IconTransform3d : rotate perspective manipulate render
+IconTransparentImage : alpha opacity png see-through
+IconTrash IconTrash22 : delete remove bin discard
+IconTrash2Content : delete remove bin empty
+IconTrashContent : delete remove bin empty
+IconTrashSlash : delete blocked no-delete prevent
+IconTrashXmark : delete close cancel remove
+IconTreasureChest : loot gold reward prize
+IconTreasureMap : loot quest hunt adventure
+IconTree IconTree2 IconTree3 : nature plant forest hierarchy
+IconTrees : forest nature woods park
+IconTriangleWarning : alert caution danger hazard
+IconTrigger : activate event fire automation
+IconTrophy : award winner prize achievement
+IconTrousers : pants clothing apparel jeans
+IconTruck : delivery shipping vehicle transport
+IconTruckAlert : delivery warning shipping notice
+IconTruckCheck : delivery complete shipping done
+IconTruckClock : delivery schedule shipping pending
+IconTruckFast : express delivery shipping rush
+IconTruckHeart : delivery favorite shipping liked
+IconTruckPen : delivery edit shipping update
+IconTruckPin : delivery destination shipping location
+IconTruckRefresh : delivery reload shipping update
+IconTruckSearch : delivery tracking shipping locate
+IconTrueTone : color accuracy calibration display
+IconTv IconTv2 IconTv3 : television screen broadcast watch
+IconTwoArrowsDown : double chevron descend lower
+IconTwoArrowsLeft : double chevron previous rewind
+IconTwoArrowsRight : double chevron next forward
+IconTwoArrowsUp : double chevron ascend raise
+IconTypeScale : font sizing text hierarchy
+IconTypography IconTypography2 : font text lettering typeface
+IconUTurnToDown : reverse return backtrack flip
+IconUTurnToLeft : reverse return backtrack flip
+IconUTurnToRight : reverse return backtrack flip
+IconUTurnToUp : reverse return backtrack flip
+IconUiCard : panel component container block
+IconUmbrella : rain weather protection canopy
+IconUndo IconUndo2 IconUndo3 : revert restore back cancel
+IconUngroup : separate unmerge split flatten
+IconUnorderedList IconUnorderedList22 IconUnorderedList3 IconUnorderedList4 : bullets items menu entries
+IconUpload IconUpload2 IconUpload3 : export transfer send share
+IconUser : person account profile avatar
+IconUserAlert : person warning notification attention
+IconUserAlien : person extraterrestrial weird fictional
+IconUserArrowLeft : person navigate previous move-back
+IconUserArrowRight : person navigate next move-forward
+IconUserBan : person block restrict denied
+IconUserBookmark : person saved favorite keep
+IconUserBubbleCheck : person chat verified confirmed
+IconUserCap : person hat headwear casual
+IconUserChange : person swap replace modify
+IconUserCheck : person verified approved valid
+IconUserClock : person schedule pending availability
+IconUserCloud : person remote synced account
+IconUserConstructionWorker : builder laborer engineer contractor
+IconUserContact : person address-book details reach
+IconUserCrown : person vip premium king
+IconUserDesigner : person artist creative craft
+IconUserDeveloper : person programmer coder engineer
+IconUserDots : person more options overflow
+IconUserFeather : person writer author elegant
+IconUserFocus : person selected highlight target
+IconUserGallery : person photos portrait pictures
+IconUserGlobe : person international worldwide global
+IconUserGroup : person team members community
+IconUserHeart : person favorite loved relationship
+IconUserHistory : person past activity records
+IconUserKey : person credentials access password
+IconUserLaptop : person remote online worker
+IconUserLaptopSparkles : person remote ai-assisted magic
+IconUserLink : person connected linked association
+IconUserList : person roster directory entries
+IconUserLock : person private secured restricted
+IconUserLongHair IconUserLongHair2 IconUserLongHair3 IconUserLongHair4 : woman female hairstyle avatar
+IconUserLongHairBadge : woman hairstyle badge identified
+IconUserLongHairShirt : woman hairstyle outfit clothing
+IconUserMandalorian : person helmet bounty-hunter warrior
+IconUserMinus : person remove fewer decline
+IconUserMsg : person message chat conversation
+IconUserMusic : person musician singer audio
+IconUserPanoramaView : person wide photo landscape
+IconUserPen : person edit modify writer
+IconUserPhone : person call mobile contact
+IconUserPin : person location marker pinned
+IconUserPlus : person add invite create
+IconUserPosition : person location place presence
+IconUserRefresh : person update reload synced
+IconUserSearch : person find lookup discover
+IconUserSettings : person preferences account configure
+IconUserShield : person protected privacy security
+IconUserShortHair IconUserShortHair2 IconUserShortHair3 IconUserShortHair4 IconUserShortHair5 : man male hairstyle avatar
+IconUserShortHairBadge : man hairstyle badge identified
+IconUserShortHairShirt : man hairstyle outfit clothing
+IconUserSparkle : person magic ai enhanced
+IconUserStar : person favorite premium rated
+IconUserSubstitution : person replace swap delegate
+IconUserUpdate : person revised changed refreshed
+IconUserVoice IconUserVoice2 : person speaking talking audio
+IconUserXmark : person remove blocked deleted
+IconUsers IconUsers2 IconUsers3 IconUsers4 IconUsers5 IconUsers6 : people team group community
+IconUsersBookmark : people saved favorite marked
+IconUsersCheck : people verified approved confirmed
+IconUsersCloud : people remote synced shared
+IconUsersCoin : people referrals monetization revenue
+IconUsersDots : people more options overflow
+IconUsersFlag : people reported flagged moderation
+IconUsersHeart : people favorite community liked
+IconUsersKey : people credentials access shared
+IconUsersLink : people connected network association
+IconUsersLock : people private restricted secured
+IconUsersMinus : people remove fewer decline
+IconUsersPin : people pinned location highlighted
+IconUsersPlus : people add invite grow
+IconUsersSearch : people find lookup discover
+IconUsersSeparation : people split divide partition
+IconUsersSettings : people preferences manage configure
+IconUsersShakingHands : people agreement partnership deal
+IconUsersShield : people protected privacy security
+IconUsersSparkle : people magic ai enhanced
+IconUsersStar : people favorite premium rated
+IconVShapedArrowDown : double-chevron descend lower decline
+IconVShapedArrowLeft : double-chevron previous rewind back
+IconVShapedArrowRight : double-chevron next forward continue
+IconVShapedArrowUp : double-chevron ascend raise increase
+IconVault IconVault2 IconVault3 IconVault4 : safe secure storage lockbox
+IconVector : bezier path drawing shape
+IconVenus : female gender woman planetary
+IconVersions IconVersions2 : history revisions iterations snapshots
+IconVibrance : saturation color vivid intensity
+IconVideo IconVideo22 : movie film camera record
+IconVideoOff : camera-disabled recording stopped muted
+IconVideoReplay : rewatch repeat replay-loop rerun
+IconViewAll IconViewAll2 : display expand show browse
+IconViewMinusSign : zoom-out shrink reduce hide
+IconViewPlusSign : zoom-in enlarge magnify show
+IconViews : impressions pageviews watched popularity
+IconVignette : photo edges darken effect
+IconVipBadge : premium exclusive elite membership
+IconVirtualSpace : metaverse immersive digital-environment simulated
+IconVirus : infection pathogen malware outbreak
+IconVoiceCaption : subtitles transcript spoken accessibility
+IconVoiceUser : speaker talking person narration
+IconVoicemail : phone message recording inbox
+IconVolume : sound audio loudspeaker loudness
+IconVolumeDisabled : muted silenced off audio
+IconVolumeDown : quieter decrease audio soft
+IconVolumeMinus : quieter decrease lower audio
+IconVolumeOff : muted silence audio stopped
+IconVolumePlus : louder increase boost audio
+IconVolumeUp : louder increase audio boost
+IconVolumeXmark : mute silence cancel audio-off
+IconVrController : gamepad motion virtual-reality input
+IconVrHeadset2 IconVrHeadset3 : goggles virtual-reality immersive simulation
+IconWallet IconWallet2 IconWallet3 : purse money payments finance
+IconWallet2Check : purse paid confirmed payment-complete
+IconWallet2Key : purse access credentials unlock-payment
+IconWalletCheck : purse paid confirmed transaction-complete
+IconWalletCoin : purse cash money transaction
+IconWalletCoins : purse change cash funds
+IconWalletContent : purse cards money stored
+IconWalletKey : purse credentials access unlock
+IconWandSparkle IconWandSparkle2 : magic ai wizard generate
+IconWaterLevelDown : drain decrease tide receding
+IconWaterLevelUp : fill increase tide rising
+IconWaterSurface : ocean sea liquid waterline
+IconWaterWave : ocean sea ripple fluid
+IconWaveformLines : audio frequency sound-bars signal
+IconWebcam : camera video-call streaming conference
+IconWebhook : api callback integration event-notification
+IconWeightScale : bathroom weighing fitness measurement
+IconWidthMax : widen expand maximum-size stretch
+IconWidthMin : narrow shrink minimum-size compress
+IconWifi : wireless network signal internet
+IconWifiOff : disconnected offline signal-lost airplane-mode
+IconWind : breeze airflow weather gust
+IconWindow : browser frame panel dialog
+IconWindowAlert : browser warning notification frame
+IconWindowBan : browser blocked denied popup-blocked
+IconWindowBookmark : browser saved favorite marked
+IconWindowBottom : browser lower panel docked-below
+IconWindowBottomLeft : browser corner lower snap align
+IconWindowBottomRight : browser corner lower snap align
+IconWindowCenter : browser middle centered align
+IconWindowChartLine IconWindowChartLine22 : browser analytics graph dashboard
+IconWindowClock : browser pending schedule timed
+IconWindowCode IconWindowCode2 : browser developer ide programming
+IconWindowDownload : browser fetch save import
+IconWindowEdit : browser modify writable editable
+IconWindowExpandBottomLeft : browser resize grow corner larger
+IconWindowExpandBottomRight : browser resize grow corner larger
+IconWindowExpandTopLeft : browser resize grow corner larger
+IconWindowExpandTopRight : browser resize grow corner larger
+IconWindowFullScreen : browser maximize immersive whole-display
+IconWindowHeart : browser favorite loved liked
+IconWindowKey : browser credentials access secured
+IconWindowLayout : browser arrange organize template
+IconWindowLeft : browser sidebar docked panel
+IconWindowLink : browser hyperlink connected url
+IconWindowLock : browser locked private secured
+IconWindowMinus IconWindowMinus2 : browser minimize smaller collapse
+IconWindowPaintbrush : browser theme customized styled
+IconWindowPlus IconWindowPlus2 : browser new-tab create add
+IconWindowPointer : browser cursor selection clickable
+IconWindowRefresh : browser reload update sync
+IconWindowResizeX IconWindowResizeX2 : browser horizontal stretch drag-width
+IconWindowResizeY : browser vertical stretch drag-height
+IconWindowRight : browser panel docked aside
+IconWindowSearch : browser find lookup magnify
+IconWindowSettings : browser preferences configuration options
+IconWindowShare : browser send distribute forward
+IconWindowShield : browser protected privacy secured
+IconWindowSparkle : browser magic ai enhanced
+IconWindowTop : browser upper panel docked-above
+IconWindowTopLeft : browser corner upper snap align
+IconWindowTopRight : browser corner upper snap align
+IconWindowUser : browser personal profile logged-in
+IconWindshieldCleaner : car wiper glass cleaning
+IconWindsock : airport aviation airflow-indicator meteorology
+IconWineGlass : alcohol drink celebration stemware
+IconWip : in-progress draft unfinished work
+IconWorkflow : process pipeline automation sequence
+IconWorkflowDenied : process rejected blocked pipeline-stopped
+IconWorkstation IconWorkstation2 : desk computer setup office
+IconWrench : repair tools maintenance fix
+IconWrenchScrewdriver : repair handtools maintenance kit
+IconX : close cancel dismiss remove
+IconYogaMat : exercise fitness stretching wellness

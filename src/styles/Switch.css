@@ -1,0 +1,67 @@
+/* Geometry resolves to whole CSS px so device-pixel snapping cannot paint the thumb asymmetrically.
+   Position the thumb with top/left rather than `translate`: when `.switch` is vertically centered
+   at a half-pixel Y (e.g. an odd --switch-height inside an even-height row), `translate` snaps
+   the thumb's paint layer to whole CSS px independently of the track and shifts it off center. */
+.switch {
+  --switch-height: round(nearest, 0.8em, 1px);
+  --switch-gap: 2px;
+  --switch-width: round(nearest, 1.5em, 1px);
+  --switch-thumb-h: calc(var(--switch-height) - 2 * var(--switch-gap));
+  --switch-thumb-w: round(nearest, var(--switch-thumb-h) * 1.25, 1px);
+  --switch-press: round(nearest, 0.15em, 1px);
+  --switch-press-offset: 0px;
+  position: relative;
+  display: inline-block;
+  flex-shrink: 0;
+  width: var(--switch-width);
+  height: var(--switch-height);
+  background-color: var(--c-border-default);
+  border-radius: 999px;
+  corner-shape: round;
+  cursor: pointer;
+  transition: background-color var(--vui-dur-fast) ease;
+  outline: none;
+}
+
+.switch:hover {
+  background-color: var(--c-text-muted);
+}
+
+.switch:focus-visible {
+  outline: 2px solid var(--c-outline);
+}
+
+.switch[data-checked] {
+  background-color: var(--c-border-accent);
+}
+
+.switch[data-disabled],
+.switch[data-readonly] {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.switch-thumb {
+  position: absolute;
+  top: var(--switch-gap);
+  left: var(--switch-gap);
+  width: calc(var(--switch-thumb-w) + var(--switch-press-offset));
+  height: var(--switch-thumb-h);
+  background-color: var(--c-bg);
+  border-radius: 999px;
+  corner-shape: round;
+  box-shadow: var(--vui-shadow-input);
+  transition:
+    left var(--vui-dur-base) var(--vui-ease-out),
+    width var(--vui-dur-fast) var(--vui-ease-out);
+}
+
+.switch[data-checked] .switch-thumb {
+  left: calc(
+    var(--switch-width) - var(--switch-gap) - var(--switch-thumb-w) - var(--switch-press-offset)
+  );
+}
+
+.switch:not([data-disabled]):not([data-readonly]):active {
+  --switch-press-offset: var(--switch-press);
+}

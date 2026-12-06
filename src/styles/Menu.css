@@ -1,0 +1,21 @@
+.vui-menu-filter {
+  margin-block-end: var(--gap-sm);
+}
+
+/* A button centers its text, which shows once an item has several lines or stretches its label. */
+:where(.button[role="menuitem"], .button[role="option"]) {
+  text-align: start;
+}
+
+.vui-menu-group:not(:has([role="menuitem"]:not([hidden]))) {
+  display: none;
+}
+
+.vui-menu-check-slot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}

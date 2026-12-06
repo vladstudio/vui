@@ -1,0 +1,316 @@
+/* button */
+
+.button {
+  text-decoration: none;
+  display: flex;
+  flex-shrink: 0 !important;
+  align-items: center;
+  gap: var(--gap-sm);
+  border-radius: var(--vui-radius-md);
+  corner-shape: squircle;
+  cursor: pointer;
+  transition:
+    background-color var(--vui-dur-instant) ease,
+    border-color var(--vui-dur-instant) ease,
+    box-shadow var(--vui-dur-instant) ease;
+}
+
+.button.wrap-overflow,
+.button.wrap-text {
+  text-align: left;
+}
+
+/* In a line of text: the text's size, no box of its own. */
+.button.is-inline {
+  display: inline;
+  padding: 0;
+  border: none;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+/* `:where` keeps a positioned button's own position. */
+:where(.button.is-pending) {
+  position: relative;
+}
+
+/* Busy, not unavailable: a full-strength spinner over transparent content, which keeps the button's size and name. */
+.button.is-pending {
+  color: transparent !important;
+  opacity: 1 !important;
+  filter: none;
+}
+
+:where(.button > :not(.spinner)) {
+  transition: opacity var(--vui-dur-fast) var(--vui-ease-out);
+}
+
+.button.is-pending > :not(.spinner) {
+  opacity: 0;
+}
+
+@keyframes vui-button-spinner-in {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+}
+
+/* Icon-only buttons stay square; icon-hugging sides beside text step one up from vertical pad. */
+.button.icon-only:not(.vui-flex-1) {
+  padding-left: var(--pad-v);
+  padding-right: var(--pad-v);
+}
+
+.button.icon-start:not(.vui-flex-1) {
+  padding-left: var(--pad-v-next);
+}
+
+.button.icon-end:not(.vui-flex-1) {
+  padding-right: var(--pad-v-next);
+}
+
+.button.is-pending > .spinner {
+  position: absolute;
+  inset: 0;
+  animation: vui-button-spinner-in var(--vui-dur-fast) var(--vui-ease-out);
+}
+
+.button-default {
+  color: var(--c-text-default);
+  border: 1px solid var(--c-border-muted);
+  background: var(--c-bg);
+  box-shadow: var(--vui-shadow-button-default);
+}
+
+.button-bordered {
+  color: var(--c-text-default);
+  border: 1px solid var(--c-border-muted);
+}
+
+.button-primary {
+  color: var(--c-text-primary) !important;
+  border: 1px solid var(--c-border-primary) !important;
+  background: var(--c-bg-primary) !important;
+  box-shadow: var(--vui-shadow-button-primary);
+}
+
+.button-primary-danger {
+  color: var(--c-text-primary) !important;
+  border: 1px solid var(--c-border-primary-danger) !important;
+  background: var(--c-bg-primary-danger) !important;
+  box-shadow: var(--vui-shadow-button-primary);
+}
+
+.button-ai-primary {
+  color: var(--c-text-primary) !important;
+  border: 1px solid var(--c-border-ai-primary) !important;
+  background: var(--c-bg-ai-primary) !important;
+  box-shadow: var(--vui-shadow-button-primary);
+}
+
+.button-ghost,
+.button-ai-ghost {
+  color: var(--c-text-default);
+  border: 1px solid transparent;
+  background: transparent;
+}
+
+.button-link,
+.button-link:visited {
+  color: var(--c-text-accent);
+  border: 1px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--c-accent-muted);
+  text-underline-offset: 2px;
+}
+
+.button-link:hover {
+  text-decoration-color: var(--c-text-accent);
+}
+
+.button-link.selected {
+  color: var(--c-text-muted);
+}
+
+.button-default:hover,
+.button-info:hover,
+.button-success:hover,
+.button-danger:hover,
+.button-ai:hover {
+  background: var(--c-bg-hover);
+}
+
+.button-bordered:hover,
+.button-ghost:hover,
+.button-ai-ghost:hover {
+  background: var(--c-bg-secondary);
+}
+
+.button-primary:hover {
+  background: var(--c-bg-primary-hover) !important;
+}
+
+.button-primary-danger:hover {
+  background: var(--c-bg-primary-danger-hover) !important;
+}
+
+.button-ai-primary:hover {
+  background: var(--c-bg-ai-primary-hover) !important;
+}
+
+.button-info {
+  color: var(--c-text-default);
+  border: 1px solid var(--c-border-info);
+  background: var(--c-bg);
+  box-shadow:
+    var(--vui-shadow-button-default),
+    inset 0 0 0 3px var(--c-bg-info);
+}
+
+.button-success {
+  color: var(--c-text-default);
+  border: 1px solid var(--c-border-success);
+  background: var(--c-bg);
+  box-shadow:
+    var(--vui-shadow-button-default),
+    inset 0 0 0 3px var(--c-bg-success);
+}
+
+.button-danger {
+  color: var(--c-text-default);
+  border: 1px solid var(--c-border-danger);
+  background: var(--c-bg);
+  box-shadow:
+    var(--vui-shadow-button-default),
+    inset 0 0 0 3px var(--c-bg-danger);
+}
+
+.button-ai {
+  color: var(--c-text-default);
+  border: 1px solid var(--c-border-ai);
+  background: var(--c-bg);
+  box-shadow:
+    var(--vui-shadow-button-default),
+    inset 0 0 0 3px var(--c-bg-ai);
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--c-outline);
+}
+
+.button[data-popup-open] {
+  box-shadow: none;
+}
+
+.button:active:not(:disabled, [data-disabled], .is-inline, .button-link) {
+  box-shadow: var(--vui-shadow-button-active);
+}
+
+.button-default.selected,
+.button-bordered.selected,
+.button-ghost.selected,
+.button-info.selected,
+.button-success.selected,
+.button-danger.selected,
+.button[data-selected] {
+  background: var(--c-bg-accent);
+}
+
+.button-ghost.selected {
+  border: 1px solid var(--c-bg-accent);
+}
+
+.button-ai.selected {
+  background: var(--c-bg-ai);
+}
+
+.button-ai-ghost.selected {
+  color: var(--c-text-ai);
+  border: 1px solid var(--c-border-ai);
+  background: var(--c-bg-ai);
+}
+
+.button[data-highlighted] {
+  background: var(--c-bg-hover);
+}
+
+.button[data-highlighted][data-selected] {
+  background: var(--c-bg-accent);
+}
+
+.button-primary > *,
+.button-primary-danger > *,
+.button-ai-primary > * {
+  mix-blend-mode: plus-lighter;
+  color: var(--c-text-primary) !important;
+}
+
+/* segmented-buttons */
+
+.segmented-buttons {
+  display: flex;
+  flex-wrap: nowrap;
+  padding: 0;
+  margin: 0;
+}
+
+/* `> button` (not `> *`) keeps base-ui's hidden focus-guard / aria-owns spans —
+   injected next to Popover/Menu triggers when open — out of the layout rules. */
+
+.segmented-buttons > button {
+  border-radius: 0;
+  position: relative;
+}
+
+.segmented-buttons > button:not(:first-of-type) {
+  margin-left: -1px;
+}
+
+.segmented-buttons > button:first-of-type {
+  border-radius: var(--vui-radius-md) 0 0 var(--vui-radius-md);
+}
+
+.segmented-buttons > button:last-of-type {
+  border-radius: 0 var(--vui-radius-md) var(--vui-radius-md) 0;
+}
+
+.segmented-buttons > button:only-of-type {
+  border-radius: var(--vui-radius-md);
+}
+
+.segmented-buttons > .button.selected,
+.segmented-buttons > button:hover,
+.segmented-buttons > button:focus-within {
+  z-index: 1;
+}
+
+/* A button with a tooltip sits inside its trigger span: the same rules, one level down. */
+
+.segmented-buttons > .vui-tooltip-trigger > button {
+  border-radius: 0;
+}
+
+.segmented-buttons > .vui-tooltip-trigger:not(:first-of-type) {
+  margin-left: -1px;
+}
+
+.segmented-buttons > .vui-tooltip-trigger:first-of-type > button {
+  border-radius: var(--vui-radius-md) 0 0 var(--vui-radius-md);
+}
+
+.segmented-buttons > .vui-tooltip-trigger:last-of-type > button {
+  border-radius: 0 var(--vui-radius-md) var(--vui-radius-md) 0;
+}
+
+.segmented-buttons > .vui-tooltip-trigger:only-of-type > button {
+  border-radius: var(--vui-radius-md);
+}
+
+.segmented-buttons
+  > .vui-tooltip-trigger:has(> .button.selected, > button:hover, > button:focus-within) {
+  z-index: 1;
+}

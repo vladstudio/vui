@@ -1,0 +1,27 @@
+.kbd {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  text-transform: uppercase;
+  line-height: 1 !important;
+  font-size: 11px !important;
+  font-weight: normal !important;
+  padding: 1px 3px !important;
+  border: 1px solid color-mix(in srgb, var(--c-border-muted) 50%, transparent);
+  border-bottom-width: 2px;
+  border-radius: var(--vui-radius-md);
+  corner-shape: squircle;
+  color: var(--c-text-muted);
+  white-space: nowrap;
+}
+.button-primary .kbd,
+.button-primary-danger .kbd,
+.button-ai-primary .kbd {
+  opacity: 0.5;
+}
+@media (max-width: 768px) {
+  .kbd {
+    display: none !important;
+  }
+}

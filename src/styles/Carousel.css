@@ -1,0 +1,22 @@
+.carousel {
+  overflow: hidden;
+  width: 100%;
+}
+
+.carousel-nav-prev {
+  top: var(--gap-sm);
+  left: var(--gap-sm);
+}
+.carousel-nav-next {
+  top: var(--gap-sm);
+  right: var(--gap-sm);
+}
+
+.carousel-track {
+  transition: transform 0.3s ease-in-out;
+}
+
+.carousel-slide {
+  flex-shrink: 0;
+  width: 100%;
+}
