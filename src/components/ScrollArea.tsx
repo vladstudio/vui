@@ -1,17 +1,195 @@
 "use client";
 
 import { ScrollArea as BaseScrollArea } from "@base-ui/react/scroll-area";
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import {
+  type CSSProperties,
+  type RefObject,
+  type UIEvent,
+  useLayoutEffect,
+  useRef,
+  useState,
+} from "react";
 import type { ScrollAreaProps } from "../types";
 import { jo } from "../utils/jo";
 import { splitBaseProps } from "./Base";
 import { Button } from "./Button";
-import { IconArrowSymbolDown } from "./Icon";
+import { IconArrowSymbolDown, IconArrowSymbolRight } from "./Icon";
 import { Line } from "./Line";
 import { VGroup } from "./VGroup";
 
 const STICK_THRESHOLD_PX = 32;
-const SCROLL_DOWN_BUTTON_THRESHOLD_PX = 200;
+const STICK_BUTTON_THRESHOLD_PX = 200;
+
+const STICK_AXIS = {
+  bottom: {
+    pos: "scrollTop",
+    size: "scrollHeight",
+    client: "clientHeight",
+    scrollKey: "top",
+    className: "scroll-area-stick-button",
+    label: "Scroll to bottom",
+    Icon: IconArrowSymbolDown,
+  },
+  right: {
+    pos: "scrollLeft",
+    size: "scrollWidth",
+    client: "clientWidth",
+    scrollKey: "left",
+    className: "scroll-area-stick-button scroll-area-stick-button-right",
+    label: "Scroll to right",
+    Icon: IconArrowSymbolRight,
+  },
+} as const;
+
+type StickAxis = keyof typeof STICK_AXIS;
+
+const StickToEnd = ({
+  axis,
+  viewportRef,
+  contentRef,
+}: {
+  axis: StickAxis;
+  viewportRef: RefObject<HTMLDivElement | null>;
+  contentRef: RefObject<HTMLDivElement | null>;
+}) => {
+  const isAtEndRef = useRef(true);
+  const isScrollingToEndRef = useRef(false);
+  const lastPosRef = useRef(0);
+  const shownRef = useRef(false);
+  const [showButton, setShowButton] = useState(false);
+
+  const setShown = (next: boolean) => {
+    if (shownRef.current === next) return;
+    shownRef.current = next;
+    setShowButton(next);
+  };
+
+  useLayoutEffect(() => {
+    const viewport = viewportRef.current;
+    const content = contentRef.current;
+    if (!viewport || !content) return;
+    const { pos, size, client } = STICK_AXIS[axis];
+
+    // The content size the last scroll position was judged against; see syncScroll.
+    let settledSize = viewport[size];
+    let prevClientSize = viewport[client];
+    if (settledSize > prevClientSize) viewport[pos] = settledSize;
+    isAtEndRef.current = true;
+    isScrollingToEndRef.current = false;
+    lastPosRef.current = Math.max(0, settledSize - prevClientSize);
+    setShown(false);
+
+    const syncScroll = (isTrusted: boolean) => {
+      const scrollPos = viewport[pos];
+      const scrollSize = viewport[size];
+      const clientSize = viewport[client];
+      const distance = scrollSize - scrollPos - clientSize;
+
+      if (!isTrusted) {
+        isScrollingToEndRef.current = false;
+      } else if (isScrollingToEndRef.current) {
+        if (distance < STICK_THRESHOLD_PX || scrollPos < lastPosRef.current) {
+          isScrollingToEndRef.current = false;
+        } else {
+          lastPosRef.current = scrollPos;
+          return;
+        }
+      }
+      lastPosRef.current = scrollPos;
+
+      // A scroll event runs before the resize observer, so content that grew since the last pin would read as the
+      // user scrolling away and unpin the view. Judge against the size the observer last saw. A dispatched event comes
+      // from code that resized the content itself to move the reader, so it's judged against the size now.
+      const stickSize = isTrusted ? settledSize : scrollSize;
+      // The scroll that code made queues a trusted event of its own, which runs before the observer too. Settle the
+      // size now so that event can't read the grown content against the old size and pin the view again.
+      if (!isTrusted) settledSize = scrollSize;
+      const stickNear = stickSize - scrollPos - clientSize < STICK_THRESHOLD_PX;
+      isAtEndRef.current = stickNear;
+      setShown(!stickNear && distance > STICK_BUTTON_THRESHOLD_PX);
+    };
+
+    const onScroll = (e: Event) => syncScroll(e.isTrusted);
+    const onScrollEnd = () => {
+      if (!isScrollingToEndRef.current) return;
+      isScrollingToEndRef.current = false;
+      syncScroll(true);
+    };
+
+    let frame = 0;
+    const ro = new ResizeObserver(() => {
+      const scrollSize = viewport[size];
+      const clientSize = viewport[client];
+      if (scrollSize === settledSize && clientSize === prevClientSize) return;
+      settledSize = scrollSize;
+      prevClientSize = clientSize;
+
+      if (scrollSize <= clientSize) {
+        isAtEndRef.current = true;
+        isScrollingToEndRef.current = false;
+      }
+      if (isAtEndRef.current) {
+        if (scrollSize > clientSize) {
+          isScrollingToEndRef.current = false;
+          viewport[pos] = scrollSize;
+          lastPosRef.current = scrollSize - clientSize;
+        }
+        if (shownRef.current) {
+          cancelAnimationFrame(frame);
+          frame = requestAnimationFrame(() => setShown(false));
+        }
+        return;
+      }
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        if (isAtEndRef.current) return;
+        const distance = viewport[size] - viewport[pos] - viewport[client];
+        setShown(distance > STICK_BUTTON_THRESHOLD_PX);
+      });
+    });
+
+    viewport.addEventListener("scroll", onScroll, { passive: true });
+    viewport.addEventListener("scrollend", onScrollEnd, { passive: true });
+    ro.observe(content);
+    ro.observe(viewport);
+    return () => {
+      cancelAnimationFrame(frame);
+      viewport.removeEventListener("scroll", onScroll);
+      viewport.removeEventListener("scrollend", onScrollEnd);
+      ro.disconnect();
+    };
+  }, [axis, viewportRef, contentRef]);
+
+  if (!showButton) return null;
+
+  const { scrollKey, size, pos, className, label, Icon } = STICK_AXIS[axis];
+  const scrollToEnd = () => {
+    const viewport = viewportRef.current;
+    if (!viewport) return;
+    const reducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    isAtEndRef.current = true;
+    isScrollingToEndRef.current = !reducedMotion;
+    lastPosRef.current = viewport[pos];
+    setShown(false);
+    viewport.scrollTo({
+      [scrollKey]: viewport[size],
+      behavior: reducedMotion ? "auto" : "smooth",
+    });
+  };
+
+  return (
+    <Button
+      kind="bordered"
+      size="xs"
+      isPill
+      className={className}
+      onClick={scrollToEnd}
+      ariaLabel={label}
+    >
+      <Icon size="xs" />
+    </Button>
+  );
+};
 
 export const ScrollArea = ({
   children,
@@ -20,6 +198,7 @@ export const ScrollArea = ({
   orientation = "vertical",
   enabled = true,
   stickToBottom = false,
+  stickToRight = false,
   onNearBottom,
   nearBottomThreshold = 32,
   footer,
@@ -30,70 +209,20 @@ export const ScrollArea = ({
   const [, rest] = splitBaseProps(props);
   const viewportRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
-  const isAtBottomRef = useRef(true);
-  // The content height the last scroll position was judged against; see handleViewportScroll.
-  const settledHeightRef = useRef(0);
   const nearBottomFiredRef = useRef(false);
-  const [showScrollDown, setShowScrollDown] = useState(false);
 
-  useLayoutEffect(() => {
-    if (!stickToBottom || !enabled) return;
-    const viewport = viewportRef.current;
-    if (!viewport) return;
-    viewport.scrollTop = viewport.scrollHeight;
-    settledHeightRef.current = viewport.scrollHeight;
-  }, [stickToBottom, enabled]);
-
-  useEffect(() => {
-    if (!stickToBottom || !enabled) return;
-    const viewport = viewportRef.current;
-    const content = contentRef.current;
-    if (!viewport || !content) return;
-    const ro = new ResizeObserver(() => {
-      settledHeightRef.current = viewport.scrollHeight;
-      if (isAtBottomRef.current) viewport.scrollTop = viewport.scrollHeight;
-      else {
-        const distance = viewport.scrollHeight - viewport.scrollTop - viewport.clientHeight;
-        setShowScrollDown(distance > SCROLL_DOWN_BUTTON_THRESHOLD_PX);
-      }
-    });
-    ro.observe(content);
-    return () => ro.disconnect();
-  }, [stickToBottom, enabled]);
-
-  const handleViewportScroll = (e: React.UIEvent<HTMLDivElement>) => {
+  const handleNearBottom = (e: UIEvent<HTMLDivElement>) => {
+    if (!onNearBottom) return;
     const { scrollTop, scrollHeight, clientHeight } = e.currentTarget;
-    const distance = scrollHeight - scrollTop - clientHeight;
-    // A scroll event runs before the resize observer, so content that grew since the last pin would read as the
-    // user scrolling up and unpin the view. Judge against the height the observer last saw. A dispatched event comes
-    // from code that resized the content itself to move the reader, so it's judged against the height now.
-    const stickHeight =
-      stickToBottom && e.nativeEvent.isTrusted ? settledHeightRef.current : scrollHeight;
-    // The scroll that code made queues a trusted event of its own, which runs before the observer too. Settle the
-    // height now so that event can't read the grown content against the old height and pin the view again.
-    if (stickToBottom && !e.nativeEvent.isTrusted) settledHeightRef.current = scrollHeight;
-    const stickNear = stickHeight - scrollTop - clientHeight < STICK_THRESHOLD_PX;
-    isAtBottomRef.current = stickNear;
-    if (stickToBottom) setShowScrollDown(!stickNear && distance > SCROLL_DOWN_BUTTON_THRESHOLD_PX);
-    if (onNearBottom) {
-      const near = distance < nearBottomThreshold;
-      if (near) {
-        if (!nearBottomFiredRef.current) {
-          nearBottomFiredRef.current = true;
-          onNearBottom();
-        }
-      } else {
-        nearBottomFiredRef.current = false;
+    const near = scrollHeight - scrollTop - clientHeight < nearBottomThreshold;
+    if (near) {
+      if (!nearBottomFiredRef.current) {
+        nearBottomFiredRef.current = true;
+        onNearBottom();
       }
+    } else {
+      nearBottomFiredRef.current = false;
     }
-  };
-
-  const scrollToBottom = () => {
-    const viewport = viewportRef.current;
-    if (!viewport) return;
-    isAtBottomRef.current = true;
-    setShowScrollDown(false);
-    viewport.scrollTo({ top: viewport.scrollHeight, behavior: "smooth" });
   };
 
   // The footer renders as a sibling of the root, so the root stays exactly the viewport region: the
@@ -125,7 +254,7 @@ export const ScrollArea = ({
   // with `overscroll-behavior: auto` so that axis chains to the nearest ancestor.
   // Lets a horizontal ScrollArea nested in a vertical one scroll X while vertical
   // wheel/touch bubbles up. `both` unchanged.
-  const viewportStyle: React.CSSProperties =
+  const viewportStyle: CSSProperties =
     orientation === "horizontal"
       ? { overflowY: "hidden" }
       : orientation === "vertical"
@@ -146,7 +275,7 @@ export const ScrollArea = ({
         <BaseScrollArea.Viewport
           ref={viewportRef}
           tabIndex={-1}
-          onScroll={stickToBottom || onNearBottom ? handleViewportScroll : undefined}
+          onScroll={onNearBottom ? handleNearBottom : undefined}
           className="scroll-area-viewport"
           style={viewportStyle}
         >
@@ -169,17 +298,11 @@ export const ScrollArea = ({
 
         {orientation === "both" && <BaseScrollArea.Corner className="scroll-area-corner" />}
 
-        {stickToBottom && showScrollDown && (
-          <Button
-            kind="bordered"
-            size="xs"
-            isPill
-            className="scroll-area-stick-button"
-            onClick={scrollToBottom}
-            aria-label="Scroll to bottom"
-          >
-            <IconArrowSymbolDown size="xs" />
-          </Button>
+        {stickToBottom && (
+          <StickToEnd axis="bottom" viewportRef={viewportRef} contentRef={contentRef} />
+        )}
+        {stickToRight && (
+          <StickToEnd axis="right" viewportRef={viewportRef} contentRef={contentRef} />
         )}
       </BaseScrollArea.Root>
       {footerBlock}

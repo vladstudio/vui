@@ -15,6 +15,17 @@
   z-index: 1;
 }
 
+.scroll-area-stick-button-right {
+  top: 50%;
+  bottom: auto;
+  right: 0.5rem;
+  transform: translateY(-50%);
+}
+
+.scroll-area-root[data-orientation="both"] > .scroll-area-stick-button-right {
+  right: 0.75rem;
+}
+
 .scroll-area-flex {
   flex: 1;
   min-height: 0;

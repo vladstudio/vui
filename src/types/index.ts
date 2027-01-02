@@ -950,6 +950,8 @@ export interface ScrollAreaProps extends BaseProps {
   enabled?: Responsive<boolean>;
   /** Keeps the view at the bottom as content grows, until the reader scrolls up. Code that grows the content and moves the view itself dispatches a `scroll` event on `.scroll-area-viewport` to unpin it. */
   stickToBottom?: boolean;
+  /** Keeps the view at the right as content grows, until the reader scrolls left. Code that grows the content and moves the view itself dispatches a `scroll` event on `.scroll-area-viewport` to unpin it. */
+  stickToRight?: boolean;
   /** Fires (edge-triggered) when the viewport scrolls within `nearBottomThreshold` px of the bottom. Drives infinite-scroll lists. */
   onNearBottom?: () => void;
   /** Distance from the bottom (px) that triggers `onNearBottom`. Default 32 (matches the stick-to-bottom threshold): fires when the last row is effectively visible, not a viewport early. */

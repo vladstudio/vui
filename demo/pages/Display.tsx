@@ -338,25 +338,75 @@ export const NotePage = () => (
   </VGroup>
 );
 
-export const ScrollAreaPage = () => (
-  <VGroup gap="xl">
-    <Text size="xl" isBold kind="accent">
-      ScrollArea
-    </Text>
+export const ScrollAreaPage = () => {
+  const [messages, setMessages] = useState(() =>
+    Array.from({ length: 14 }, (_, i) => `Message #${i + 1}`),
+  );
+  const [items, setItems] = useState(() => Array.from({ length: 20 }, (_, i) => `Item #${i + 1}`));
 
-    <VCard kind="bordered" pad="md">
-      <ScrollArea h={12}>
-        <VGroup gap="sm" pad="sm">
-          {Array.from({ length: 18 }, (_, i) => (
-            <Card key={i} kind="secondary" pad="sm">
-              <Text size="sm">Scrollable wallpaper item #{i + 1} — Vlad.studio archive</Text>
-            </Card>
-          ))}
-        </VGroup>
-      </ScrollArea>
-    </VCard>
-  </VGroup>
-);
+  return (
+    <VGroup gap="xl">
+      <Text size="xl" isBold kind="accent">
+        ScrollArea
+      </Text>
+
+      <VCard kind="bordered" pad="none" h={12}>
+        <ScrollArea>
+          <VGroup gap="sm" pad="md">
+            {Array.from({ length: 18 }, (_, i) => (
+              <Card key={i} kind="secondary" pad="sm">
+                <Text>Scrollable wallpaper item #{i + 1} — Vlad.studio archive</Text>
+              </Card>
+            ))}
+          </VGroup>
+        </ScrollArea>
+      </VCard>
+
+      <VGroup gap="md">
+        <Group justify="between" align="center">
+          <Text isBold>Stick to bottom</Text>
+          <Button size="xs" onClick={() => setMessages((m) => [...m, `Message #${m.length + 1}`])}>
+            Add message
+          </Button>
+        </Group>
+        <VCard kind="bordered" pad="none" h={10}>
+          <ScrollArea stickToBottom>
+            <VGroup gap="sm" pad="md">
+              {messages.map((msg, i) => (
+                <Card key={i} kind="secondary" pad="sm">
+                  <Text>{msg}</Text>
+                </Card>
+              ))}
+            </VGroup>
+          </ScrollArea>
+        </VCard>
+      </VGroup>
+
+      <VGroup gap="md">
+        <Group justify="between" align="center">
+          <Text isBold>Stick to right</Text>
+          <Button
+            size="xs"
+            onClick={() => setItems((list) => [...list, `Item #${list.length + 1}`])}
+          >
+            Add item
+          </Button>
+        </Group>
+        <Card kind="bordered" pad="none" h={3}>
+          <ScrollArea orientation="horizontal" stickToRight>
+            <Group gap="sm" pad="md" isMax align="center">
+              {items.map((item, i) => (
+                <Card key={i} kind="secondary" pad="sm" noShrink>
+                  <Text wrap="none">{item}</Text>
+                </Card>
+              ))}
+            </Group>
+          </ScrollArea>
+        </Card>
+      </VGroup>
+    </VGroup>
+  );
+};
 
 export const SpinnerPage = () => (
   <VGroup gap="xl">
