@@ -9,6 +9,7 @@ import {
   IconStar,
   Line,
   Max,
+  SplitGroup,
   Text,
   VCard,
   VGroup,
@@ -278,3 +279,84 @@ export const ResponsivePage = () => (
     </VCard>
   </VGroup>
 );
+
+const splitPanelCard = (label: string, hint?: string) => (
+  <VCard kind="bordered" pad={["sm", "md"]} isMax gap="xs">
+    <Text size="sm" isBold>
+      {label}
+    </Text>
+    {hint && (
+      <Text size="xs" kind="muted">
+        {hint}
+      </Text>
+    )}
+  </VCard>
+);
+
+export const SplitPage = () => {
+  const [showSidebar, setShowSidebar] = useState(true);
+  const [showInspector, setShowInspector] = useState(true);
+
+  return (
+    <VGroup gap="xl">
+      <Text size="xl" isBold kind="accent">
+        SplitGroup
+      </Text>
+
+      <VGroup gap="sm" h={8}>
+        <Text kind="muted" size="xs">
+          Basic 2 panels (drag gutter or use arrow keys to resize)
+        </Text>
+        <SplitGroup
+          panels={[
+            { id: "left", content: splitPanelCard("Left", "1fr") },
+            { id: "right", content: splitPanelCard("Right", "1fr") },
+          ]}
+        />
+      </VGroup>
+
+      <VGroup gap="md" h={10}>
+        <Group gap="sm" align="center" justify="between">
+          <Text kind="muted" size="xs">
+            Multiple panels with toggleable panes and persisted ratios
+          </Text>
+          <Group gap="sm">
+            <Button kind="bordered" size="xs" onClick={() => setShowSidebar((v) => !v)}>
+              {showSidebar ? "Hide sidebar" : "Show sidebar"}
+            </Button>
+            <Button kind="bordered" size="xs" onClick={() => setShowInspector((v) => !v)}>
+              {showInspector ? "Hide inspector" : "Show inspector"}
+            </Button>
+          </Group>
+        </Group>
+        <SplitGroup
+          id="demo-split"
+          showLine
+          panels={[
+            {
+              id: "sidebar",
+              content: splitPanelCard("Sidebar", "220px, min_w: 8, max_w: 16"),
+              defaultSize: "220px",
+              min_w: 8,
+              max_w: 16,
+              show: showSidebar,
+            },
+            {
+              id: "main",
+              content: splitPanelCard("Main", "2fr, min_w: 6"),
+              defaultSize: "2fr",
+              min_w: 6,
+            },
+            {
+              id: "inspector",
+              content: splitPanelCard("Inspector", "1fr, min_w: 6"),
+              defaultSize: "1fr",
+              min_w: 6,
+              show: showInspector,
+            },
+          ]}
+        />
+      </VGroup>
+    </VGroup>
+  );
+};

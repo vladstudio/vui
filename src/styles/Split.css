@@ -1,0 +1,104 @@
+.vui-split {
+  position: relative;
+  display: grid;
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  gap: var(--vui-split-gap, 2px);
+}
+.vui-split-panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  /*
+   * Clip a card shadow's reach outside the track, so cards flush with the panel keep their shadows. The padding gives
+   * the content box back the track's exact size. Not `overflow-clip-margin`, which Safari lacks.
+   */
+  margin: calc(-1 * var(--vui-shadow-card-reach));
+  padding: var(--vui-shadow-card-reach);
+  overflow: hidden;
+  container-type: inline-size;
+}
+.vui-split-panel[hidden] {
+  display: none !important;
+}
+.vui-split-panel.is-fixed {
+  container-type: normal;
+}
+.vui-split-panel.is-floating {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 0;
+  max-width: 100%;
+  z-index: var(--z-30);
+}
+.vui-split-panel.is-floating > .card {
+  box-shadow: var(--vui-shadow-card-elevated);
+}
+/* Muted cards are translucent over the page bed; make floating overlays opaque so underlying content stays legible. */
+.vui-split-panel.is-floating > .card-muted {
+  background-color: var(--c-bg-dialog) !important;
+}
+.vui-split-gutter {
+  position: relative;
+  z-index: 1;
+  border-radius: 2px;
+  cursor: col-resize;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  touch-action: none;
+  user-select: none;
+}
+.vui-split-gutter.is-fixed {
+  cursor: auto;
+}
+.vui-split-gutter:focus-visible {
+  outline: 2px solid var(--c-outline);
+  outline-offset: -2px;
+}
+.vui-split-spring {
+  pointer-events: none;
+  position: absolute;
+  width: 320px;
+  max-width: none;
+  height: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+.vui-split-spring path {
+  stroke: var(--c-accent-muted);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+  fill: none;
+}
+.dark .vui-split-spring path {
+  stroke: var(--c-border-accent);
+}
+.vui-split-gutter:hover .vui-split-spring,
+.vui-split-gutter:active .vui-split-spring,
+.vui-split-gutter:focus-visible .vui-split-spring {
+  opacity: 1;
+  transition-duration: 0s;
+}
+@media (max-width: 768px) {
+  .vui-split.vui-split-mobile {
+    grid-template-columns: 1fr !important;
+  }
+  .vui-split.vui-split-mobile > .vui-split-gutter {
+    display: none;
+  }
+  .vui-split.vui-split-mobile > .vui-split-panel:not(.vui-split-panel-active) {
+    display: none;
+  }
+  .vui-split.vui-split-mobile > .vui-split-panel-active {
+    order: var(--vui-split-mobile-order);
+  }
+  .vui-split.vui-split-mobile > .vui-split-panel.is-floating {
+    position: static;
+    width: auto !important;
+  }
+}

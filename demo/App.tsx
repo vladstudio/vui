@@ -15,7 +15,7 @@ import {
   VCard,
   VGroup,
 } from "../src";
-import { CardPage, ColorsPage, GroupPage, ResponsivePage } from "./pages/Foundations";
+import { CardPage, ColorsPage, GroupPage, ResponsivePage, SplitPage } from "./pages/Foundations";
 import {
   BadgePage,
   ChipPage,
@@ -81,6 +81,7 @@ const SECTIONS: { title: string; items: NavItem[] }[] = [
       { id: "colors", label: "Colors", component: ColorsPage },
       { id: "group", label: "Group", component: GroupPage },
       { id: "card", label: "Card", component: CardPage },
+      { id: "split", label: "SplitGroup", component: SplitPage },
       { id: "responsive", label: "Responsive", component: ResponsivePage },
     ],
   },

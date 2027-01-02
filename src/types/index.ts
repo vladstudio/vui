@@ -245,6 +245,41 @@ export interface CardProps extends GroupProps {
   isHoverBordered?: boolean;
 }
 
+// Split Types
+export type SplitNumeric = Exclude<WidthValue, "third" | "half" | "full">;
+export type SplitSize = `${number}px` | `${number}fr`;
+
+export interface SplitPanel {
+  id: string;
+  content: ReactNode;
+  defaultSize?: SplitSize;
+  min_w?: SplitNumeric;
+  max_w?: SplitNumeric;
+  /** A `px` panel's largest share of the group's width, such as `0.5`; it narrows with the group. */
+  maxFraction?: number;
+  /** Locks the gutters beside the panel, such as while a side rail is collapsed; its size bounds still apply. */
+  isFixed?: boolean;
+  /** Floats over the end of the group without taking a grid track or gutter while keeping DOM and saved width. */
+  isFloating?: boolean;
+  show?: boolean;
+  /** Keeps hidden panel DOM mounted while `show` is false. */
+  keepMounted?: boolean;
+  storageId?: string;
+}
+
+export interface SplitGroupProps {
+  id?: string;
+  panels: SplitPanel[];
+  className?: string;
+  /** Visual gap between panels. Defaults to a compact 12px split gutter. */
+  gap?: SpacingPreset;
+  /** Below 768px, shows only this panel. */
+  mobileActiveId?: string;
+  /** Below 768px, stacks these panels in one column in this order and hides the others; wins over `mobileActiveId`. */
+  mobileStack?: string[];
+  showLine?: boolean;
+}
+
 // Input Types
 export interface InputProps
   extends
